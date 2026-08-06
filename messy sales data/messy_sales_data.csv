@@ -1,0 +1,1031 @@
+OrderID,Customer ,Customer Name,Email,Phone Number,Product,Category,Quantity,Unit Price,Discount,Total Price,Order Date,Ship Date,Region,Country,Payment Method,Sales Rep,Customer Age,Gender,Rating,Notes
+ORD-1457,Emma Williams,EMMA WILLIAMS,EMMA.WILLIAMS742@YAHOO.COM,(220) 257-9105,Board Game,Toys,4,420.89,0,1683.56,11/10/2023,29/01/2023,Central,germany,Bank Transfer,B. Lee,41,male,3,VIP client
+ORD-1989,Fatima Müller,Fatima Müller,fatima.Müller53AT gmail.com,,Textbook,Books,7,,0,,19/04/2024,03-28-2023,West,Australia,CC,,41,Other,0,Delayed shipment
+ORD-1810,Noah Patel,Noah Patel,noah.patel242@gmail.com,,Jacket,clothing,4,$310.89,0,1243.56,09-Mar-23,07/10/2023,North,germany,Cash,,46,,,Delayed shipment
+ORD-1582,Robert Dubois,Robert Dubois,robert.dubois599@outlook.com,4336044730,Monitor,Electronics,4,-264.75,0,-1059,23-Oct-23,11/06/2023,West,CANADA,Credit Card,F. Chen,25,Female,5,VIP client
+ORD-1550,Olivia Jones,Olivia Jones,olivia.jones90@yahoo.com,804-380-7653,Comic Book,Books,1,377,0,377,08/01/2023,04/03/2024,North,Germany,PayPal,B. Lee,49,Male,1,Repeat customer
+ORD-1313,Michael Thomas,MICHAEL THOMAS,,(504) 988-1573,Smartwatch,Electronics,8,,0.25,,11/04/2024,,Central,United Kingdom,PayPal,F. Chen,999,,,VIP client
+ORD-1437,Wei Brown,WEI BROWN,wei.brown552@outlook.com,15838109500,Smartphone,Electronics,5,-156.27,0.2,-625.08,24-May-24,06/05/2024,Central,India,Bank Transfer,,43,Female,,VIP client
+ORD-1477,"Thomas, Mary","Thomas, Mary",,N/A,Comic Book,Books,3,$121.48,0,364.44,29-May-23,04/03/2024,East,germany,Credit Card,F. Chen,59,Male,6,N/A
+ORD-1613,Elizabeth Kim,Elizabeth Kim,elizabeth.kim457@gmail.com,(882) 776-2639,Doll,Toys,8,345.56,0.05,2626.26,08/07/2024,20/11/2024,East,Japan,CC,D. Smith,67,,1,
+ORD-1653,Elizabeth Taylor,Elizabeth Taylor,elizabeth.taylor607@gmail.com,unknown,Lamp,Home,4,240.34,0,961.36,26/10/2024,28/09/2024,north,UK,Credit Card,C. Patel,45,,4,N/A
+ORD-1942,Priya Thomas,PRIYA THOMAS,priya.thomas425@outlook.com,unknown,Mouse,Electronics,1,461.56,0,461.56,,03-24-2023,East,UK,PayPal,D. Smith,30,M,2,Loyalty member
+ORD-1068,Fatima Davis,Fatima Davis,fatima.davis844@gmail.com,(222) 266-4239,Cookbook,Books,6,462.45,0.2,2219.76,14-Oct-23,05/02/2023,South,Brazil,Credit Card,D. Smith,26,,4,N/A
+ORD-1474,Robert Brown,Robert Brown,robert.brown73@outlook.com,436-883-6406,Jacket,Clothing,,381.72,0.2,,07-19-2024,24/04/2023,North,Australia,credit card,E. Garcia,41,Female,,
+ORD-1816,Sarah Garcia,Sarah Garcia,sarah.garcia758@gmail.com,17319797832,Comic Book,Books,7,,0.2,,28-Jan-23,01/09/2024,West,United Kingdom,credit card,D. Smith,56,Other,,Repeat customer
+ORD-1438,Jennifer Brown,JENNIFER BROWN,JENNIFER.BROWN733@YAHOO.COM,14964287698,Smartwatch,Electronics,5,367.71,0,1838.55,21/02/2024,09-19-2024,Central,CANADA,credit card,A. Johnson,21,Other,1,VIP client
+ORD-1472,Sarah Miller,Sarah Miller,sarah.miller858@outlook.com,,Headphones,Electronics,-9,-393.27,0,3539.43,19/05/2023,10/07/2023,North,India,Bank Transfer,,47,Male,,Loyalty member
+ORD-1398,Wei Taylor,Wei Taylor,,5934790801,Blender,Home,,165.35,,,29/07/2024,15/07/2024,South,India,Debit Card,D. Smith,0,,0,N/A
+ORD-1622,Richard Rodriguez,RICHARD RODRIGUEZ,richard.rodriguez479@gmail.com,unknown,Dress,Clothing,7,,0.1,,23/12/2024,24/02/2023,East,India,Debit Card,D. Smith,18,female,4,Requested gift wrap
+ORD-1144,Fatima Jackson,Fatima Jackson,fatima.jackson944@yahoo.com,N/A,Doll,Toys,9,-458.44,0.15,-3507.07,03/09/2024,17/12/2023,North,United Kingdom,Debit Card,C. Patel,26,Other,2,Requested gift wrap
+ORD-1198,Olivia Khan,Olivia Khan,olivia.khan648@gmail.com,,Puzzle,toys,10,51.8,0.1,466.2,04/07/2024,18/12/2024,Central,U.S.A.,credit card,B. Lee,60,M,1,N/A
+ORD-1516,Liam Williams,Liam Williams,liam.williams936@hotmail.com,,Curtains,Home,4,151.82,0.2,485.82,22/08/2024,18/03/2023,East,germany,,A. Johnson,29,M,3,Delayed shipment
+ORD-1590,Elizabeth Brown,Elizabeth Brown,elizabeth.brown360@gmail.com,17630899990,Jacket,Clothing,2,413.2,0,826.4,01/10/2023,,South,India,Bank Transfer,D. Smith,56,female,4,Delayed shipment
+ORD-1543,John Smith,John Smith,john.smith373@gmail.com,N/A,Doll,Toys,9,144.75,0.15,1107.34,15-Dec-23,10/11/2024,East,United Kingdom,Debit Card,F. Chen,23,M,,  Customer complained about packaging  
+ORD-1718,Karen Martin,Karen Martin,karen.martin828@outlook.com,,Biography,Books,8,83.28,0,666.24,03/07/2023,16/12/2023,North,France,Bank Transfer,D. Smith,29,Male,,VIP client
+ORD-1323,"Brown, William","Brown, William",william.brown833@gmail.com,8248149039,Doll,Toys,9,216.72,0,1950.48,25/02/2023,12/10/2023,East,india,,F. Chen,54,male,5,  Customer complained about packaging  
+ord-1918,Jessica Nguyen,Jessica Nguyen,jessica.nguyen407@outlook.com,N/A,Cookbook,Books,1,$60.20,0.25,45.15,04/02/2024,13/04/2024,West,U.S.A.,credit card,C. Patel,28,female,4,Requested gift wrap
+ORD-1702,Liam Martinez,LIAM MARTINEZ,liam.martinez276@outlook.com,14907614412,Headphones,Electronics,8,178.26,0,1426.08,03-Jul-23,20/08/2023,West,Aus.,Debit Card,C. Patel,,Male,6,
+ORD-1598,Liam Johnson,LIAM JOHNSON,liam.johnson48@gmail.com,19412995544,Jeans,Clothing,5,170.1,0.05,807.97,02/02/2023,02/07/2023,Central,Germany,paypal,,60,Female,0,  Customer complained about packaging  
+ORD-1195,Mohammed Taylor,MOHAMMED TAYLOR,mohammed.taylor804@yahoo.com,,Smartphone,Electronics,10,,0,,03/09/2024,26/11/2024,Central,United States,CC,,36,,3,
+ORD-1729,  Jennifer Kim  ,  Jennifer Kim  ,,4181742197,Comic Book,Books,9,36.1,0.15,276.17,08-28-2024,14/12/2024,West,USA,Debit Card,B. Lee,49,Other,,  Customer complained about packaging  
+ORD-1392,Noah Williams,Noah Williams,noah.williams610@gmail.com,935-618-5310,Hat,Clothing,2,105.93,0.2,169.49,29/06/2024,25/12/2023,East,United Kingdom,credit card,F. Chen,66,male,,
+ORD-1601,Barbara Williams,Barbara Williams,barbara.williams766@outlook.com,4057572744,Tablet,Electronics,4,9.29,0.2,29.73,04/08/2023,07/04/2024,North,Australia,Credit Card,E. Garcia,37,Female,3,N/A
+ORD-1193,  David Wilson  ,  David Wilson  ,david.wilson964@gmail.com,(203) 667-7583,T-Shirt,Clothing,9,187.37,,1686.33,26/11/2023,02-16-2023,South,U.S.A.,Cash,D. Smith,60,Other,5,Delayed shipment
+ORD-1072,Mary Martinez,Mary Martinez,mary.martinez268@yahoo.com,(760) 295-6536,Doll,Toys,1,$219.93,0.15,186.94,07/07/2024,01/11/2023,West,United Kingdom,Credit Card,D. Smith,23,,4,Requested gift wrap
+ORD-1460,Richard Smith,Richard Smith,richard.smith186@gmail.com,unknown,Smartwatch,Electronics,8,310.43,0,2483.44,29-Oct-24,,South,Aus.,Cash,A. Johnson,26,Female,,N/A
+ord-1069,Richard O'Connor,RICHARD O'CONNOR,richard.o'connor492@hotmail.com,14564595211,Smartwatch,Electronics,8,487.12,0,3896.96,02/02/2024,27/06/2023,East,United States,Cash,E. Garcia,27,,0,
+ORD-1214,John Smith,John Smith,john.smith834@outlook.com,unknown,Cushion,Home,five,$60.08,0,,10-Feb-24,10/04/2024,East,Germany,Bank Transfer,C. Patel,23,M,4,  Customer complained about packaging  
+ORD-1566,Mary Perez,Mary Perez,mary.perez841@outlook.com,19961185338,Action Figure,Toys,4,274.16,,1096.64,30-Mar-24,06/09/2023,,U.S.A.,Debit Card,F. Chen,58,male,6,
+ORD-1896,Joseph Davis,Joseph Davis,,6650406185,Vacuum Cleaner,Home,4,$17.95,0.2,57.44,09/10/2024,19/10/2023,East,Canada,credit card,D. Smith,32,M,3,Delayed shipment
+ORD-1645,Robert Martin,ROBERT MARTIN,robert.martin710@outlook.com,5341437753,Novel,books,3,147.05,0,441.15,31/07/2024,15/04/2023,South,United States,Cash,D. Smith,-5,F,3,Loyalty member
+ORD-1067,Olivia Kim,Olivia Kim,olivia.kim464@yahoo.com,(359) 308-3693,Textbook,Books,2,157.61,0,315.22,29/12/2024,,East,United States,Bank Transfer,E. Garcia,65,Female,3,Requested gift wrap
+ORD-1312,Sofia Dubois,Sofia Dubois,sofia.dubois778@yahoo.com,13991918962,Dress,Clothing,five,415.65,0.15,,18-May-24,20/10/2023,North,USA,Credit Card,A. Johnson,37,M,2,Repeat customer
+ORD-1242,Michael Brown,Michael Brown,michael.brown836AT gmail.com,9086301263,Novel,books,1,$482.72,0.2,386.18,15/02/2023,08/07/2023,east,United States,Cash,C. Patel,69,Male,,  Customer complained about packaging  
+ORD-1038,Charles Anderson,Charles Anderson,charles.anderson565@gmail.com,unknown,Comic Book,Books,7,322.96,0,2260.72,26/02/2023,08/11/2023,South,France,credit card,F. Chen,53,,2,N/A
+ORD-1998,John Dubois,JOHN DUBOIS,john.dubois842@gmail.com,16218002895,Cookware Set,Home,3,67.06,0,201.18,12/09/2023,29/12/2024,North,USA,CC,E. Garcia,23,Male,,N/A
+ORD-1791,Susan Taylor,Susan Taylor,susan.taylor258@hotmail.com,unknown,Cookware Set,Home,7,39.95,0,279.65,04-24-2024,10/10/2023,West,Aus.,Credit Card,E. Garcia,28,F,0,  Customer complained about packaging  
+ORD-1633,Robert Davis,Robert Davis,robert.davis153@gmail.com,972-688-6578,Puzzle,Toys,2,189.12,0.25,283.68,04-22-2024,04-15-2024,North,Canada,paypal,D. Smith,70,Other,3,
+ORD-1576,Sofia Johnson,Sofia Johnson,SOFIA.JOHNSON240@YAHOO.COM,N/A,Board Game,Toys,7,21.08,0,147.56,22/08/2023,08/09/2023,Central,USA,paypal,,23,Male,3,
+ORD-1100,Karen Wilson,Karen Wilson,karen.wilson903@outlook.com,N/A,Cushion,Home,10,$470.13,0.15,3996.11,04/05/2023,,South,Aus.,paypal,C. Patel,33,female,,VIP client
+ORD-1940,Mary Perez,Mary Perez,mary.perez96@yahoo.com,unknown,Biography,Books,,314.54,0.25,,26/10/2024,11/07/2024,North,India,credit card,B. Lee,49,M,,VIP client
+ORD-1887,Richard Thomas,Richard Thomas,richard.thomas664@outlook.com,(242) 519-6500,Board Game,toys,9,-206.04,0.2,-1483.49,07-Dec-23,13/12/2024,South,CANADA,Bank Transfer,B. Lee,73,,2,Loyalty member
+ORD-1227,  John Lee  ,  John Lee  ,john.lee506@outlook.com,(582) 832-2683,Tablet,electronics,1,363.51,0,363.51,,08/11/2023,Central,Canada,Debit Card,A. Johnson,26,Other,6,Requested gift wrap
+ORD-1165,Jessica Wilson,Jessica Wilson,jessica.wilson176@outlook.com,971-971-9677,Cookbook,Books,7,-426.93,0,-2988.51,13/03/2023,16/02/2024,West,United Kingdom,Credit Card,F. Chen,69,male,,  Customer complained about packaging  
+ORD-1369,Olivia Anderson,Olivia Anderson,olivia.anderson315@gmail.com,(421) 946-3842,Curtains,Home,7,-122.88,0.1,-774.14,04-22-2023,31/03/2023,South,UK,CC,E. Garcia,64,Male,5,
+ORD-1916,Charles Wilson,CHARLES WILSON,charles.wilson316@gmail.com,(994) 709-5206,Keyboard,Electronics,8,362.26,0,2898.08,10/06/2023,14/04/2024,South,UK,Bank Transfer,C. Patel,35,female,0,VIP client
+ORD-1574,Michael Wilson,Michael Wilson,michael.wilson67@hotmail.com,unknown,Socks,Clothing,8,43.94,0.15,298.79,02-15-2024,04-16-2024,West,Canada,Cash,A. Johnson,51,F,0,
+ORD-1950,"Chen, William","Chen, William",william.chen914@yahoo.com,471-481-1915,Novel,Books,1,368.21,0.25,276.16,,28/04/2024,North,UK,credit card,C. Patel,58,,2,
+ORD-1536,John Wilson,JOHN WILSON,john.wilson393@hotmail.com,,Textbook,Books,6,311.7,0.15,1589.67,15/01/2024,03-28-2024,West,Germany,Cash,E. Garcia,62,M,0,
+ORD-1268,Richard Rodriguez,Richard Rodriguez,richard.rodriguez677@outlook.com,965-742-7048,Lamp,Home,,,0.1,,04/07/2024,07/05/2023,South,Canada,Debit Card,F. Chen,43,F,,
+ORD-1007,Aisha Martinez,Aisha Martinez,aisha.martinez952@outlook.com,(275) 750-4492,Board Game,Toys,6,83.08,0,498.48,17/04/2023,20/04/2023,East,CANADA,paypal,C. Patel,75,Other,5,Repeat customer
+ORD-1138,Mary Anderson,Mary Anderson,mary.anderson664@yahoo.com,N/A,Mouse,Electronics,10,381.64,0,3816.4,23/06/2024,28/06/2024,West,U.S.A.,PayPal,D. Smith,23,male,2,Requested gift wrap
+ORD-1971,Sarah Smith,Sarah Smith,sarah.smith863@hotmail.com,12116919347,Cookbook,Books,6,290.21,0.15,1480.07,13/04/2023,09/05/2023,West,United Kingdom,paypal,D. Smith,37,female,,  Customer complained about packaging  
+ORD-1292,Karen Williams,Karen Williams,karen.williams748@yahoo.com,,Novel,Books,2,196.79,0,393.58,16-Sep-23,24/09/2023,East,Australia,CC,E. Garcia,-5,Male,,Requested gift wrap
+ORD-1281,David Johnson,David Johnson,david.johnson255AT gmail.com,911-681-1638,Tablet,Electronics,5,90.35,0,451.75,31-Jan-23,02-18-2024,,United States,,D. Smith,20,Other,1,N/A
+ORD-1021,"Jackson, Fatima","Jackson, Fatima",fatima.jackson37@hotmail.com,6201928545,Mouse,Electronics,5,150.22,0,751.1,26/09/2024,20/08/2024,East,Japan,paypal,B. Lee,22,male,,
+ORD-1642,Noah Martinez,Noah Martinez,noah.martinez648@outlook.com,944-941-1471,Puzzle,toys,7,301.22,0.1,1897.69,03-23-2023,,West,india,CC,,53,Female,2,  Customer complained about packaging  
+ORD-1889,"Davis, Patricia","Davis, Patricia",patricia.davis236@outlook.com,N/A,Monitor,Electronics,7,497.69,0.2,2787.06,08-Apr-24,15/06/2023,West,France,CC,A. Johnson,53,,6,Requested gift wrap
+ORD-1448,Michael Brown,Michael Brown,michael.brown432@yahoo.com,N/A,Sneakers,Clothing,9,$457.24,0,,22-Jul-24,01/12/2024,North,Australia,PayPal,F. Chen,32,,1,Requested gift wrap
+ORD-1183,Richard Martinez,Richard Martinez,richard.martinez299@gmail.com,,Cushion,Home,2,197.55,0.25,296.33,27/07/2023,04-14-2024,South,Germany,Cash,D. Smith,,Female,5,Loyalty member
+ORD-1375,David Jones,David Jones,david.jones572@yahoo.com,(337) 573-7506,Tablet,Electronics,1,470.16,0.15,399.64,17/01/2024,31/08/2023,North,USA,,C. Patel,33,female,2,Loyalty member
+ORD-1569,Karen Müller,Karen Müller,,N/A,Cookware Set,Home,-6,467.86,0.15,-2386.09,23/05/2023,27/12/2023,North,UK,paypal,A. Johnson,21,Male,1,VIP client
+ORD-1213,Linda Taylor,Linda Taylor,linda.taylor733@yahoo.com,(408) 217-6937,Lego Set,Toys,2,434.05,0.2,694.48,22/05/2023,21/12/2024,North,USA,credit card,A. Johnson,48,Male,3,
+ORD-1980,"Jones, Linda","Jones, Linda",linda.jones799@gmail.com,(562) 938-2421,Action Figure,Toys,1,216.74,0,216.74,27/09/2023,07/12/2023,West,United Kingdom,Bank Transfer,A. Johnson,65,M,1,Loyalty member
+ORD-1647,  Aisha Perez  ,  Aisha Perez  ,aisha.perez943@yahoo.com,2366230899,Cushion,Home,2,416.26,0.2,666.02,08-Nov-23,19/07/2024,North,U.S.A.,PayPal,E. Garcia,24,,2,
+ORD-1016,Linda Anderson,Linda Anderson,linda.anderson15@gmail.com,unknown,Hat,Clothing,,241.96,0,,06/10/2024,07-30-2024,South,Germany,Bank Transfer,D. Smith,37,male,1,Requested gift wrap
+ORD-1668,Susan O'Connor,SUSAN O'CONNOR,,13348462169,Cookware Set,Home,1,61.21,0.15,52.03,24/04/2023,31/07/2024,Central,Brazil,Credit Card,C. Patel,19,M,3,VIP client
+ORD-1931,Liam Jackson,Liam Jackson,liam.jackson83@hotmail.com,,Action Figure,toys,8,145.55,0.25,873.3,15/05/2023,13/06/2023,South,germany,,F. Chen,55,M,6,VIP client
+ORD-1445,Priya Brown,Priya Brown,priya.brown278@hotmail.com,(602) 695-5493,Cushion,Home,7,24.12,0.2,135.07,02/07/2023,05/07/2023,East,France,CC,C. Patel,49,male,0,
+ORD-1497,"White, Mohammed","White, Mohammed",mohammed.white395@outlook.com,,Action Figure,Toys,1,379.92,0.1,341.93,26/01/2024,09/12/2023,West,United States,paypal,F. Chen,27,female,4,  Customer complained about packaging  
+ORD-1420,  Noah Jackson  ,  Noah Jackson  ,noah.jackson353@hotmail.com,unknown,Jeans,Clothing,3,,0.15,,08-16-2023,21/08/2023,Central,India,credit card,E. Garcia,0,,2,N/A
+ORD-1008,"Khan, Robert","Khan, Robert",robert.khan166@outlook.com,,Dress,clothing,6,157.59,0.05,898.26,27-Jul-24,08/06/2023,,Australia,Bank Transfer,,65,Female,,Repeat customer
+ORD-1661,William Perez,William Perez,william.perez32@hotmail.com,,Mouse,Electronics,3,,0,,09-Aug-24,19/07/2023,South,Germany,Debit Card,,53,,4,Loyalty member
+ORD-1643,Mary Anderson,MARY ANDERSON,mary.anderson815@hotmail.com,N/A,Mouse,Electronics,-3,418.27,0.25,-941.11,24/11/2024,22/05/2024,Central,UK,Cash,D. Smith,61,M,5,Repeat customer
+ORD-1764,Emma Thomas,EMMA THOMAS,emma.thomas932@outlook.com,,Mouse,Electronics,3,124.35 USD,15%,317.09,04-Sep-24,05-29-2023,South,Aus.,paypal,D. Smith,65,F,3,Loyalty member
+ord-1487,James White,JAMES WHITE,JAMES.WHITE428@OUTLOOK.COM,(468) 550-1862,Board Game,Toys,3,14.29,0.05,40.73,01/07/2023,19/04/2024,Central,USA,Bank Transfer,E. Garcia,27,female,,
+ORD-1296,Sofia Müller,Sofia Müller,sofia.Müller160@hotmail.com,N/A,Vacuum Cleaner,Home,,191.68,0,,04/04/2024,17/08/2023,North,U.S.A.,Debit Card,B. Lee,65,Other,5,N/A
+ORD-1240,"Williams, Karen","Williams, Karen",karen.williams491@gmail.com,865-558-8069,Biography,Books,-4,406.62,0.25,-1219.86,16-Mar-24,29/04/2023,Central,CANADA,Cash,A. Johnson,33,F,,N/A
+ORD-1509,James White,James White,james.white162@outlook.com,unknown,Board Game,Toys,2,-25.62,0.25,-38.43,10-30-2023,07/10/2023,North,France,paypal,B. Lee,50,,2,N/A
+ORD-1356,Emma Wilson,Emma Wilson,emma.wilson838@outlook.com,8118067341,Puzzle,Toys,9,62.34,0.05,533.01,17/07/2024,17/02/2023,East,UK,Cash,F. Chen,,female,2,
+ORD-1319,William Thomas,William Thomas,,,Cushion,Home,4,85.19,0.15,289.65,03/11/2024,,South,India,Credit Card,E. Garcia,150,Male,5,VIP client
+ORD-1975,Robert Perez,Robert Perez,robert.perez423AT gmail.com,(779) 733-3613,Lamp,Home,9,-223.77,0.1,-1812.54,21/06/2023,12/10/2023,South,germany,credit card,B. Lee,29,female,5,Requested gift wrap
+ord-1233,  Barbara Chen  ,  Barbara Chen  ,barbara.chen52@hotmail.com,N/A,T-Shirt,Clothing,3,44.96,0.2,107.9,09-25-2023,27/06/2023,East,CANADA,paypal,E. Garcia,30,,0,VIP client
+ORD-1316,Mohammed Thomas,MOHAMMED THOMAS,mohammed.thomas109@yahoo.com,933-200-9265,Mouse,Electronics,2,154.91,,309.82,27/11/2024,08/04/2024,,France,Cash,B. Lee,37,,1,Loyalty member
+ORD-1618,Patricia Nguyen,Patricia Nguyen,,N/A,Biography,Books,5,337.82,0.25,1266.82,02/10/2023,20/07/2023,West,Aus.,Bank Transfer,E. Garcia,70,,3,
+ORD-1877,Fatima Jones,Fatima Jones,fatima.jones891@yahoo.com,756-649-9636,Lego Set,Toys,4,153.66,0.25,460.98,04-Feb-23,16/06/2024,North,Aus.,Credit Card,A. Johnson,52,male,,Repeat customer
+ORD-1577,Richard Martinez,Richard Martinez,richard.martinez880@yahoo.com,7848937517,Cushion,Home,3,$149.94,0.1,404.84,25/12/2024,12/09/2023,East,USA,Debit Card,E. Garcia,48,Female,,Repeat customer
+ORD-1464,David Williams,DAVID WILLIAMS,david.williams569@hotmail.com,16939561266,Tablet,Electronics,1,142.48,0.1,128.23,19-Feb-24,24/02/2023,South,United States,Debit Card,E. Garcia,23,M,4,N/A
+ORD-1186,  James Johnson  ,  James Johnson  ,james.johnson786@yahoo.com,,Laptop,Electronics,4,,0,,01/10/2024,09/02/2024,South,United States,Bank Transfer,A. Johnson,42,male,,Repeat customer
+ORD-1707,Wei Thomas,Wei Thomas,WEI.THOMAS619@HOTMAIL.COM,17671010760,Cushion,Home,6,$112.51,,675.06,23/04/2024,21/01/2024,South,Japan,PayPal,,29,male,0,Loyalty member
+ORD-1581,James Anderson,James Anderson,james.anderson264@gmail.com,2490227163,Jacket,Clothing,1,163.72,0,163.72,09-29-2023,08/01/2024,South,India,credit card,D. Smith,45,,2,N/A
+ORD-1609,Michael Johnson,Michael Johnson,michael.johnson523@hotmail.com,5894023152,Comic Book,books,7,486.92,0,3408.44,05/04/2024,12/01/2024,South,Brazil,paypal,D. Smith,35,male,0,  Customer complained about packaging  
+ORD-1714,Noah Chen,Noah Chen,noah.chen952@hotmail.com,14323153406,Textbook,Books,3,361.8,0.15,922.59,06/04/2023,,North,United Kingdom,PayPal,E. Garcia,72,Male,3,
+ORD-1928,"Johnson, Liam","Johnson, Liam",,unknown,T-Shirt,Clothing,10,481.23,0.2,3849.84,08-Oct-23,13/09/2024,East,Australia,Bank Transfer,D. Smith,150,male,,
+ORD-1311,Aisha Chen,Aisha Chen,aisha.chen523@outlook.com,,Action Figure,Toys,10,441.42,0,4414.2,07-23-2024,13/06/2023,East,germany,Bank Transfer,C. Patel,999,Female,1,  Customer complained about packaging  
+ORD-1895,David Brown,DAVID BROWN,david.brown564@outlook.com,,Jacket,clothing,7,43.31,0,303.17,07/03/2023,18/09/2024,South,India,Bank Transfer,A. Johnson,52,Other,0,VIP client
+ORD-1513,Jessica Davis,JESSICA DAVIS,jessica.davis727@hotmail.com,,Hat,Clothing,five,214.52,0,,11/09/2024,14/09/2024,West,U.S.A.,Cash,F. Chen,39,,,  Customer complained about packaging  
+ORD-1274,  Linda Perez  ,  Linda Perez  ,linda.perez489@gmail.com,689-319-8240,Mouse,Electronics,9,9.75,0.05,83.36,01/01/2023,09/07/2024,South,France,paypal,E. Garcia,33,,5,Loyalty member
+ORD-1282,Mohammed Martin,Mohammed Martin,,(629) 267-2841,Textbook,Books,9,5.36,0.15,41,19/05/2024,13/08/2023,South,UK,Bank Transfer,E. Garcia,24,male,,Loyalty member
+ORD-1541,"Jones, Emma","Jones, Emma",emma.jones215@gmail.com,unknown,Mouse,Electronics,10,44.52,0.25,333.9,11/04/2023,17/01/2023,,U.S.A.,paypal,B. Lee,71,male,,VIP client
+ORD-1102,Sofia O'Connor,Sofia O'Connor,sofia.o'connor21@yahoo.com,N/A,Socks,Clothing,6,445.37,0,2672.22,19/09/2024,15/03/2023,South,germany,Bank Transfer,D. Smith,67,,6,  Customer complained about packaging  
+ORD-1753,Wei Müller,Wei Müller,wei.Müller27@outlook.com,(324) 774-8145,Action Figure,Toys,1,$220.82,0,,23/07/2024,20/02/2023,South,Canada,Credit Card,,69,,6,Loyalty member
+ORD-1142,Robert Müller,Robert Müller,ROBERT.Müller89@HOTMAIL.COM,2379882490,Biography,Books,9,103.63,0.1,839.4,,03/01/2023,West,France,Bank Transfer,F. Chen,59,male,6,Requested gift wrap
+ORD-1237,Elizabeth Taylor,Elizabeth Taylor,elizabeth.taylor860@outlook.com,unknown,Doll,Toys,6,$415.79,0,2494.74,19-Apr-23,05/02/2024,South,India,Bank Transfer,A. Johnson,,Female,6,
+ORD-1497,"White, Mohammed","White, Mohammed",mohammed.white395@outlook.com,,Action Figure,Toys,1,379.92,0.1,341.93,26/01/2024,09/12/2023,West,United States,paypal,F. Chen,27,female,4,  Customer complained about packaging  
+ORD-1688,Liam O'Connor,LIAM O'CONNOR,liam.o'connor485@hotmail.com,,Puzzle,Toys,1,124.78,,124.78,22/03/2024,23/01/2023,South,USA,Cash,F. Chen,28,Male,1,
+ORD-1859,Richard Wilson,Richard Wilson,richard.wilson5@yahoo.com,unknown,Keyboard,Electronics,5,483.33,0.15,2054.15,15/06/2024,08/04/2024,South,India,paypal,,41,Female,1,Loyalty member
+ORD-1778,  William O'Connor  ,  William O'Connor  ,william.o'connor302@hotmail.com,4071993883,Lamp,Home,5,$144.74,,723.7,19-May-23,20/03/2024,West,CANADA,CC,B. Lee,68,female,5,  Customer complained about packaging  
+ORD-1200,Robert Kim,ROBERT KIM,robert.kim77@yahoo.com,,Cookware Set,Home,3,497.7,0,1493.1,,10/09/2024,North,india,credit card,A. Johnson,41,M,4,
+ORD-1909,  William Martin  ,  William Martin  ,william.martin833@gmail.com,,Jeans,Clothing,3,264.24,0.1,713.45,06/05/2024,28/12/2023,Central,UK,PayPal,A. Johnson,45,M,3,  Customer complained about packaging  
+ORD-1318,Thomas Jackson,Thomas Jackson,thomas.jackson463@hotmail.com,unknown,Socks,Clothing,,-404.37,0,,20/05/2024,18/12/2024,South,United States,CC,,62,female,0,Requested gift wrap
+ORD-1294,John Wilson,John Wilson,john.wilson145@yahoo.com,,Mouse,Electronics,10,163.67,0.05,1554.86,27-Oct-23,22/01/2024,West,India,paypal,,67,Male,0,Repeat customer
+ORD-1066,  Jessica Nguyen  ,  Jessica Nguyen  ,jessica.nguyen751@yahoo.com,(438) 754-6675,Monitor,electronics,7,267.26,0.1,1683.74,16-Jun-24,17/01/2024,North,India,credit card,A. Johnson,45,male,5,
+ORD-1493,Olivia Johnson,Olivia Johnson,olivia.johnson770@hotmail.com,N/A,Doll,Toys,-7,320.65,0,-2244.55,25/10/2024,17/12/2024,West,india,Bank Transfer,,21,M,1,Loyalty member
+ORD-1885,Mohammed Perez,Mohammed Perez,MOHAMMED.PEREZ87@YAHOO.COM,unknown,Dress,clothing,9,134.1,0,1206.9,03/11/2024,17/02/2023,East,Aus.,CC,F. Chen,66,Male,,Loyalty member
+ORD-1526,David Khan,David Khan,david.khan865@gmail.com,N/A,Comic Book,Books,4,27.13,0.1,97.67,29/10/2024,08-21-2023,South,UK,Cash,D. Smith,70,Female,1,Loyalty member
+ORD-1870,David Kim,David Kim,DAVID.KIM236@GMAIL.COM,706-699-7922,Sneakers,Clothing,9,179.77,0.25,1213.45,08/10/2024,,north,germany,Debit Card,D. Smith,60,M,,Requested gift wrap
+ORD-1491,Aisha Thomas,AISHA THOMAS,aisha.thomas301@hotmail.com,5125625709,Mouse,Electronics,6,236.34,0,1418.04,06-15-2024,,North,Canada,,E. Garcia,37,,,Repeat customer
+ORD-1736,"Müller, Karen","Müller, Karen",karen.Müller933@outlook.com,230-650-2922,Lamp,Home,1,85.86,0,,27/10/2023,11/11/2024,North,India,Debit Card,A. Johnson,37,Male,4,Repeat customer
+ORD-1434,Karen White,Karen White,karen.white364@gmail.com,704-597-5170,Jeans,Clothing,3,76.45,0.2,183.48,02/01/2023,07-27-2023,West,France,CC,E. Garcia,,M,1,
+ORD-1427,Susan Davis,Susan Davis,susan.davis339@hotmail.com,15373974258,Curtains,Home,10,125.02,0.05,1187.69,18/01/2023,04/11/2024,south,india,Debit Card,D. Smith,64,,0,
+ORD-1236,Priya Lee,Priya Lee,priya.lee492@outlook.com,9291362840,Mouse,Electronics,7,197.77 USD,,1384.39,24-Apr-24,06/12/2023,Central,India,credit card,B. Lee,40,,3,
+ORD-1251,"Brown, Linda","Brown, Linda",linda.brown919@outlook.com,(380) 675-6224,Monitor,Electronics,3,247.14,0.2,593.14,22-Nov-23,28/03/2024,North,Australia,Credit Card,D. Smith,32,F,2,
+ORD-1184,Priya O'Connor,Priya O'Connor,priya.o'connor628@outlook.com,unknown,Textbook,Books,3,26.61,0,79.83,20-May-24,20/07/2024,North,Australia,Bank Transfer,C. Patel,31,Female,6,  Customer complained about packaging  
+ORD-1766,Priya Moore,PRIYA MOORE,,unknown,Mouse,Electronics,1,152.28,0.05,144.67,22-Dec-24,14/03/2023,North,Aus.,credit card,,34,male,3,VIP client
+ORD-1673,Richard Rodriguez,Richard Rodriguez,,6615079037,Lego Set,toys,7,$398.47,0.2,2231.43,08-14-2024,28/05/2023,South,germany,Debit Card,C. Patel,33,male,2,  Customer complained about packaging  
+ORD-1725,Sofia Martinez,SOFIA MARTINEZ,sofia.martinez369@outlook.com,(611) 610-7505,Smartwatch,Electronics,4,135.99,0,543.96,03-19-2024,25/09/2023,West,U.S.A.,CC,A. Johnson,37,F,,
+ord-1697,  Susan Garcia  ,  Susan Garcia  ,susan.garcia951@hotmail.com,,Dress,Clothing,5,168.01,0.15,714.04,27/05/2024,25/04/2023,North,germany,paypal,F. Chen,68,M,4,
+ORD-1600,Priya Garcia,Priya Garcia,priya.garcia931AT gmail.com,4922334868,Doll,Toys,3,438.46,0.05,1249.61,09/04/2024,25/09/2023,,Australia,paypal,A. Johnson,75,F,0,Loyalty member
+ORD-1346,Sarah Garcia,SARAH GARCIA,sarah.garcia713@outlook.com,5811647206,Smartphone,Electronics,4,,0,,17/07/2023,28/08/2023,South,France,CC,D. Smith,,F,,
+ORD-1243,  Mohammed Kim  ,  Mohammed Kim  ,mohammed.kim827@hotmail.com,8115324855,Doll,Toys,7,454.32,0.1,2862.22,01/06/2024,,East,germany,Debit Card,A. Johnson,-5,,0,Delayed shipment
+ORD-1206,Sofia Jones,Sofia Jones,sofia.jones632@outlook.com,unknown,Jeans,Clothing,8,59.48,0%,475.84,26/11/2023,14/10/2023,South,Australia,paypal,F. Chen,18,M,,
+ORD-1050,Fatima Martinez,Fatima Martinez,fatima.martinez547@hotmail.com,(939) 680-6246,Jacket,Clothing,1,134.08,0.15,113.97,07-17-2024,15/05/2024,East,Brazil,Debit Card,E. Garcia,59,Female,1,Repeat customer
+ORD-1580,  Mary Dubois  ,  Mary Dubois  ,mary.dubois103@gmail.com,202-300-4850,Doll,Toys,4,$344.14,0.2,1101.25,16-Aug-23,01/09/2023,North,Germany,Bank Transfer,D. Smith,65,,,Loyalty member
+ORD-1147,"Perez, Priya","Perez, Priya",priya.perez760@gmail.com,809-613-3011,Socks,Clothing,8,140.12,0.2,896.77,10/04/2024,16/05/2024,south,U.S.A.,CC,B. Lee,42,male,2,Requested gift wrap
+ORD-1830,Michael Khan,MICHAEL KHAN,michael.khan503@hotmail.com,15437638887,Smartwatch,Electronics,1,14.14,0.1,12.73,29/11/2023,08-23-2023,North,United Kingdom,Credit Card,,999,female,0,  Customer complained about packaging  
+ORD-1835,William Martin,William Martin,william.martin918@gmail.com,,Monitor,Electronics,6,100.92,0.25,454.14,03/09/2024,12-16-2023,Central,Germany,Credit Card,E. Garcia,50,M,,Delayed shipment
+ORD-1844,Thomas Perez,THOMAS PEREZ,THOMAS.PEREZ670@HOTMAIL.COM,N/A,Comic Book,Books,5,30.02,0,150.1,01/07/2023,10-28-2024,South,CANADA,,E. Garcia,36,M,,VIP client
+ORD-1841,Elizabeth Kim,Elizabeth Kim,elizabeth.kim38@outlook.com,N/A,Tablet,Electronics,4,219.79,0.2,703.33,19-Dec-23,04/09/2023,Central,Aus.,Debit Card,C. Patel,46,female,6,N/A
+ORD-1837,Charles Martin,Charles Martin,charles.martin590@yahoo.com,(558) 500-3061,Board Game,Toys,3,451.98,0,1355.94,06/03/2023,04/04/2024,central,United Kingdom,PayPal,F. Chen,46,Other,,Repeat customer
+ORD-1625,Sarah Rodriguez,Sarah Rodriguez,sarah.rodriguez571@outlook.com,(209) 597-5584,Jacket,Clothing,10,421.81,0.05,4007.2,04/07/2024,05-26-2024,,germany,Credit Card,F. Chen,73,F,2,N/A
+ORD-1793,Priya Martin,Priya Martin,priya.martin75@yahoo.com,(872) 447-6376,Cushion,Home,10,105.65,0.2,845.2,05-25-2023,01/02/2024,Central,UK,Bank Transfer,,45,,,VIP client
+ORD-1273,John Wilson,John Wilson,john.wilson212@gmail.com,8740555974,Tablet,Electronics,6,$168.11,0,1008.66,11/09/2023,07/07/2023,West,germany,paypal,B. Lee,64,M,0,
+ORD-1090,Sofia Rodriguez,Sofia Rodriguez,sofia.rodriguez462@gmail.com,,Smartphone,Electronics,10,253.9,0.25,,10/06/2023,05/02/2024,South,Aus.,Credit Card,E. Garcia,,Other,0,N/A
+ORD-1159,David O'Connor,David O'Connor,david.o'connor73@gmail.com,2383060868,Jeans,Clothing,7,64.7,0,452.9,24-Jul-23,02/02/2024,Central,Aus.,Debit Card,D. Smith,150,F,3,Loyalty member
+ORD-1802,Joseph O'Connor,Joseph O'Connor,joseph.o'connor662@yahoo.com,8607794283,Hat,Clothing,5,16.9,0.2,67.6,29/07/2024,01/12/2024,Central,india,Debit Card,F. Chen,,female,,VIP client
+ORD-1459,Karen Moore,Karen Moore,karen.moore771@yahoo.com,,Lego Set,Toys,9,75.55,0.1,611.95,24/04/2023,12/03/2023,West,USA,Debit Card,,37,M,3,
+ORD-1775,Charles Garcia,Charles Garcia,charles.garcia23@gmail.com,(295) 723-7979,Vacuum Cleaner,Home,2,$408.72,0,817.44,,05/10/2023,West,United Kingdom,Cash,,,female,4,  Customer complained about packaging  
+ORD-1403,Barbara Jones,Barbara Jones,barbara.jones286@outlook.com,,Doll,Toys,8,-110.54,,-884.32,17-Sep-24,07/07/2023,East,Aus.,CC,,74,M,,N/A
+ORD-1210,Susan Anderson,Susan Anderson,susan.anderson491@yahoo.com,N/A,Cookbook,Books,1,345.25,0.2,276.2,13/01/2023,29/01/2024,North,USA,Debit Card,A. Johnson,35,Male,1,Requested gift wrap
+ord-1071,Priya Perez,Priya Perez,priya.perez790AT gmail.com,N/A,Hat,Clothing,8,491.28,0.15,3340.7,03/11/2023,,West,india,CC,C. Patel,52,F,3,Loyalty member
+ord-1397,John Müller,John Müller,john.Müller382@gmail.com,N/A,Lamp,Home,2,141.8,0.15,241.06,,23/07/2023,,germany,Cash,E. Garcia,42,Male,1,  Customer complained about packaging  
+ORD-1466,Mary Rodriguez,Mary Rodriguez,,,Dress,Clothing,-2,92.01,0.2,,28/09/2023,12/01/2023,West,germany,paypal,A. Johnson,74,M,6,  Customer complained about packaging  
+ORD-1992,Richard Jackson,Richard Jackson,richard.jackson82@hotmail.com,(335) 230-6009,Lamp,Home,3,451.57,0.25,1016.03,22-Nov-24,04/10/2023,Central,United States,CC,B. Lee,54,male,2,N/A
+ORD-1527,Joseph Lee,Joseph Lee,joseph.lee904@hotmail.com,18126133833,Lamp,Home,8,494.89,0,3959.12,23-Nov-23,25/05/2024,North,Aus.,CC,B. Lee,56,,4,Requested gift wrap
+ORD-1385,Karen Taylor,Karen Taylor,karen.taylor664@outlook.com,814-886-7938,Doll,Toys,7,241.18,0,1688.26,09/03/2024,15/02/2023,South,Germany,Cash,C. Patel,24,Other,3,
+ORD-1962,Susan Rodriguez,SUSAN RODRIGUEZ,susan.rodriguez103@hotmail.com,571-277-1620,Laptop,Electronics,7,71.28,0,498.96,19-Jun-23,29/08/2023,East,germany,paypal,B. Lee,23,Female,2,
+ORD-1879,Jessica Martinez,Jessica Martinez,JESSICA.MARTINEZ908@HOTMAIL.COM,(814) 496-1142,Cookware Set,home,8,432.83,0.25,2596.98,17/01/2023,21/11/2023,Central,Brazil,PayPal,C. Patel,31,,,N/A
+ORD-1471,Patricia Perez,PATRICIA PEREZ,patricia.perez866@hotmail.com,unknown,Smartphone,Electronics,8,64.09,25%,384.54,24/04/2024,21/08/2023,,UK,CC,B. Lee,26,Other,5,Loyalty member
+ORD-1224,"Jackson, Barbara","Jackson, Barbara",barbara.jackson615@hotmail.com,(748) 223-9486,Puzzle,Toys,6,113.78,0,682.68,22-May-24,14/02/2024,South,germany,Bank Transfer,,67,F,6,  Customer complained about packaging  
+ord-1923,Priya Taylor,PRIYA TAYLOR,priya.taylor655@gmail.com,N/A,Cushion,Home,1,278.88,0.15,237.05,13/07/2023,03/02/2023,West,germany,Debit Card,C. Patel,70,,,
+ORD-1194,  Thomas Perez  ,  Thomas Perez  ,thomas.perez734@gmail.com,N/A,Cookbook,Books,2,89.36,0,178.72,15/10/2023,12/11/2024,North,Brazil,credit card,C. Patel,73,Female,,  Customer complained about packaging  
+ord-1231,Noah Davis,Noah Davis,noah.davis47@hotmail.com,973-350-2538,Smartwatch,Electronics,6,-132.38,0.15,-675.14,10/11/2024,04/10/2023,North,Germany,Debit Card,A. Johnson,33,Other,,Delayed shipment
+ord-1439,"Anderson, James","Anderson, James",james.anderson766@outlook.com,,Cookware Set,home,3,$277.17,0.15,706.78,22/09/2024,01/08/2024,West,Canada,CC,B. Lee,72,F,0,  Customer complained about packaging  
+ORD-1401,Mohammed Johnson,Mohammed Johnson,mohammed.johnson409@hotmail.com,2737347395,Jacket,Clothing,8,307.46,0.25,1844.76,07/07/2023,08/04/2024,West,Aus.,Credit Card,A. Johnson,68,Male,2,Requested gift wrap
+ORD-1075,Charles White,Charles White,CHARLES.WHITE177@OUTLOOK.COM,14965734008,Mouse,Electronics,-6,143.77,0,-862.62,11-25-2023,11/09/2024,South,Brazil,Cash,E. Garcia,68,,,VIP client
+ORD-1596,"Johnson, Jessica","Johnson, Jessica",jessica.johnson397@yahoo.com,14920589888,Hat,Clothing,7,360.77,0.05,2399.12,18-Feb-23,08/05/2023,East,Canada,Bank Transfer,D. Smith,33,female,1,N/A
+ORD-1933,"Davis, Mary","Davis, Mary",mary.davis950@gmail.com,5235300307,Textbook,Books,10,430.53,0,4305.3,09-Jun-24,28/05/2023,South,USA,Credit Card,C. Patel,19,,4,N/A
+ORD-1410,Emma Smith,EMMA SMITH,,(552) 365-4697,Action Figure,Toys,7,305.96,0,2141.72,12/03/2024,20/03/2024,Central,Australia,credit card,C. Patel,54,,3,Requested gift wrap
+ORD-1328,Barbara O'Connor,BARBARA O'CONNOR,barbara.o'connor736@hotmail.com,N/A,Cookbook,Books,4,,25%,,15/10/2024,27/08/2024,East,Germany,CC,D. Smith,47,F,6,VIP client
+ORD-1085,Linda Smith,Linda Smith,linda.smith850@hotmail.com,,Sneakers,Clothing,7,465.46,0,3258.22,19/11/2024,06/04/2024,Central,USA,Bank Transfer,D. Smith,50,M,3,Requested gift wrap
+ORD-1432,Linda Smith,Linda Smith,linda.smith734@gmail.com,(795) 959-1268,Mouse,Electronics,3,189.78,0.25,427,02-May-24,24/09/2023,Central,germany,Credit Card,F. Chen,52,,3,Loyalty member
+ORD-1720,Susan Martin,Susan Martin,susan.martin95@gmail.com,(897) 780-7272,Socks,Clothing,7,378.64,0.25,1987.86,11-May-23,12-20-2024,Central,Brazil,Debit Card,C. Patel,65,F,,Requested gift wrap
+ORD-1348,"Lee, Priya","Lee, Priya",PRIYA.LEE116@YAHOO.COM,329-446-1831,Doll,Toys,2,271.1,0.2,433.76,14/08/2023,01/10/2024,Central,Japan,Debit Card,,-5,Male,1,Requested gift wrap
+ORD-1232,Sofia Taylor,SOFIA TAYLOR,sofia.taylor989@outlook.com,471-895-6715,Cushion,Home,5,174.92,0.15,743.41,02/12/2024,03/06/2023,Central,Brazil,paypal,C. Patel,18,Female,1,Loyalty member
+ORD-1143,Charles Jackson,Charles Jackson,charles.jackson890@gmail.com,(465) 366-1958,Jacket,Clothing,3,319.94 USD,0.1,863.84,05/10/2024,05/09/2024,East,France,paypal,F. Chen,41,M,1,VIP client
+ORD-1701,Barbara Moore,Barbara Moore,barbara.moore315@yahoo.com,(214) 393-8739,Laptop,Electronics,4,258.5,0.05,982.3,24/12/2024,11/06/2024,East,india,CC,E. Garcia,46,M,,
+ORD-1682,David Jones,David Jones,david.jones176@outlook.com,,Curtains,Home,10,91.92,0.1,827.28,06/09/2023,21/11/2024,Central,U.S.A.,Debit Card,B. Lee,19,Other,0,  Customer complained about packaging  
+ORD-1831,Sarah Wilson,Sarah Wilson,SARAH.WILSON666@GMAIL.COM,N/A,Mouse,Electronics,10,214.83,0.25,1611.23,02-29-2024,,South,USA,Debit Card,E. Garcia,,F,6,
+ORD-1705,  Elizabeth Anderson  ,  Elizabeth Anderson  ,ELIZABETH.ANDERSON366@YAHOO.COM,unknown,Puzzle,Toys,3,77.01,0.2,184.82,16/05/2023,,Central,Japan,PayPal,A. Johnson,62,Female,0,
+ORD-1331,William Perez,William Perez,william.perez911@hotmail.com,unknown,Doll,Toys,10,219.77,0.2,1758.16,21/09/2023,22/07/2024,South,United Kingdom,credit card,E. Garcia,41,female,5,Requested gift wrap
+ORD-1783,Michael Müller,Michael Müller,michael.Müller461@gmail.com,481-287-6101,Board Game,Toys,3,-189.69,0,,02-Mar-23,29/01/2023,West,UK,paypal,B. Lee,56,Other,1,VIP client
+ORD-1180,Aisha O'Connor,Aisha O'Connor,aisha.o'connor38@outlook.com,18120426531,Comic Book,Books,6,-151.05,0.15,-770.36,05-24-2024,26/01/2023,East,U.S.A.,paypal,E. Garcia,52,F,2,Requested gift wrap
+ORD-1978,Michael O'Connor,MICHAEL O'CONNOR,,215-643-9011,T-Shirt,Clothing,9,$266.01,0.2,1915.27,26/05/2023,24/10/2024,east,UK,,C. Patel,49,male,,
+ORD-1552,"Thomas, Jessica","Thomas, Jessica",jessica.thomas729@yahoo.com,2287318169,Headphones,Electronics,6,399.59,0.2,1918.03,25-Jan-23,04/05/2024,South,Brazil,credit card,E. Garcia,27,,5,N/A
+ORD-1969,"Patel, John","Patel, John",john.patel913@outlook.com,13664937884,T-Shirt,Clothing,4,226.65,0.25,679.95,23/03/2023,20/06/2023,North,Aus.,Debit Card,B. Lee,74,Female,1,
+ORD-1002,"Martinez, Fatima","Martinez, Fatima",fatima.martinez876@hotmail.com,579-563-4432,Cookware Set,Home,2,85.88,0.15,146,02/02/2023,09/03/2023,Central,Brazil,Bank Transfer,F. Chen,47,,0,
+ORD-1858,"Dubois, Jennifer","Dubois, Jennifer",jennifer.dubois36@yahoo.com,788-268-6219,Board Game,Toys,5,413.95,0,,11/12/2024,,South,germany,Credit Card,,48,M,1,  Customer complained about packaging  
+ORD-1912,Liam Williams,LIAM WILLIAMS,liam.williams714@hotmail.com,N/A,Sneakers,Clothing,2,-246.39,0.05,-468.14,29/02/2024,17/08/2024,North,United Kingdom,Credit Card,,24,,5,VIP client
+ORD-1110,Elizabeth White,Elizabeth White,elizabeth.white139@hotmail.com,16388173982,Curtains,Home,10,181.05,0.1,1629.45,03-21-2023,27/06/2023,Central,France,Credit Card,E. Garcia,42,female,,  Customer complained about packaging  
+ORD-1161,  David Dubois  ,  David Dubois  ,david.dubois217@hotmail.com,,Action Figure,toys,-2,205.52,0.15,-349.38,06/11/2023,15/01/2023,North,United States,PayPal,B. Lee,59,,4,Requested gift wrap
+ORD-1319,William Thomas,William Thomas,,,Cushion,Home,4,85.19,0.15,289.65,03/11/2024,,South,India,Credit Card,E. Garcia,150,Male,5,VIP client
+ORD-1840,Richard Wilson,Richard Wilson,richard.wilson902@outlook.com,6071738267,Blender,Home,5,180.94,0,904.7,01/11/2024,19/02/2023,East,UK,credit card,D. Smith,48,,,Requested gift wrap
+ORD-1456,Olivia Müller,Olivia Müller,olivia.Müller739AT gmail.com,804-715-9564,Mouse,Electronics,8,115.11,0.1,828.79,29/09/2024,24/12/2023,West,United Kingdom,Bank Transfer,C. Patel,,male,2,VIP client
+ORD-1692,"White, Richard","White, Richard",richard.white992@yahoo.com,,Jeans,Clothing,-1,$263.84,0,-263.84,02/11/2024,22/07/2023,East,India,Cash,,49,,0,N/A
+ORD-1935,Karen Johnson,KAREN JOHNSON,KAREN.JOHNSON970@YAHOO.COM,700-870-9679,Action Figure,Toys,8,7.17 USD,0,57.36,02-Dec-23,08/05/2024,Central,Canada,CC,D. Smith,28,Male,6,VIP client
+ORD-1173,"Lee, Susan","Lee, Susan",susan.lee721@gmail.com,(751) 231-8293,Monitor,Electronics,7,385.14 USD,0.25,,01-21-2023,12-27-2024,Central,Germany,PayPal,C. Patel,20,F,1,Delayed shipment
+ORD-1129,Fatima Lee,Fatima Lee,fatima.lee700@yahoo.com,13927669906,Curtains,Home,1,422.9,0,422.9,22/11/2024,25/08/2024,,United States,,A. Johnson,51,F,5,
+ORD-1366,Wei Garcia,Wei Garcia,wei.garcia631@gmail.com,,Textbook,Books,8,458.08,0.15,3114.94,09/02/2023,20/06/2024,South,Aus.,Credit Card,A. Johnson,60,Other,,
+ORD-1481,Aisha Martinez,Aisha Martinez,AISHA.MARTINEZ211@HOTMAIL.COM,N/A,Lego Set,Toys,1,209.33,0,209.33,17/02/2023,03-21-2023,East,USA,paypal,E. Garcia,20,M,,Delayed shipment
+ORD-1815,Patricia Anderson,Patricia Anderson,patricia.anderson640@outlook.com,N/A,Jacket,Clothing,5,223.87,0.25,839.51,04/01/2024,04/03/2023,North,U.S.A.,PayPal,D. Smith,74,F,1,
+ORD-1170,Emma Smith,Emma Smith,emma.smith959@hotmail.com,unknown,Lego Set,Toys,9,$431.68,20%,3108.1,01-27-2024,12/04/2023,South,United Kingdom,paypal,F. Chen,28,M,1,Repeat customer
+ORD-1511,Susan Johnson,Susan Johnson,susan.johnson451@yahoo.com,,Dress,Clothing,8,135.79,0.25,814.74,09/08/2024,21/06/2024,West,India,PayPal,D. Smith,74,female,6,
+ORD-1375,David Jones,David Jones,david.jones572@yahoo.com,(337) 573-7506,Tablet,Electronics,1,470.16,0.15,399.64,17/01/2024,31/08/2023,North,USA,,C. Patel,33,female,2,Loyalty member
+ORD-1825,Emma Perez,Emma Perez,emma.perez56@outlook.com,553-371-1550,Jeans,Clothing,6,60.27,0,361.62,04/11/2023,26/03/2023,East,germany,Cash,D. Smith,60,Other,5,
+ORD-1597,Sarah White,Sarah White,sarah.white508@hotmail.com,unknown,Jacket,Clothing,6,376.2,0.05,2144.34,16/10/2023,03/06/2023,West,France,CC,C. Patel,23,F,4,Repeat customer
+ORD-1078,"Patel, Charles","Patel, Charles",charles.patel836@yahoo.com,4885653126,Board Game,Toys,9,133.03,0.15,1017.68,11-Nov-23,12/06/2023,East,USA,credit card,B. Lee,50,,5,  Customer complained about packaging  
+ORD-1506,Priya White,Priya White,priya.white209@outlook.com,,Dress,Clothing,,450.5,0.25,,26/11/2024,21/09/2024,East,CANADA,Debit Card,D. Smith,24,,,N/A
+ORD-1679,"Moore, Linda","Moore, Linda",linda.moore494@outlook.com,(468) 640-2286,Cookbook,Books,9,312.64,0.25,2110.32,04-26-2024,04/12/2023,West,Germany,,E. Garcia,26,F,,Repeat customer
+ORD-1389,David O'Connor,DAVID O'CONNOR,DAVID.O'CONNOR114@YAHOO.COM,6272135345,Hat,Clothing,1,$342.97,0.2,274.38,27/12/2024,08-16-2024,Central,USA,Credit Card,F. Chen,54,,5,VIP client
+ORD-1855,David Anderson,David Anderson,david.anderson995@gmail.com,17391339366,Smartwatch,Electronics,-1,393.25 USD,0.05,-373.59,03/08/2024,11/02/2023,Central,Canada,Debit Card,E. Garcia,60,male,3,Loyalty member
+ORD-1947,William Smith,WILLIAM SMITH,,,Vacuum Cleaner,Home,8,158.51,0.2,1014.46,24/11/2023,05-17-2024,west,Aus.,PayPal,E. Garcia,52,,6,
+ord-1674,Charles White,Charles White,charles.white632@gmail.com,,Mouse,electronics,9,449.71 USD,0.25,3035.54,20/10/2023,19/08/2023,Central,India,CC,F. Chen,36,female,2,Requested gift wrap
+ORD-1176,Elizabeth White,ELIZABETH WHITE,elizabeth.white68@gmail.com,(832) 970-7735,Socks,Clothing,-10,440.57,0.25,-3304.27,13/01/2023,30/08/2024,South,india,CC,D. Smith,29,Male,3,
+ORD-1706,"Thomas, Wei","Thomas, Wei",wei.thomas818@gmail.com,,Textbook,Books,9,324.89,0.1,2631.61,10/09/2023,02/01/2024,North,France,Debit Card,D. Smith,28,Other,4,Loyalty member
+ORD-1777,Liam Patel,Liam Patel,liam.patel282@yahoo.com,18594128251,Sneakers,Clothing,10,307.96,0.05,2925.62,08-24-2023,11/12/2024,East,United States,,,49,,2,Loyalty member
+ORD-1748,  James White  ,  James White  ,james.white919@outlook.com,19746301142,Socks,Clothing,5,26.64,0,133.2,14/02/2023,16/02/2024,,United Kingdom,paypal,C. Patel,39,M,1,Delayed shipment
+ORD-1201,"Taylor, Linda","Taylor, Linda",linda.taylor802@hotmail.com,(741) 557-5620,Board Game,Toys,1,175.86,0.2,,09/06/2024,27/05/2023,East,Aus.,PayPal,D. Smith,63,female,6,N/A
+ORD-1533,Susan Garcia,SUSAN GARCIA,susan.garcia968@gmail.com,,Lego Set,Toys,6,420.28,0.2,2017.34,03-15-2023,,North,Canada,Bank Transfer,F. Chen,62,Male,,VIP client
+ORD-1285,Michael Rodriguez,Michael Rodriguez,michael.rodriguez993@outlook.com,938-507-1005,Smartwatch,Electronics,5,38.07,0.05,180.83,28/08/2024,25/12/2023,East,United Kingdom,PayPal,F. Chen,,Female,0,
+ORD-1418,"Müller, Barbara","Müller, Barbara",barbara.Müller287@outlook.com,unknown,Novel,Books,4,$408.85,0.2,1308.32,16-Aug-23,16/05/2023,East,United States,credit card,A. Johnson,59,female,3,Loyalty member
+ORD-1545,Noah Jones,Noah Jones,NOAH.JONES367@HOTMAIL.COM,(943) 969-5390,Comic Book,Books,4,468.33 USD,0.15,1592.32,30/05/2023,27/06/2024,North,UK,Cash,E. Garcia,20,F,1,VIP client
+ORD-1929,Charles Rodriguez,CHARLES RODRIGUEZ,charles.rodriguez709@outlook.com,(956) 730-3610,Textbook,Books,2,194.43,0.15,330.53,16-Feb-24,01-26-2024,East,France,paypal,E. Garcia,34,,1,N/A
+ORD-1708,Karen Williams,Karen Williams,,,Laptop,Electronics,5,364.99,0.1,1642.46,25/07/2024,22/07/2023,Central,U.S.A.,CC,,21,Male,4,Loyalty member
+ORD-1377,Mary Brown,MARY BROWN,mary.brown764@outlook.com,,T-Shirt,Clothing,1,463.14,,463.14,12/12/2023,07/11/2024,East,France,Debit Card,C. Patel,19,,3,
+ORD-1932,Jessica Lee,Jessica Lee,jessica.lee433@hotmail.com,,Doll,Toys,1,146.85,0,146.85,19/02/2024,10/08/2023,North,United Kingdom,Cash,F. Chen,20,M,1,  Customer complained about packaging  
+ORD-1153,"Rodriguez, Linda","Rodriguez, Linda",linda.rodriguez960@hotmail.com,,Action Figure,Toys,1,278.6,0,278.6,09-Jan-23,09-19-2023,South,Canada,CC,,67,male,2,Loyalty member
+ORD-1863,Aisha Martin,AISHA MARTIN,aisha.martin674@gmail.com,270-299-7732,Comic Book,Books,1,456.73,0.1,411.06,22/12/2023,14/07/2023,North,germany,Cash,,29,M,1,Delayed shipment
+ORD-1287,Liam Jackson,Liam Jackson,liam.jackson507@hotmail.com,unknown,Comic Book,Books,10,194.38,0,1943.8,19/11/2024,08/02/2024,West,USA,Bank Transfer,F. Chen,65,Male,4,VIP client
+ORD-1848,"Chen, Thomas","Chen, Thomas",thomas.chen74@gmail.com,unknown,Vacuum Cleaner,Home,8,,0.15,,30/12/2024,06/09/2024,Central,Canada,Cash,,28,M,4,N/A
+ORD-1910,"White, James","White, James",james.white611@gmail.com,,Comic Book,Books,10,272.45,0.05,2588.28,01/04/2024,08/11/2024,East,United States,CC,A. Johnson,18,female,,N/A
+ORD-1572,Noah Rodriguez,Noah Rodriguez,noah.rodriguez806@yahoo.com,unknown,Lego Set,Toys,7,-415.79,0.25,,04/06/2024,12/06/2023,Central,germany,paypal,F. Chen,45,,1,
+ORD-1092,David Jackson,David Jackson,david.jackson368@gmail.com,19983114349,Dress,Clothing,2,317.66,0,635.32,28/04/2024,17/08/2023,East,U.S.A.,Bank Transfer,A. Johnson,60,M,0,VIP client
+ORD-1735,Jennifer Martin,Jennifer Martin,jennifer.martin11@yahoo.com,17350260063,Keyboard,Electronics,9,474.34,0.15,,10/07/2023,,East,USA,credit card,B. Lee,31,M,,  Customer complained about packaging  
+ORD-1634,Sofia Lee,Sofia Lee,sofia.lee72@outlook.com,unknown,Textbook,Books,5,442.25,0.2,1769,12-29-2024,14/06/2024,Central,Germany,paypal,F. Chen,19,,,Repeat customer
+ORD-1489,Emma Taylor,Emma Taylor,emma.taylor489@gmail.com,14595900417,Dress,Clothing,5,-429.88,0,-2149.4,13/07/2023,07/07/2023,East,germany,paypal,D. Smith,28,female,4,N/A
+ORD-1903,"Thomas, Patricia","Thomas, Patricia",patricia.thomas211@hotmail.com,(325) 459-8750,Lamp,Home,7,67.83,0.1,427.33,06/07/2024,18/08/2023,Central,Australia,Debit Card,F. Chen,45,,5,  Customer complained about packaging  
+ORD-1252,James Kim,James Kim,james.kim389@hotmail.com,unknown,Tablet,Electronics,4,360.32,0.05,,23/06/2024,11/05/2024,east,Germany,Credit Card,A. Johnson,70,M,5,Requested gift wrap
+ORD-1799,Joseph Taylor,JOSEPH TAYLOR,joseph.taylor245@gmail.com,7667671732,Novel,Books,4,12.06,0,48.24,02-May-24,18/10/2023,West,France,CC,B. Lee,36,F,4,VIP client
+ORD-1334,Elizabeth Chen,Elizabeth Chen,ELIZABETH.CHEN247@GMAIL.COM,(351) 310-8355,Jeans,Clothing,5,360.73,0.1,1623.29,02/04/2023,07-16-2023,North,India,Debit Card,D. Smith,60,female,6,VIP client
+ORD-1063,John Davis,John Davis,john.davis615@gmail.com,17177349941,Doll,Toys,7,477.56,0,3342.92,05-Aug-24,30/11/2024,north,germany,,A. Johnson,68,,,  Customer complained about packaging  
+ORD-1019,William Lee,William Lee,WILLIAM.LEE295@GMAIL.COM,926-362-6091,Action Figure,Toys,2,473.8,0.1,852.84,12/04/2024,15/07/2023,South,india,Cash,E. Garcia,35,male,6,VIP client
+ORD-1849,Elizabeth Martinez,Elizabeth Martinez,elizabeth.martinez935@yahoo.com,17199000801,Doll,Toys,five,$116.26,0.2,,26/02/2024,27/08/2024,North,germany,CC,C. Patel,150,M,4,Loyalty member
+ORD-1289,Barbara Nguyen,Barbara Nguyen,barbara.nguyen173@hotmail.com,N/A,Curtains,Home,7,357.27,0.15,2125.76,04-17-2023,03-26-2023,West,United Kingdom,,B. Lee,71,F,6,Delayed shipment
+ORD-1967,Jessica Martin,Jessica Martin,jessica.martin508@gmail.com,unknown,Monitor,Electronics,6,92.22,0,553.32,21/09/2024,02/01/2023,Central,U.S.A.,credit card,A. Johnson,47,M,4,  Customer complained about packaging  
+ORD-1823,Susan Johnson,SUSAN JOHNSON,,289-427-8720,Doll,toys,3,465.25,0.25,1046.81,17-Dec-23,01/01/2024,Central,UK,Cash,F. Chen,34,Female,2,Repeat customer
+ORD-1771,  John Jones  ,  John Jones  ,john.jones622@yahoo.com,242-484-9301,Cookbook,books,6,253.14,0.25,1139.13,22/07/2024,15/08/2024,North,UK,Cash,,38,Female,0,
+ORD-1864,Olivia Rodriguez,OLIVIA RODRIGUEZ,olivia.rodriguez379@outlook.com,3678228905,Comic Book,Books,-4,425.44,0.1,-1531.58,25-Jun-24,24/12/2024,South,United Kingdom,,B. Lee,35,,6,  Customer complained about packaging  
+ORD-1952,"Patel, Jennifer","Patel, Jennifer",jennifer.patel196@yahoo.com,N/A,Lamp,Home,2,116.14,0,232.28,11/09/2024,27/12/2023,Central,France,CC,E. Garcia,71,Female,,
+ORD-1433,"Dubois, Thomas","Dubois, Thomas",thomas.dubois185@hotmail.com,15060643295,Puzzle,Toys,8,470.54,0,3764.32,12-14-2024,20/07/2024,central,U.S.A.,CC,,70,F,3,
+ORD-1023,Olivia Garcia,Olivia Garcia,olivia.garcia845@hotmail.com,(679) 277-3306,Socks,Clothing,7,$396.39,0,2774.73,21-Aug-24,16/01/2024,west,Australia,PayPal,F. Chen,70,Other,2,VIP client
+ord-1621,James Martin,James Martin,JAMES.MARTIN797@OUTLOOK.COM,9135659728,Textbook,Books,9,$303.83,0.2,2187.58,02/03/2024,,Central,USA,paypal,D. Smith,,M,,
+ORD-1963,Jessica Taylor,JESSICA TAYLOR,jessica.taylor798@gmail.com,16220539343,Jeans,Clothing,,306.85,0,,08-29-2023,09/04/2023,West,Australia,Bank Transfer,A. Johnson,49,Male,1,  Customer complained about packaging  
+ORD-1189,Elizabeth Martinez,Elizabeth Martinez,ELIZABETH.MARTINEZ991@OUTLOOK.COM,3622284281,Textbook,Books,10,$397.81,0.2,3182.48,04/11/2023,20/07/2024,West,Brazil,credit card,F. Chen,48,Male,1,N/A
+ORD-1346,Sarah Garcia,SARAH GARCIA,sarah.garcia713@outlook.com,5811647206,Smartphone,Electronics,4,,0,,17/07/2023,28/08/2023,South,France,CC,D. Smith,,F,,
+ORD-1811,  Jennifer O'Connor  ,  Jennifer O'Connor  ,,N/A,Smartwatch,Electronics,9,330.53,0.1,2677.29,12-Dec-24,02/03/2024,East,United States,credit card,E. Garcia,27,male,,Requested gift wrap
+ORD-1259,Patricia Johnson,Patricia Johnson,,,Board Game,Toys,4,337.64,0.15,1147.98,14/11/2024,28/05/2024,North,CANADA,Bank Transfer,F. Chen,,male,0,
+ORD-1228,Charles Jackson,CHARLES JACKSON,CHARLES.JACKSON288@YAHOO.COM,unknown,Monitor,Electronics,4,-43.62,0.05,-165.76,15/12/2023,24/06/2024,East,UK,Debit Card,C. Patel,42,,4,  Customer complained about packaging  
+ORD-1108,Karen Martinez,Karen Martinez,KAREN.MARTINEZ657@GMAIL.COM,232-406-2753,Cookbook,Books,10,313.87 USD,0.05,2981.76,02-Aug-23,23/03/2023,North,india,Cash,A. Johnson,70,Female,5,Requested gift wrap
+ORD-1743,Priya Williams,Priya Williams,priya.williams191@hotmail.com,,Biography,Books,1,343.69,0.25,257.77,30/11/2024,11/06/2023,South,U.S.A.,paypal,C. Patel,42,female,4,Requested gift wrap
+ord-1336,"Khan, Charles","Khan, Charles",charles.khan65@outlook.com,522-805-4651,Biography,Books,1,$200.43,,200.43,11/02/2024,03-19-2023,,France,Credit Card,E. Garcia,31,Female,4,  Customer complained about packaging  
+ORD-1310,Priya Jones,Priya Jones,,N/A,Hat,Clothing,6,376.67,0.2,1808.02,01-Aug-23,25/09/2023,central,Germany,CC,B. Lee,66,M,0,
+ORD-1615,"Moore, Barbara","Moore, Barbara",barbara.moore345@hotmail.com,unknown,Biography,Books,9,311.69,15%,2384.43,08-19-2024,09/04/2024,East,india,Bank Transfer,,75,male,2,Delayed shipment
+ORD-1081,Robert Miller,ROBERT MILLER,,(878) 732-5423,Doll,Toys,7,63.28,0.1,398.66,02-24-2024,15/07/2024,,U.S.A.,credit card,F. Chen,49,,2,Requested gift wrap
+ORD-1522,Liam Khan,Liam Khan,liam.khan406@hotmail.com,862-984-4600,Sneakers,clothing,6,143.58,0,861.48,29-Jan-24,27/08/2024,North,U.S.A.,CC,B. Lee,36,female,,
+ORD-1972,Charles Johnson,Charles Johnson,charles.johnson394@hotmail.com,N/A,Monitor,Electronics,,55.48,0.1,,,19/01/2023,East,France,Bank Transfer,C. Patel,59,Female,1,VIP client
+ORD-1941,Richard Wilson,Richard Wilson,richard.wilson24@outlook.com,16728170742,Doll,Toys,10,-35.83,0.15,-304.55,11/04/2024,06/10/2023,East,India,CC,F. Chen,26,F,2,N/A
+ORD-1031,Linda Patel,Linda Patel,linda.patel450@hotmail.com,5326300928,Action Figure,Toys,6,145.65,0.15,742.82,14-Nov-23,26/12/2024,West,United Kingdom,credit card,D. Smith,50,M,4,
+ORD-1011,  Jessica White  ,  Jessica White  ,jessica.white75@yahoo.com,3047905204,Smartphone,Electronics,4,29.86,0.15,101.52,31-May-24,15/07/2024,West,germany,CC,C. Patel,46,male,,
+ORD-1419,Sofia Anderson,Sofia Anderson,sofia.anderson532AT gmail.com,,Sneakers,Clothing,3,234.24,0.05,667.58,11-Aug-23,04/10/2024,South,CANADA,Bank Transfer,C. Patel,63,M,1,VIP client
+ORD-1446,Barbara White,Barbara White,barbara.white448@yahoo.com,5566698486,Jacket,Clothing,6,$450.24,0.05,2566.37,11-Mar-23,17/10/2024,West,germany,PayPal,E. Garcia,38,female,3,VIP client
+ORD-1306,"Moore, Susan","Moore, Susan",susan.moore333@outlook.com,2655776438,Textbook,Books,3,78.95,0,236.85,05-Feb-24,,West,germany,PayPal,E. Garcia,64,M,6,Repeat customer
+ORD-1158,Mohammed Dubois,Mohammed Dubois,mohammed.dubois358@yahoo.com,18714096396,Puzzle,Toys,1,,0,,,16/04/2024,,USA,CC,F. Chen,64,M,4,Repeat customer
+ORD-1364,"Chen, Richard","Chen, Richard",richard.chen122@outlook.com,8520951662,Socks,Clothing,6,331.16,0,1986.96,01-16-2023,03/04/2024,West,Canada,credit card,B. Lee,38,Male,0,N/A
+ORD-1779,Robert Brown,Robert Brown,robert.brown867@hotmail.com,unknown,Dress,Clothing,2,309.18,,618.36,05-20-2023,17/04/2023,North,CANADA,Debit Card,F. Chen,70,male,4,N/A
+ORD-1258,Sofia Miller,Sofia Miller,sofia.miller184@yahoo.com,(800) 517-6381,Monitor,Electronics,9,141.10 USD,0.1,1142.91,01-Feb-23,09/10/2024,West,UK,Credit Card,E. Garcia,75,M,3,Requested gift wrap
+ORD-1712,Susan Patel,SUSAN PATEL,,N/A,Lamp,Home,1,,0,,07/04/2023,19/01/2024,North,UK,PayPal,F. Chen,,female,,Requested gift wrap
+ORD-1520,"Smith, Linda","Smith, Linda",linda.smith796@yahoo.com,N/A,Novel,Books,8,448.19,0.1,3226.97,23/06/2024,13/02/2023,West,United States,Cash,F. Chen,32,female,0,Repeat customer
+ORD-1005,John Martin,John Martin,john.martin686@outlook.com,2817804383,Keyboard,Electronics,7,$492.16,0.2,2756.1,16/07/2023,24/05/2023,West,Japan,credit card,E. Garcia,-5,F,3,  Customer complained about packaging  
+ORD-1523,Charles Müller,Charles Müller,charles.Müller431@outlook.com,2511303464,Doll,Toys,1,341.26 USD,0.2,273.01,09-Jul-24,07-19-2024,West,U.S.A.,CC,C. Patel,38,,0,Repeat customer
+ORD-1199,Patricia Johnson,Patricia Johnson,patricia.johnson212@hotmail.com,,Smartwatch,Electronics,9,$127.93,0.1,1036.23,12/12/2024,27/12/2023,South,USA,,B. Lee,37,M,0,Delayed shipment
+ORD-1117,  Patricia Garcia  ,  Patricia Garcia  ,patricia.garcia961@outlook.com,664-804-4308,Novel,Books,3,227.45,0,682.35,10/12/2023,03/06/2023,South,France,paypal,D. Smith,36,M,4,Repeat customer
+ORD-1280,Richard Miller,Richard Miller,richard.miller390@yahoo.com,N/A,Headphones,Electronics,2,497.7,0.25,746.55,08-Jan-23,14/02/2024,East,France,PayPal,A. Johnson,59,,1,
+ORD-1205,  Mohammed Müller  ,  Mohammed Müller  ,mohammed.Müller135@gmail.com,(985) 900-4874,Monitor,Electronics,10,245.53,0.05,2332.53,18/12/2024,15/03/2024,North,Canada,PayPal,E. Garcia,58,M,,Repeat customer
+ORD-1822,Susan Williams,Susan Williams,SUSAN.WILLIAMS741@HOTMAIL.COM,(607) 451-4350,Cushion,Home,9,76.24,0.05,651.85,15/04/2023,,South,Germany,Credit Card,C. Patel,36,male,4,  Customer complained about packaging  
+ORD-1175,Richard Miller,Richard Miller,richard.miller902AT gmail.com,unknown,Novel,Books,4,52.88,0.15,179.79,15/12/2023,16/06/2024,Central,Japan,credit card,A. Johnson,20,Female,3,Repeat customer
+ORD-1732,Joseph Rodriguez,JOSEPH RODRIGUEZ,joseph.rodriguez273@outlook.com,423-339-8957,Socks,Clothing,10,392.37,0%,3923.7,22/03/2024,30/06/2024,Central,germany,CC,F. Chen,48,F,1,  Customer complained about packaging  
+ORD-1469,Wei Patel,WEI PATEL,wei.patel793@yahoo.com,,Cookbook,Books,6,432.68,0.2,2076.86,01-19-2023,14/04/2023,South,CANADA,paypal,F. Chen,,Other,1,
+ORD-1203,"Martin, Fatima","Martin, Fatima",,N/A,Blender,Home,7,341.14,0.25,1790.99,05-Aug-24,09/11/2023,North,Brazil,Credit Card,E. Garcia,47,Male,,VIP client
+ORD-1505,"Davis, Charles","Davis, Charles",,16798464872,Blender,Home,4,93.21 USD,0.05,354.2,10/02/2023,11/07/2024,East,United States,CC,A. Johnson,27,female,2,  Customer complained about packaging  
+ORD-1954,  Emma Jackson  ,  Emma Jackson  ,emma.jackson393@outlook.com,unknown,Hat,Clothing,8,97.72,0,781.76,24/09/2023,18/05/2023,West,France,paypal,E. Garcia,35,Other,5,
+ORD-1120,  Barbara Lee  ,  Barbara Lee  ,,17387682211,Smartwatch,Electronics,,-173.97,0,,05-May-24,23/10/2024,West,Australia,CC,D. Smith,65,female,0,N/A
+ORD-1178,  Olivia Wilson  ,  Olivia Wilson  ,olivia.wilson385@gmail.com,,Smartphone,Electronics,8,$26.73,0.05,203.15,06-28-2023,09/09/2023,South,United States,Debit Card,,74,male,6,Delayed shipment
+ORD-1276,Barbara Müller,BARBARA Müller,BARBARA.Müller461@OUTLOOK.COM,(618) 562-3292,Biography,books,4,189.87,0.05,721.51,08/10/2023,06-14-2023,Central,USA,Bank Transfer,F. Chen,49,Other,1,Requested gift wrap
+ORD-1344,Sofia Jones,Sofia Jones,sofia.jones739@gmail.com,15205776178,Smartphone,Electronics,2,380.08,0,,01-21-2023,21/07/2024,North,France,Bank Transfer,,35,female,2,  Customer complained about packaging  
+ORD-1014,Olivia Khan,Olivia Khan,olivia.khan714@gmail.com,(555) 745-8018,Blender,Home,-6,219.59,0,-1317.54,05-Jul-24,08-29-2024,South,Japan,PayPal,E. Garcia,57,,,VIP client
+ORD-1249,Sarah Müller,Sarah Müller,,N/A,Puzzle,toys,1,216.12,0,216.12,05-21-2023,04-30-2023,South,Australia,paypal,F. Chen,50,female,1,  Customer complained about packaging  
+ORD-1976,Wei Johnson,Wei Johnson,wei.johnson254@gmail.com,N/A,Dress,Clothing,4,-372.73,0,-1490.92,29-Dec-23,20/05/2023,West,india,CC,D. Smith,53,female,1,N/A
+ORD-1925,Noah White,Noah White,noah.white176@outlook.com,18433274416,Lego Set,Toys,,436.63,0.2,,21-Nov-23,12/11/2024,North,United States,CC,E. Garcia,22,male,4,Delayed shipment
+ORD-1637,Joseph Thomas,Joseph Thomas,joseph.thomas861@outlook.com,unknown,Lamp,Home,1,66.85,0.2,53.48,07/08/2024,10/11/2023,West,CANADA,Debit Card,F. Chen,40,F,,Loyalty member
+ORD-1854,"Moore, David","Moore, David",david.moore940@gmail.com,4981733638,Action Figure,Toys,3,425.5,0,1276.5,,06-26-2024,East,Australia,Cash,F. Chen,32,F,6,  Customer complained about packaging  
+ORD-1722,  Mary Jackson  ,  Mary Jackson  ,mary.jackson729@hotmail.com,(215) 596-2337,Lamp,Home,10,179.5,0.25,1346.25,21/08/2023,11/10/2023,South,Japan,Credit Card,,20,male,4,
+ORD-1558,Emma Dubois,Emma Dubois,emma.dubois111@gmail.com,N/A,Laptop,Electronics,9,368.97,0.05,3154.69,15/12/2023,05/12/2023,North,Brazil,paypal,C. Patel,-5,Male,2,  Customer complained about packaging  
+ORD-1733,Michael Wilson,Michael Wilson,michael.wilson672@outlook.com,16393437558,Cookware Set,Home,3,364.47,0.25,820.06,27/11/2024,06/09/2024,West,UK,Debit Card,D. Smith,34,,5,Requested gift wrap
+ORD-1663,"Anderson, Linda","Anderson, Linda",linda.anderson337@hotmail.com,19458005512,Curtains,Home,6,48.69,,292.14,26/02/2024,09-14-2023,North,Aus.,CC,A. Johnson,69,M,3,Requested gift wrap
+ORD-1130,Karen Williams,Karen Williams,karen.williams609@gmail.com,,Puzzle,Toys,10,96.21,0.1,865.89,11-28-2023,03-17-2023,West,germany,paypal,A. Johnson,49,Other,3,Loyalty member
+ORD-1091,"Kim, Mohammed","Kim, Mohammed",mohammed.kim353@yahoo.com,12834624758,Hat,Clothing,1,233.33,0.25,175,29/08/2023,13/03/2023,West,United Kingdom,Cash,D. Smith,0,Other,5,
+ORD-1461,  John Garcia  ,  John Garcia  ,john.garcia554@hotmail.com,3096501981,Lego Set,Toys,9,499.57,0,4496.13,24/07/2024,,East,U.S.A.,Bank Transfer,A. Johnson,43,,4,  Customer complained about packaging  
+ORD-1127,Charles Jackson,CHARLES JACKSON,charles.jackson116@gmail.com,18291853622,Smartphone,Electronics,2,-308.45,0.25,-462.67,03/07/2024,10-29-2023,Central,germany,Credit Card,E. Garcia,28,male,1,
+ORD-1339,Wei Anderson,WEI ANDERSON,wei.anderson426AT gmail.com,2366039728,Smartphone,Electronics,8,173.65 USD,0.15,1180.82,09/02/2023,04/11/2023,West,india,credit card,C. Patel,22,Other,1,Repeat customer
+ORD-1164,  William Wilson  ,  William Wilson  ,,15849655205,Doll,Toys,1,421.59,0,421.59,07/10/2024,06/01/2024,West,UK,Debit Card,C. Patel,70,,,Repeat customer
+ORD-1112,Fatima Thomas,Fatima Thomas,fatima.thomas947@outlook.com,17774690526,Smartwatch,Electronics,6,$77.18,0.05,439.93,29/03/2023,06/09/2023,east,UK,paypal,A. Johnson,39,F,0,N/A
+ORD-1728,Richard Moore,RICHARD MOORE,richard.moore587@outlook.com,N/A,Novel,books,3,115.74,0.25,260.41,27-Sep-24,10-23-2024,West,Brazil,,A. Johnson,61,Female,6,Loyalty member
+ORD-1789,Sarah Moore,Sarah Moore,sarah.moore746@outlook.com,3875453136,Monitor,Electronics,8,131.21,0.1,944.71,08/10/2023,06/01/2024,East,Brazil,Debit Card,F. Chen,34,M,3,Delayed shipment
+ORD-1544,Richard Dubois,Richard Dubois,richard.dubois24@hotmail.com,8482153706,Cookbook,Books,9,6.7,0.1,54.27,19/05/2023,28/04/2024,Central,Canada,Debit Card,E. Garcia,27,male,1,N/A
+ORD-1774,Jessica Johnson,JESSICA JOHNSON,jessica.johnson577@gmail.com,N/A,Textbook,Books,4,348,0,1392,26/06/2024,05/09/2024,North,USA,paypal,B. Lee,50,,0,VIP client
+ORD-1745,Thomas Wilson,Thomas Wilson,,17703106679,Biography,Books,8,396.45,0,3171.6,15-May-23,05/05/2024,East,india,PayPal,A. Johnson,41,Other,,Delayed shipment
+ORD-1758,Patricia Thomas,Patricia Thomas,patricia.thomas912@gmail.com,12071179243,Board Game,Toys,10,34.92 USD,0,349.2,24/09/2023,13/10/2023,North,U.S.A.,Bank Transfer,E. Garcia,59,F,,Loyalty member
+ORD-1657,Karen Johnson,Karen Johnson,karen.johnson365@gmail.com,6096179360,Cookbook,Books,3,16.13,0,48.39,26/08/2024,24/04/2024,Central,Brazil,Cash,A. Johnson,54,male,6,
+ORD-1670,Charles Smith,Charles Smith,charles.smith703@outlook.com,(610) 306-8502,Action Figure,Toys,-8,340.72,0.1,-2453.18,17/06/2023,17/03/2023,South,U.S.A.,Debit Card,D. Smith,68,Male,,Delayed shipment
+ORD-1073,"Martinez, Aisha","Martinez, Aisha",aisha.martinez485@outlook.com,16686397192,Lego Set,Toys,7,235.2,0,1646.4,26/08/2024,01/02/2024,Central,Germany,CC,D. Smith,,,3,Requested gift wrap
+ORD-1003,Emma Perez,Emma Perez,EMMA.PEREZ225@OUTLOOK.COM,,Headphones,Electronics,7,236.68,0,1656.76,10-18-2024,21/03/2024,East,UK,paypal,E. Garcia,56,M,0,N/A
+ORD-1819,Wei Lee,Wei Lee,wei.lee5@yahoo.com,18157482712,Headphones,Electronics,9,$215.64,0.2,1552.61,07/02/2024,01/12/2023,North,United Kingdom,Bank Transfer,B. Lee,42,Female,0,Repeat customer
+ORD-1428,"Smith, Patricia","Smith, Patricia",patricia.smith779@yahoo.com,(690) 534-5937,Board Game,Toys,7,-430.28,0.1,-2710.76,07/03/2023,17/08/2023,North,Aus.,credit card,A. Johnson,31,Other,,N/A
+ORD-1703,Mohammed Taylor,Mohammed Taylor,mohammed.taylor89@yahoo.com,3580960206,Jacket,Clothing,4,17.24,0.2,55.17,20/03/2024,22/09/2023,East,Germany,CC,,71,M,3,
+ORD-1013,"Nguyen, David","Nguyen, David",david.nguyen285@hotmail.com,unknown,Action Figure,Toys,6,$24.93,5%,142.1,10-May-23,31/07/2024,East,UK,Debit Card,A. Johnson,150,Other,,Delayed shipment
+ORD-1826,Charles Smith,Charles Smith,charles.smith75@yahoo.com,unknown,Lego Set,Toys,five,39.22,0,,14/02/2023,22/08/2023,East,United States,Credit Card,C. Patel,60,Male,6,Delayed shipment
+ORD-1890,Aisha Davis,Aisha Davis,AISHA.DAVIS345@OUTLOOK.COM,5551846375,Lamp,Home,7,56.87,0,398.09,10-20-2023,06/11/2024,North,Japan,Credit Card,E. Garcia,49,F,0,Delayed shipment
+ORD-1713,  Olivia Kim  ,  Olivia Kim  ,OLIVIA.KIM228@OUTLOOK.COM,unknown,Novel,Books,-9,300.74,,-2706.66,06-Sep-24,28/08/2024,South,Aus.,Debit Card,A. Johnson,54,male,1,Repeat customer
+ORD-1452,Barbara Williams,BARBARA WILLIAMS,barbara.williams673@gmail.com,unknown,Monitor,Electronics,-7,124.36 USD,0,-870.52,10-23-2024,,North,UK,credit card,C. Patel,21,,4,  Customer complained about packaging  
+ORD-1109,Patricia Brown,PATRICIA BROWN,patricia.brown545@yahoo.com,N/A,Lego Set,Toys,10,442,0,4420,19/11/2023,11-29-2023,West,Germany,PayPal,E. Garcia,65,,,Repeat customer
+ORD-1891,Richard Wilson,RICHARD WILSON,RICHARD.WILSON320@OUTLOOK.COM,19129198107,Smartwatch,Electronics,-5,99.22,0.05,-471.3,01/04/2023,05/06/2023,North,United Kingdom,Cash,,48,,0,Repeat customer
+ORD-1380,Linda Rodriguez,Linda Rodriguez,linda.rodriguez109@outlook.com,,Action Figure,Toys,9,369.66,0,3326.94,14/01/2023,11-17-2024,South,UK,Cash,D. Smith,,,2,Delayed shipment
+ORD-1182,"Martinez, Robert","Martinez, Robert",robert.martinez10@hotmail.com,unknown,Comic Book,Books,-10,81.08,0.2,-648.64,01-Jul-24,04-22-2023,West,Canada,credit card,B. Lee,20,Male,3,Delayed shipment
+ORD-1958,"Khan, Charles","Khan, Charles",charles.khan481@yahoo.com,13771281236,Keyboard,Electronics,9,,0.25,,30/07/2024,31/05/2024,South,India,Bank Transfer,D. Smith,34,F,1,Repeat customer
+ORD-1982,Fatima Chen,Fatima Chen,fatima.chen292@yahoo.com,2281758416,Jacket,Clothing,1,383.23,0,383.23,05/06/2023,16/06/2024,,Germany,paypal,F. Chen,23,male,3,Loyalty member
+ORD-1371,"Khan, Charles","Khan, Charles",charles.khan75@gmail.com,(413) 205-6308,Cushion,home,4,342.59,0.2,1096.29,26/05/2024,14/10/2024,East,United States,Debit Card,E. Garcia,65,male,4,Requested gift wrap
+ORD-1946,Sofia Kim,Sofia Kim,sofia.kim56@hotmail.com,,Biography,Books,,94.54,0.25,,23/07/2023,02/11/2024,West,Japan,Credit Card,F. Chen,60,Female,6,Requested gift wrap
+ORD-1347,Robert Patel,Robert Patel,robert.patel923@yahoo.com,unknown,Novel,Books,3,118.48,0.15,302.12,29/06/2024,04/04/2024,West,CANADA,Credit Card,C. Patel,42,Female,2,VIP client
+ORD-1309,"Müller, Priya","Müller, Priya",PRIYA.Müller306@GMAIL.COM,2338055471,Cookbook,Books,7,58.33,0,,02-23-2023,13/01/2024,West,Australia,Bank Transfer,E. Garcia,71,female,1,N/A
+ORD-1780,William Jones,William Jones,william.jones587@yahoo.com,8835570730,Curtains,Home,5,375.49,0,1877.45,05-19-2024,05/11/2024,North,United Kingdom,paypal,B. Lee,31,M,6,  Customer complained about packaging  
+ORD-1305,  Susan Rodriguez  ,  Susan Rodriguez  ,susan.rodriguez754AT gmail.com,unknown,Lamp,Home,2,34.9,,69.8,08-25-2024,12/09/2024,East,Brazil,Cash,,49,F,4,VIP client
+ORD-1898,Barbara Johnson,Barbara Johnson,barbara.johnson760@gmail.com,,T-Shirt,Clothing,3,-384.11,0.05,-1094.71,20-Nov-24,28/09/2023,North,CANADA,PayPal,A. Johnson,72,M,,Repeat customer
+ORD-1357,Sofia Smith,SOFIA SMITH,sofia.smith464@yahoo.com,N/A,Lego Set,Toys,10,415.99,0.25,3119.92,10/01/2024,05/08/2024,,France,PayPal,B. Lee,24,F,5,VIP client
+ORD-1043,Linda Rodriguez,Linda Rodriguez,linda.rodriguez231@hotmail.com,3361679629,Curtains,Home,5,448.4,0,2242,03-28-2024,08/08/2023,East,United Kingdom,credit card,E. Garcia,33,,4,Delayed shipment
+ORD-1376,"Garcia, Noah","Garcia, Noah",NOAH.GARCIA893@GMAIL.COM,,Puzzle,Toys,10,103.43,0.05,982.59,26/03/2023,26/05/2024,North,United Kingdom,Debit Card,B. Lee,25,,,Loyalty member
+ORD-1655,James Thomas,James Thomas,james.thomas84@hotmail.com,unknown,Socks,clothing,4,221,0,884,07/09/2023,14/08/2024,South,United Kingdom,Debit Card,F. Chen,69,Female,3,  Customer complained about packaging  
+ORD-1553,Sofia Jackson,Sofia Jackson,SOFIA.JACKSON293@YAHOO.COM,,Sneakers,Clothing,4,78.51,0.15,266.93,25/01/2024,05/05/2024,North,Brazil,Bank Transfer,A. Johnson,74,,3,Repeat customer
+ORD-1900,Patricia Davis,PATRICIA DAVIS,patricia.davis29@outlook.com,,Textbook,Books,-7,100.67,0,-704.69,04/06/2023,29/11/2024,West,Aus.,Debit Card,A. Johnson,38,,0,Requested gift wrap
+ORD-1798,Priya White,Priya White,priya.white453@hotmail.com,(494) 385-2380,Keyboard,Electronics,3,,0.1,,09-Aug-23,15/09/2023,Central,U.S.A.,paypal,F. Chen,66,Male,6,VIP client
+ORD-1413,Wei Müller,WEI Müller,,N/A,Headphones,Electronics,9,127.73,0.2,919.66,27/07/2023,15/01/2023,West,india,Bank Transfer,,74,Other,3,Requested gift wrap
+ORD-1295,Elizabeth Perez,ELIZABETH PEREZ,elizabeth.perez585@gmail.com,,Cushion,Home,9,370.58,0.05,3168.46,12-30-2024,28/07/2023,central,CANADA,credit card,A. Johnson,75,female,3,  Customer complained about packaging  
+ORD-1579,  Mary Smith  ,  Mary Smith  ,,9483556411,Puzzle,Toys,9,158.29,0.25,1068.46,,07-30-2023,West,U.S.A.,Debit Card,D. Smith,,F,0,VIP client
+ORD-1899,John Taylor,JOHN TAYLOR,john.taylor134@yahoo.com,16520388145,Puzzle,Toys,1,303.02,0.15,257.57,06/01/2024,,East,Germany,Cash,D. Smith,32,,,Delayed shipment
+ORD-1578,"Brown, Charles","Brown, Charles",charles.brown959@hotmail.com,365-721-2827,Cookbook,Books,2,410.95,0,821.9,21-Mar-24,01-28-2023,Central,Japan,paypal,E. Garcia,65,female,4,Repeat customer
+ORD-1399,"Martin, Jessica","Martin, Jessica",jessica.martin677@gmail.com,N/A,Cookbook,Books,2,299.38,0.15,508.95,26/07/2024,06/11/2023,North,Aus.,Debit Card,,47,Female,6,Loyalty member
+ORD-1949,Richard Kim,Richard Kim,richard.kim636@yahoo.com,N/A,Keyboard,Electronics,-2,149.33,0,-298.66,29/05/2024,06/02/2024,West,Canada,paypal,A. Johnson,18,Female,,N/A
+ORD-1415,Mary Lee,MARY LEE,mary.lee972@gmail.com,854-445-6097,Keyboard,Electronics,4,361.48,0.15,1229.03,09/09/2023,05/02/2023,East,India,Credit Card,F. Chen,35,Other,5,Loyalty member
+ORD-1463,Noah Dubois,Noah Dubois,noah.dubois582@yahoo.com,9482539800,Doll,Toys,10,197.16,0,1971.6,05/06/2024,,Central,germany,PayPal,A. Johnson,74,,2,Requested gift wrap
+ORD-1987,"Perez, Sarah","Perez, Sarah",SARAH.PEREZ195@OUTLOOK.COM,,Lamp,home,6,81.93,0,491.58,28-Aug-23,02/08/2023,North,United States,paypal,C. Patel,23,,1,N/A
+ORD-1861,Jessica Martin,Jessica Martin,jessica.martin343@yahoo.com,19762013923,Curtains,Home,2,60.44,0.2,96.7,03-17-2024,25/05/2023,East,USA,credit card,A. Johnson,24,M,6,Requested gift wrap
+ORD-1341,Barbara Taylor,Barbara Taylor,BARBARA.TAYLOR271@YAHOO.COM,unknown,Action Figure,Toys,1,370.24,0.1,333.22,19/05/2024,16/03/2024,West,Aus.,Debit Card,E. Garcia,44,F,2,  Customer complained about packaging  
+ORD-1056,Priya O'Connor,Priya O'Connor,priya.o'connor654@yahoo.com,unknown,Action Figure,Toys,7,$57.44,0.05,381.98,12/08/2024,05/02/2024,Central,United States,CC,D. Smith,23,M,,
+ORD-1813,Liam Martin,Liam Martin,liam.martin394@yahoo.com,N/A,Jacket,Clothing,7,303.39,0,2123.73,20/08/2023,04/01/2023,North,CANADA,PayPal,A. Johnson,25,Female,,  Customer complained about packaging  
+ORD-1906,Sofia Perez,Sofia Perez,sofia.perez70@yahoo.com,6064440261,Doll,Toys,3,49.74,0.2,119.38,18/09/2024,29/06/2024,South,UK,CC,C. Patel,56,M,4,Delayed shipment
+ORD-1345,Emma Davis,Emma Davis,emma.davis879@yahoo.com,6365539512,Smartphone,Electronics,3,209.12,0.25,470.52,,12/01/2023,East,CANADA,credit card,B. Lee,57,,4,Repeat customer
+ORD-1217,"Nguyen, Robert","Nguyen, Robert",robert.nguyen561@gmail.com,502-365-2116,Curtains,Home,2,493.14,0,986.28,21-Oct-23,26/09/2024,Central,Aus.,credit card,E. Garcia,46,Male,1,Delayed shipment
+ORD-1926,Sofia Garcia,Sofia Garcia,sofia.garcia449@outlook.com,(280) 796-4432,Vacuum Cleaner,Home,2,154.56,0.05,293.66,09-Mar-23,15/07/2023,West,Brazil,,A. Johnson,63,,4,Loyalty member
+ORD-1041,Barbara Lee,Barbara Lee,barbara.lee396@hotmail.com,N/A,Headphones,Electronics,7,,0,,12/04/2024,11/06/2024,Central,France,Cash,E. Garcia,52,,1,
+ORD-1424,Jennifer Chen,Jennifer Chen,jennifer.chen638@yahoo.com,,Blender,Home,10,,0.25,,10/05/2024,08/09/2024,,Australia,CC,D. Smith,40,F,5,Delayed shipment
+ORD-1519,Barbara Williams,Barbara Williams,barbara.williams362@yahoo.com,16590079175,Doll,Toys,-5,104.79,0.05,-497.75,,09/09/2023,Central,United Kingdom,PayPal,D. Smith,21,female,1,N/A
+ORD-1717,"Dubois, Sofia","Dubois, Sofia",sofia.dubois454@yahoo.com,13950513688,Comic Book,Books,10,469.39,0,4693.9,06-15-2024,15/01/2023,West,India,credit card,D. Smith,42,Other,,Repeat customer
+ORD-1894,  William Lee  ,  William Lee  ,william.lee162@gmail.com,712-741-6986,T-Shirt,Clothing,5,244.59,0.15,1039.51,12/03/2024,07/07/2023,East,United Kingdom,Bank Transfer,F. Chen,29,,0,VIP client
+,,,,,,,,,,,,,,,,,,,,
+ORD-1924,Elizabeth Taylor,Elizabeth Taylor,ELIZABETH.TAYLOR737@HOTMAIL.COM,unknown,Socks,Clothing,3,$106.15,0,318.45,22/07/2023,24/09/2024,East,Germany,CC,E. Garcia,63,F,0,N/A
+ORD-1179,"Garcia, Wei","Garcia, Wei",wei.garcia819@gmail.com,394-396-9725,Biography,Books,7,309.93,0,2169.51,04/06/2024,03/08/2023,Central,Aus.,CC,B. Lee,38,,6,Loyalty member
+ORD-1177,Aisha Nguyen,Aisha Nguyen,aisha.nguyen598@yahoo.com,17879080032,Headphones,Electronics,9,175.19,0.05,1497.87,09/06/2024,08/02/2024,West,USA,CC,A. Johnson,58,F,4,Loyalty member
+ORD-1400,John Chen,JOHN CHEN,JOHN.CHEN500@GMAIL.COM,unknown,Puzzle,Toys,10,136.8,0,1368,09-28-2023,16/05/2023,East,USA,Cash,E. Garcia,0,female,6,Repeat customer
+ORD-1059,  Susan Patel  ,  Susan Patel  ,susan.patel501@yahoo.com,N/A,Vacuum Cleaner,Home,10,61.04,0,610.4,11/03/2024,31/10/2024,North,U.S.A.,CC,A. Johnson,67,female,,VIP client
+ORD-1852,Fatima Anderson,Fatima Anderson,FATIMA.ANDERSON376@OUTLOOK.COM,12808338700,Doll,Toys,4,130.71,0.15,444.41,31-Oct-24,02/07/2023,central,Japan,credit card,C. Patel,70,female,6,Loyalty member
+ORD-1503,"Jackson, John","Jackson, John",,N/A,T-Shirt,Clothing,6,362.51,0.05,2066.31,11-14-2023,21/10/2023,,india,Debit Card,C. Patel,22,,,
+ORD-1017,Michael Rodriguez,MICHAEL RODRIGUEZ,MICHAEL.RODRIGUEZ161@YAHOO.COM,N/A,Biography,books,5,345.26,0.05,1639.98,30/09/2023,06-19-2023,Central,Japan,paypal,C. Patel,50,Male,,
+ORD-1412,Barbara Perez,BARBARA PEREZ,barbara.perez201@gmail.com,(483) 931-3445,Socks,Clothing,8,-438.53,0,-3508.24,02-21-2024,03/01/2023,Central,Japan,CC,E. Garcia,24,Female,1,VIP client
+ORD-1776,Emma Khan,EMMA KHAN,emma.khan211@hotmail.com,,Action Figure,Toys,1,-204,0,-204,17-Jun-23,24/03/2024,East,United Kingdom,Cash,A. Johnson,25,female,5,
+ORD-1465,"Martinez, Fatima","Martinez, Fatima",fatima.martinez153@gmail.com,(708) 468-6320,Sneakers,Clothing,6,-475.76,0.1,-2569.1,27/07/2024,06/12/2023,West,Australia,Cash,C. Patel,60,Male,1,Loyalty member
+ORD-1711,Susan White,Susan White,,(417) 688-7592,Cushion,Home,7,441.26,0.05,2934.38,11-17-2023,23/02/2024,North,USA,Credit Card,C. Patel,25,F,4,
+ORD-1594,"Perez, William","Perez, William",william.perez700@yahoo.com,unknown,Comic Book,Books,1,$380.94,0.15,323.8,23-Aug-23,16/02/2023,East,india,credit card,F. Chen,52,,2,
+ORD-1485,Priya Müller,Priya Müller,priya.Müller818@gmail.com,(509) 990-9892,Textbook,books,8,108.44,0.15,737.39,06-19-2023,07/09/2024,East,Aus.,PayPal,E. Garcia,28,Other,6,VIP client
+ORD-1872,Linda Wilson,Linda Wilson,linda.wilson443@outlook.com,unknown,Sneakers,Clothing,6,$334.48,0.25,1505.16,03/05/2024,03/12/2024,North,USA,CC,D. Smith,43,,5,Loyalty member
+ORD-1882,Liam Garcia,Liam Garcia,liam.garcia748@gmail.com,unknown,Cookware Set,Home,9,-99.22,0.25,-669.74,11-Sep-23,26/02/2024,Central,Australia,Cash,,74,male,5,
+ORD-1659,"Nguyen, Barbara","Nguyen, Barbara",barbara.nguyen558@outlook.com,,Novel,Books,3,221.24,0.05,630.53,12/02/2023,,East,UK,paypal,,34,M,4,Repeat customer
+ORD-1683,Joseph Dubois,JOSEPH DUBOIS,joseph.dubois559@hotmail.com,,Textbook,Books,4,227.17,0,908.68,08-16-2023,12-22-2023,East,United Kingdom,CC,F. Chen,150,female,0,
+ORD-1537,"Miller, Elizabeth","Miller, Elizabeth",elizabeth.miller725@yahoo.com,(360) 856-8498,Cookbook,Books,9,331.38,0,2982.42,05-31-2023,27/08/2024,Central,UK,Cash,F. Chen,50,,4,Loyalty member
+ORD-1442,Wei Thomas,WEI THOMAS,wei.thomas10@yahoo.com,7446521370,Cookbook,Books,7,-383.41,0,-2683.87,27-Nov-24,27/12/2023,East,CANADA,paypal,D. Smith,33,female,4,  Customer complained about packaging  
+ORD-1030,Fatima Perez,Fatima Perez,fatima.perez947@hotmail.com,650-269-8682,Biography,Books,10,$228.70,0.1,2058.3,21/09/2024,18/04/2024,North,CANADA,Cash,E. Garcia,27,female,2,N/A
+ORD-1990,Jennifer Thomas,Jennifer Thomas,jennifer.thomas200@yahoo.com,unknown,Lego Set,Toys,7,468.97,0,,05/03/2024,23/06/2024,North,UK,PayPal,E. Garcia,21,F,1,
+ORD-1727,"Smith, Sarah","Smith, Sarah",sarah.smith669@outlook.com,405-822-1212,Textbook,Books,1,57.6,0.05,54.72,03-18-2023,10/09/2024,Central,India,paypal,F. Chen,-5,,4,N/A
+ORD-1693,Aisha Garcia,Aisha Garcia,aisha.garcia344AT gmail.com,345-737-6325,Puzzle,Toys,9,499.47,0.2,3596.18,15/06/2024,29/08/2023,Central,Brazil,PayPal,E. Garcia,71,F,0,Repeat customer
+ORD-1804,Thomas Patel,Thomas Patel,thomas.patel483@yahoo.com,15820346783,Hat,Clothing,10,355.1,0.05,3373.45,,09/02/2024,East,United Kingdom,PayPal,D. Smith,56,,1,Requested gift wrap
+ORD-1441,Susan Nguyen,SUSAN NGUYEN,susan.nguyen380@gmail.com,988-276-3087,Comic Book,Books,7,179.41,0.1,1130.28,18/01/2023,01-21-2024,West,Aus.,credit card,D. Smith,31,M,,
+ORD-1454,Jennifer Moore,Jennifer Moore,jennifer.moore163@outlook.com,502-381-9539,Keyboard,Electronics,5,22.31,0.05,105.97,03-Nov-23,02-13-2023,North,United States,Debit Card,B. Lee,18,F,,VIP client
+ORD-1602,  Liam Martin  ,  Liam Martin  ,liam.martin997@hotmail.com,N/A,Socks,Clothing,4,276.13 USD,0,1104.52,22-Sep-23,11/05/2023,South,Aus.,CC,B. Lee,66,Female,3,Requested gift wrap
+ORD-1204,Patricia Thomas,Patricia Thomas,patricia.thomas87@outlook.com,987-872-5098,Sneakers,Clothing,5,138.39,,691.95,24/04/2023,17/05/2023,East,CANADA,CC,C. Patel,25,M,,  Customer complained about packaging  
+ORD-1372,Olivia Garcia,OLIVIA GARCIA,olivia.garcia828@yahoo.com,,Puzzle,Toys,1,370.46,0.05,,19-Jun-23,24/12/2024,South,Brazil,CC,F. Chen,41,M,,VIP client
+ORD-1033,"Jackson, Aisha","Jackson, Aisha",aisha.jackson568@gmail.com,18224778632,Puzzle,Toys,2,$178.04,0,356.08,03-25-2023,23/11/2023,East,France,CC,B. Lee,66,Male,2,Repeat customer
+ORD-1531,Sarah Taylor,Sarah Taylor,sarah.taylor770@hotmail.com,N/A,Lamp,Home,3,,,,18/12/2023,08/02/2023,East,United Kingdom,Debit Card,E. Garcia,32,F,4,Requested gift wrap
+ORD-1641,Susan Kim,Susan Kim,susan.kim52@outlook.com,N/A,Tablet,electronics,7,263.89,0,1847.23,02/09/2024,04/10/2024,West,Canada,Bank Transfer,E. Garcia,0,M,1,N/A
+ORD-1986,Fatima Miller,FATIMA MILLER,fatima.miller666@yahoo.com,N/A,Keyboard,Electronics,8,129.25,0.05,982.3,29/03/2023,08-15-2023,West,Aus.,Debit Card,C. Patel,39,,0,Delayed shipment
+ORD-1157,David Patel,David Patel,david.patel146@yahoo.com,15211876904,Biography,Books,5,159.94,0,799.7,26/03/2024,25/02/2023,West,india,credit card,D. Smith,20,,6,Loyalty member
+ORD-1838,Jennifer Müller,JENNIFER Müller,jennifer.Müller592@gmail.com,16366672302,Dress,Clothing,8,336.21 USD,0,2689.68,05/08/2024,01/12/2024,South,Canada,Credit Card,C. Patel,37,Female,4,Delayed shipment
+ORD-1749,Jessica Kim,Jessica Kim,jessica.kim466@gmail.com,unknown,Comic Book,Books,7,387.44,0.25,2034.06,09/04/2023,12/07/2023,south,germany,paypal,F. Chen,38,Other,,Loyalty member
+ORD-1335,Priya Thomas,PRIYA THOMAS,PRIYA.THOMAS982@YAHOO.COM,13785851866,Biography,Books,3,454.12,0.15,,09/05/2024,06/01/2023,Central,CANADA,Bank Transfer,F. Chen,150,,1,
+ORD-1383,  Wei Brown  ,  Wei Brown  ,wei.brown392@gmail.com,(352) 421-8945,Blender,Home,10,164.55,0.1,1480.95,01/04/2024,28/09/2023,south,Japan,Debit Card,D. Smith,21,Male,5,Requested gift wrap
+ORD-1684,"Johnson, Michael","Johnson, Michael",michael.johnson795@yahoo.com,2097260372,Socks,Clothing,3,263,0.25,591.75,28/10/2023,03/05/2024,North,France,Bank Transfer,D. Smith,32,female,,Repeat customer
+ORD-1373,Mary Wilson,Mary Wilson,mary.wilson93@outlook.com,947-304-7430,Headphones,Electronics,2,111.46,0,222.92,26/06/2023,03/08/2024,West,india,Cash,E. Garcia,22,,3,Delayed shipment
+ORD-1892,"Martin, Aisha","Martin, Aisha",,(354) 600-4082,Jacket,clothing,3,57.13,0.05,162.82,15-Mar-24,09-21-2024,Central,France,Bank Transfer,D. Smith,58,M,5,
+ORD-1665,Sarah Dubois,SARAH DUBOIS,sarah.dubois407@hotmail.com,7995455324,T-Shirt,Clothing,,295.76,0.1,,10-19-2024,11-14-2023,North,Canada,Bank Transfer,F. Chen,67,F,5,Loyalty member
+ORD-1440,  Michael Miller  ,  Michael Miller  ,michael.miller418@hotmail.com,N/A,Cookbook,Books,2,58.79,0.05,111.7,20/11/2024,08-18-2023,West,U.S.A.,CC,,,,6,  Customer complained about packaging  
+ORD-1004,Jessica Smith,Jessica Smith,jessica.smith372@hotmail.com,N/A,Smartphone,Electronics,2,331.58,0.05,630,12-31-2024,11-18-2024,Central,U.S.A.,,E. Garcia,,Male,4,Requested gift wrap
+ORD-1453,  Sofia Patel  ,  Sofia Patel  ,sofia.patel544@outlook.com,906-557-9350,Lego Set,Toys,4,8.52,0.2,27.26,12/11/2024,09/12/2023,South,Aus.,Cash,A. Johnson,24,Male,3,N/A
+ORD-1627,Richard Kim,Richard Kim,RICHARD.KIM612@OUTLOOK.COM,9652720181,Novel,Books,8,$190.42,0.05,1447.19,21/01/2024,26/08/2024,West,USA,CC,C. Patel,25,M,3,Repeat customer
+ORD-1131,Fatima Thomas,Fatima Thomas,fatima.thomas659@hotmail.com,,Board Game,Toys,1,466.78,0,466.78,22-Mar-24,13/03/2023,West,Brazil,credit card,C. Patel,39,Female,,N/A
+ORD-1430,Thomas Kim,THOMAS KIM,THOMAS.KIM821@GMAIL.COM,unknown,Cookware Set,Home,3,479.84,0.25,1079.64,12/07/2023,23/11/2023,Central,USA,Debit Card,E. Garcia,57,female,3,Loyalty member
+ORD-1875,Wei Khan,Wei Khan,wei.khan426@yahoo.com,N/A,Lego Set,Toys,8,298.40 USD,0,2387.2,29/01/2024,04/09/2023,Central,Brazil,Credit Card,B. Lee,54,Female,4,VIP client
+ORD-1812,  Joseph Nguyen  ,  Joseph Nguyen  ,joseph.nguyen133@gmail.com,512-662-9270,Sneakers,Clothing,3,310.55,0.25,698.74,28-Jun-23,26/09/2024,South,Brazil,Credit Card,C. Patel,19,,,  Customer complained about packaging  
+ORD-1646,Fatima Rodriguez,Fatima Rodriguez,,626-284-6347,Sneakers,Clothing,6,144.51 USD,0,867.06,15/09/2023,07/02/2024,South,U.S.A.,paypal,B. Lee,22,,1,VIP client
+ORD-1343,"Dubois, Wei","Dubois, Wei",WEI.DUBOIS249@OUTLOOK.COM,,Cookbook,Books,1,59.66,0.25,44.74,12-23-2023,05/04/2024,East,germany,Debit Card,D. Smith,75,,,Delayed shipment
+ORD-1865,Jennifer Thomas,Jennifer Thomas,jennifer.thomas223@hotmail.com,6804221669,Monitor,Electronics,4,261.45,0.25,784.35,06/06/2024,16/01/2023,East,Aus.,Bank Transfer,D. Smith,45,Other,0,Delayed shipment
+ORD-1042,Susan Perez,Susan Perez,susan.perez921@gmail.com,unknown,Doll,Toys,1,,0,,27/02/2024,18/09/2024,North,Australia,CC,C. Patel,29,,,
+ORD-1322,"Wilson, Emma","Wilson, Emma",emma.wilson580@yahoo.com,3196243482,Lego Set,Toys,4,386.1,0.15,1312.74,05/01/2023,30/07/2023,East,Brazil,Cash,D. Smith,63,,,VIP client
+ORD-1223,Robert Moore,ROBERT MOORE,robert.moore797@yahoo.com,943-998-7194,Cookware Set,Home,2,291.78,0.1,525.2,06/01/2024,17/05/2024,West,india,Bank Transfer,F. Chen,46,Male,3,Repeat customer
+ORD-1329,"Jones, Linda","Jones, Linda",linda.jones945@hotmail.com,unknown,Novel,Books,6,490.77,,2944.62,07-29-2024,05/06/2024,east,Japan,Cash,C. Patel,41,Female,6,Loyalty member
+ORD-1557,  Olivia Rodriguez  ,  Olivia Rodriguez  ,olivia.rodriguez891@yahoo.com,N/A,Novel,Books,9,205.71,0.15,1573.68,21/03/2024,07-29-2024,East,UK,PayPal,E. Garcia,41,F,,Repeat customer
+ORD-1914,David Patel,David Patel,david.patel762@gmail.com,16278016190,Monitor,Electronics,6,462,,2772,20/11/2023,,North,U.S.A.,paypal,C. Patel,65,,1,Requested gift wrap
+ORD-1114,Mohammed Garcia,Mohammed Garcia,mohammed.garcia701@yahoo.com,15487053308,Cushion,Home,1,174.18,0.05,165.47,16/11/2023,09/07/2024,South,CANADA,Debit Card,F. Chen,75,M,3,
+ORD-1049,  Richard Garcia  ,  Richard Garcia  ,richard.garcia485@yahoo.com,N/A,Textbook,Books,3,44.14,0,132.42,16/03/2023,24/08/2024,South,United States,PayPal,F. Chen,25,F,4,  Customer complained about packaging  
+ord-1290,"Smith, Linda","Smith, Linda",linda.smith495@yahoo.com,N/A,Comic Book,Books,7,402.7,0.15,2396.07,26/11/2023,15/08/2024,Central,UK,PayPal,F. Chen,62,F,6,
+ORD-1077,Liam Smith,Liam Smith,liam.smith623@hotmail.com,13971381481,Sneakers,Clothing,9,258.2,0.1,2091.42,10/11/2023,09-25-2023,Central,India,Cash,F. Chen,19,male,,  Customer complained about packaging  
+ORD-1207,Mohammed Nguyen,Mohammed Nguyen,mohammed.nguyen620@yahoo.com,,Headphones,Electronics,10,328.91,0.15,2795.74,,16/07/2023,East,Aus.,Cash,F. Chen,25,Other,0,N/A
+ord-1458,Olivia Patel,OLIVIA PATEL,OLIVIA.PATEL220@GMAIL.COM,N/A,Novel,Books,,227.08,0,,29/02/2024,05/01/2024,,Japan,CC,A. Johnson,21,female,1,Repeat customer
+ORD-1781,Sofia Müller,Sofia Müller,sofia.Müller32@gmail.com,14850913475,Smartphone,Electronics,7,$12.87,0,90.09,,10-27-2024,East,United Kingdom,CC,D. Smith,49,F,4,
+ORD-1286,Aisha White,Aisha White,aisha.white677@outlook.com,unknown,Lamp,Home,1,235.93,0.1,212.34,09/09/2024,05/09/2023,West,germany,paypal,F. Chen,50,male,,Requested gift wrap
+ORD-1772,Mohammed Jones,Mohammed Jones,mohammed.jones923@yahoo.com,6643504702,Board Game,Toys,7,230.76,0.15,1373.02,02-26-2023,10-26-2024,South,USA,CC,E. Garcia,63,,0,N/A
+ORD-1387,John Martinez,John Martinez,john.martinez850@yahoo.com,N/A,Socks,Clothing,7,-447.75,0.1,-2820.83,18/12/2024,01/04/2024,West,UK,Bank Transfer,A. Johnson,73,Male,,  Customer complained about packaging  
+ORD-1226,Michael Brown,Michael Brown,michael.brown734@gmail.com,unknown,Biography,Books,4,495.18,20%,,12/08/2024,19/10/2023,west,USA,Cash,A. Johnson,48,male,5,
+ORD-1607,Sofia White,SOFIA WHITE,,(626) 862-3096,Socks,Clothing,2,$280.23,0.1,504.41,02/04/2024,22/09/2024,North,germany,Cash,E. Garcia,28,male,2,Requested gift wrap
+ORD-1121,  Wei Wilson  ,  Wei Wilson  ,wei.wilson910@yahoo.com,,Comic Book,Books,10,392.26,0,3922.6,06/11/2023,29/06/2023,North,Japan,Credit Card,E. Garcia,27,,5,
+ORD-1264,Barbara Wilson,Barbara Wilson,barbara.wilson2@gmail.com,,T-Shirt,Clothing,7,79.62,0.2,445.87,19-Apr-23,21/12/2023,,Australia,Debit Card,D. Smith,61,Other,,Repeat customer
+ORD-1530,"Jones, James","Jones, James",james.jones765@yahoo.com,331-336-4607,Curtains,Home,1,486.11,0,486.11,02/12/2023,10/10/2023,east,Germany,Cash,C. Patel,72,male,3,  Customer complained about packaging  
+ORD-1482,James Garcia,James Garcia,,unknown,Lamp,Home,1,172.13,0.2,137.7,19/10/2023,09/09/2023,East,Canada,Bank Transfer,,0,male,5,Requested gift wrap
+ORD-1388,Fatima Kim,Fatima Kim,fatima.kim934@yahoo.com,N/A,Action Figure,Toys,1,$52.96,0.1,47.66,08-20-2023,08/02/2024,Central,Germany,Bank Transfer,E. Garcia,46,male,2,
+ORD-1616,Michael Kim,MICHAEL KIM,michael.kim806@gmail.com,18014874800,Lego Set,Toys,2,247.12,0.15,420.1,14/06/2024,10-18-2023,west,CANADA,Bank Transfer,A. Johnson,47,Male,2,Loyalty member
+ORD-1222,Emma Thomas,Emma Thomas,emma.thomas27@hotmail.com,7333624013,Cookbook,Books,7,68.79,0,481.53,31/05/2024,02/06/2024,South,U.S.A.,Credit Card,F. Chen,,,2,  Customer complained about packaging  
+ORD-1269,Aisha Brown,AISHA BROWN,aisha.brown704@hotmail.com,613-706-8600,Cushion,Home,,382.65,0.2,,25/09/2024,26/09/2024,Central,United States,Cash,B. Lee,54,female,1,  Customer complained about packaging  
+ORD-1172,Olivia White,Olivia White,olivia.white996@outlook.com,unknown,Biography,Books,4,370.9,0,1483.6,04/08/2023,11-22-2023,West,Australia,Cash,E. Garcia,0,Male,6,Repeat customer
+ORD-1800,Richard Anderson,RICHARD ANDERSON,richard.anderson996@hotmail.com,17569225280,Cookbook,Books,8,379.37,0.25,2276.22,08/02/2024,02-23-2024,north,Germany,PayPal,C. Patel,27,male,0,
+ORD-1795,  Richard Garcia  ,  Richard Garcia  ,richard.garcia836@yahoo.com,,Cushion,Home,4,263.35,0%,1053.4,05-21-2024,01/09/2024,North,USA,Debit Card,E. Garcia,37,Male,6,
+ord-1995,Michael Jones,MICHAEL JONES,michael.jones420@outlook.com,3702984310,Curtains,Home,1,482.07,0.1,433.86,24/06/2023,29/10/2024,South,germany,Debit Card,A. Johnson,68,Male,,Delayed shipment
+ORD-1619,Wei Thomas,Wei Thomas,wei.thomas747@hotmail.com,718-981-9570,Textbook,Books,2,102.08,0,204.16,15/05/2024,05-31-2023,East,Australia,CC,F. Chen,58,F,3,
+ORD-1981,"Jackson, Sarah","Jackson, Sarah",sarah.jackson769@gmail.com,19703030386,Biography,Books,4,269.23,,1076.92,09/10/2024,19/07/2023,Central,UK,Bank Transfer,D. Smith,18,male,2,N/A
+ORD-1847,Charles Miller,Charles Miller,CHARLES.MILLER761@OUTLOOK.COM,,Mouse,Electronics,,331.1,0.2,,16/08/2023,26/05/2024,Central,U.S.A.,Debit Card,,73,M,3,Repeat customer
+ORD-1568,Susan Lee,Susan Lee,susan.lee681AT gmail.com,9654992367,Sneakers,Clothing,3,224.71,0.25,505.6,29/11/2023,18/10/2024,,France,PayPal,E. Garcia,52,,6,Loyalty member
+ORD-1792,Mary Johnson,Mary Johnson,mary.johnson491@outlook.com,,Socks,Clothing,5,,0,,27/09/2023,15/09/2023,East,United Kingdom,paypal,E. Garcia,43,F,,Loyalty member
+ORD-1124,"O'Connor, David","O'Connor, David",david.o'connor333AT gmail.com,14055795042,Jacket,Clothing,10,358.57,0.25,2689.27,15/07/2024,29/01/2024,Central,Australia,PayPal,F. Chen,22,,2,Loyalty member
+ORD-1961,Susan Dubois,SUSAN DUBOIS,susan.dubois99@yahoo.com,(619) 680-1821,Action Figure,Toys,9,$499.47,0.25,3371.42,27-Nov-23,07/01/2023,South,india,credit card,E. Garcia,53,M,5,
+ORD-1181,Sarah Miller,Sarah Miller,sarah.miller692@hotmail.com,970-933-9898,Blender,Home,5,205.85,0,1029.25,03-Aug-23,24/08/2024,West,CANADA,Bank Transfer,F. Chen,44,,1,
+ORD-1162,Robert Jackson,Robert Jackson,robert.jackson120@outlook.com,4513527684,Jacket,Clothing,,357.98,,,18-Sep-24,,Central,india,CC,E. Garcia,59,Male,3,
+ORD-1730,William Kim,William Kim,william.kim456@hotmail.com,5197953444,Lamp,Home,4,$163.26,0,653.04,22/05/2024,06/01/2023,Central,Germany,paypal,A. Johnson,33,male,0,Repeat customer
+ORD-1266,Mohammed Taylor,Mohammed Taylor,mohammed.taylor87@yahoo.com,17778390050,Comic Book,Books,9,23.95,0,215.55,15/02/2024,21/09/2023,West,germany,paypal,E. Garcia,72,Male,,Loyalty member
+ORD-1964,  Priya Wilson  ,  Priya Wilson  ,priya.wilson738@hotmail.com,12178959050,Puzzle,Toys,3,93.95,0,281.85,19/04/2024,20/06/2024,Central,india,Debit Card,F. Chen,60,,,Repeat customer
+ORD-1118,James Moore,James Moore,james.moore511AT gmail.com,422-802-8794,Textbook,Books,10,-311.78,0,-3117.8,03/02/2023,11/02/2023,North,Canada,paypal,F. Chen,62,M,6,
+ORD-1741,Liam White,Liam White,LIAM.WHITE8@GMAIL.COM,unknown,Smartwatch,Electronics,8,281.78,0.05,2141.53,22/09/2024,,Central,Aus.,Credit Card,A. Johnson,41,F,2,Requested gift wrap
+ORD-1997,Liam Wilson,Liam Wilson,liam.wilson987@yahoo.com,unknown,Blender,Home,5,36.18,0,180.9,19-Sep-23,01/06/2024,North,USA,PayPal,E. Garcia,35,M,,
+ORD-1790,  Noah Perez  ,  Noah Perez  ,noah.perez537@yahoo.com,(214) 672-3013,Socks,Clothing,1,461.88,0.1,415.69,,20/11/2023,South,India,paypal,F. Chen,43,,,
+ORD-1559,Richard Martinez,Richard Martinez,RICHARD.MARTINEZ499@HOTMAIL.COM,N/A,Headphones,Electronics,2,324.69,0.2,519.5,26/04/2023,26/04/2024,Central,CANADA,Debit Card,D. Smith,150,female,0,Delayed shipment
+ORD-1696,  Robert Jackson  ,  Robert Jackson  ,robert.jackson980@outlook.com,unknown,Mouse,Electronics,4,330.77,,1323.08,31/01/2023,,North,germany,Credit Card,,51,F,6,Loyalty member
+ORD-1819,Wei Lee,Wei Lee,wei.lee5@yahoo.com,18157482712,Headphones,Electronics,9,$215.64,0.2,1552.61,07/02/2024,01/12/2023,North,United Kingdom,Bank Transfer,B. Lee,42,Female,0,Repeat customer
+ORD-1664,Richard Patel,Richard Patel,richard.patel796AT gmail.com,13969269955,Headphones,Electronics,10,8.48,0,84.8,16-Oct-24,31/08/2024,East,Germany,PayPal,D. Smith,65,female,3,N/A
+ORD-1639,  Emma Khan  ,  Emma Khan  ,EMMA.KHAN692@HOTMAIL.COM,580-581-2435,Jacket,Clothing,1,50.11,0,50.11,14/11/2023,12/03/2023,West,Australia,Cash,A. Johnson,75,F,3,N/A
+ORD-1241,"Smith, Liam","Smith, Liam",liam.smith256@yahoo.com,17796777620,Jacket,Clothing,7,128.85,0.05,856.85,07-18-2024,08/09/2023,East,USA,Cash,F. Chen,57,M,0,Delayed shipment
+ORD-1135,Mary Johnson,MARY JOHNSON,MARY.JOHNSON292@OUTLOOK.COM,N/A,Jeans,Clothing,8,225.19,0.05,1711.44,27/02/2024,14/08/2023,West,CANADA,CC,C. Patel,26,female,5,Delayed shipment
+ORD-1156,Liam Jones,Liam Jones,liam.jones269@yahoo.com,2368244826,Cookbook,Books,7,369.37,0.05,2456.31,17/11/2024,16/02/2023,Central,Aus.,Debit Card,E. Garcia,20,,6,
+ORD-1354,  Sarah Jones  ,  Sarah Jones  ,sarah.jones537@outlook.com,7428353977,Curtains,Home,7,198.92,0,1392.44,08/11/2024,27/10/2023,Central,United Kingdom,Bank Transfer,,64,,3,Requested gift wrap
+ORD-1140,Priya Lee,Priya Lee,priya.lee997@yahoo.com,,Curtains,Home,5,334.45,10%,1505.03,29-May-23,09/06/2023,Central,France,CC,,54,,,Requested gift wrap
+ORD-1573,Liam Martinez,Liam Martinez,liam.martinez62@yahoo.com,950-208-1837,Cookbook,Books,10,226.18,0.15,1922.53,05/10/2024,30/01/2023,East,Aus.,Credit Card,F. Chen,62,female,1,VIP client
+ORD-1966,David Brown,David Brown,david.brown336@yahoo.com,unknown,Socks,Clothing,7,70.1,0.25,368.02,15-Feb-23,29/10/2024,East,India,PayPal,B. Lee,57,,,Repeat customer
+ORD-1512,Joseph Taylor,Joseph Taylor,joseph.taylor8@yahoo.com,unknown,Textbook,Books,five,322.98,0.05,,24/12/2024,06/08/2023,West,United Kingdom,Cash,B. Lee,70,,,VIP client
+ORD-1061,  Michael Thomas  ,  Michael Thomas  ,michael.thomas507@hotmail.com,,Biography,Books,1,13.06,0.2,10.45,10-27-2024,08/10/2023,East,Canada,Credit Card,C. Patel,64,Female,2,Repeat customer
+ORD-1353,Olivia Anderson,Olivia Anderson,olivia.anderson539@gmail.com,304-292-2549,Lego Set,Toys,2,298.69,0.15,507.77,05/02/2023,18/09/2024,East,india,,B. Lee,31,Male,2,
+ORD-1862,  William Johnson  ,  William Johnson  ,william.johnson569@hotmail.com,18673534448,Headphones,Electronics,9,$9.10,0,81.9,01-13-2023,04/06/2024,east,United States,Cash,E. Garcia,71,Male,,  Customer complained about packaging  
+ORD-1166,Noah Martinez,NOAH MARTINEZ,noah.martinez322AT gmail.com,N/A,Puzzle,Toys,8,311,0.05,2363.6,04/02/2024,07/07/2024,Central,Canada,,,52,male,,N/A
+ORD-1734,Michael Davis,Michael Davis,michael.davis958AT gmail.com,N/A,Mouse,Electronics,1,184.87,0.25,138.65,05-Nov-23,03/10/2023,North,Aus.,CC,,39,Male,5,
+ORD-1685,William Martin,WILLIAM MARTIN,william.martin920@outlook.com,unknown,Dress,Clothing,3,235.30 USD,0.2,564.72,17/11/2023,11-24-2024,West,United States,Cash,A. Johnson,,F,0,Repeat customer
+ORD-1301,"Dubois, Sofia","Dubois, Sofia",sofia.dubois340@hotmail.com,514-267-6946,Board Game,Toys,8,55.24,0.2,353.54,15/10/2023,10/11/2024,North,India,CC,B. Lee,150,M,6,Repeat customer
+ORD-1215,  Richard Garcia  ,  Richard Garcia  ,richard.garcia573@outlook.com,5553027488,T-Shirt,Clothing,7,303.58 USD,0.1,1912.55,01/12/2023,26/07/2023,North,Brazil,Credit Card,A. Johnson,150,Other,0,Delayed shipment
+ORD-1408,"Patel, Robert","Patel, Robert",robert.patel224@hotmail.com,15701780894,Laptop,Electronics,8,167.41,0.05,1272.32,05/02/2024,15/04/2024,Central,United Kingdom,PayPal,C. Patel,39,Male,1,  Customer complained about packaging  
+ORD-1547,Richard White,Richard White,richard.white327@hotmail.com,N/A,Board Game,Toys,1,369.6,0.1,332.64,,10/03/2023,West,germany,Cash,A. Johnson,23,Other,2,Delayed shipment
+ORD-1298,Michael Wilson,MICHAEL WILSON,,816-741-5715,Puzzle,Toys,6,269.47,0,,04/01/2023,01/02/2024,South,U.S.A.,Credit Card,D. Smith,54,Other,6,Delayed shipment
+ORD-1395,  Joseph Patel  ,  Joseph Patel  ,,unknown,Vacuum Cleaner,Home,2,332.23,0.2,531.57,08/12/2024,19/11/2023,South,Japan,Debit Card,B. Lee,20,,,
+ORD-1132,John Müller,John Müller,john.Müller785@gmail.com,14988791630,Monitor,Electronics,8,361.27,0.1,2601.14,17/01/2023,12/12/2023,South,Japan,Debit Card,B. Lee,0,Male,6,Repeat customer
+ORD-1315,Barbara Thomas,Barbara Thomas,barbara.thomas260@hotmail.com,N/A,T-Shirt,Clothing,3,83.92,0.2,201.41,,,Central,Germany,Cash,C. Patel,64,Other,0,  Customer complained about packaging  
+ORD-1945,Mohammed Thomas,Mohammed Thomas,mohammed.thomas423@gmail.com,7448961293,Action Figure,Toys,5,156.18,,780.9,21/03/2023,02-27-2024,North,France,Credit Card,,-5,female,,
+ORD-1957,James Dubois,James Dubois,james.dubois101@hotmail.com,7238691625,Monitor,Electronics,5,$356.12,0.2,1424.48,26-Oct-24,27/02/2023,North,USA,PayPal,,47,male,2,Requested gift wrap
+ORD-1757,Noah Moore,Noah Moore,noah.moore777@hotmail.com,5112865781,Action Figure,Toys,4,154.4,0,,24/08/2024,15/04/2024,East,CANADA,Bank Transfer,,41,Other,3,
+ORD-1417,Robert Davis,Robert Davis,robert.davis735@yahoo.com,16521050639,Cookware Set,Home,4,409.21,0,1636.84,13/04/2024,,North,Aus.,Debit Card,A. Johnson,23,Female,0,
+ORD-1585,Patricia Rodriguez,Patricia Rodriguez,patricia.rodriguez420@hotmail.com,,Doll,Toys,1,343.93,0.2,275.14,01/11/2024,02/07/2023,Central,Brazil,credit card,,75,Male,,N/A
+ORD-1039,Charles Jones,Charles Jones,charles.jones640@gmail.com,,Smartwatch,Electronics,10,315.45,0.2,2523.6,26-Mar-24,07-28-2023,East,Aus.,Bank Transfer,C. Patel,50,,2,
+ORD-1250,Liam Martin,Liam Martin,liam.martin862@gmail.com,340-800-7163,Hat,Clothing,8,144.89,,1159.12,,12/05/2024,Central,Canada,paypal,C. Patel,60,Other,,N/A
+ORD-1525,Aisha Müller,Aisha Müller,aisha.Müller938@gmail.com,,Puzzle,Toys,3,447.27,0.2,1073.45,17/02/2023,15/02/2023,West,Germany,PayPal,F. Chen,999,Female,3,Delayed shipment
+ORD-1054,Elizabeth Thomas,Elizabeth Thomas,elizabeth.thomas87@yahoo.com,2728004476,Lamp,Home,3,$244.69,0.1,660.66,23/09/2024,,West,Australia,CC,,70,M,5,
+ORD-1137,Fatima Smith,FATIMA SMITH,fatima.smith417@hotmail.com,(691) 885-5994,Hat,Clothing,,387.06,25%,,01-30-2024,31/10/2023,Central,U.S.A.,Cash,A. Johnson,50,Male,2,  Customer complained about packaging  
+ORD-1686,Mohammed Martin,Mohammed Martin,mohammed.martin888@yahoo.com,N/A,Monitor,Electronics,9,13.37,0.05,114.31,02-Nov-24,07/06/2024,East,india,Cash,E. Garcia,60,,,
+ORD-1695,Emma Taylor,Emma Taylor,emma.taylor529@gmail.com,unknown,Cushion,Home,5,192.99,0.05,916.7,28/01/2023,11-23-2024,East,Aus.,Bank Transfer,A. Johnson,,Female,2,  Customer complained about packaging  
+ORD-1036,"Anderson, Jessica","Anderson, Jessica",JESSICA.ANDERSON532@OUTLOOK.COM,758-500-6262,Smartphone,Electronics,5,346.43 USD,0.15,1472.33,28/02/2023,02-20-2024,South,Japan,Credit Card,B. Lee,67,Male,3,Loyalty member
+ORD-1638,Liam Müller,Liam Müller,liam.Müller914AT gmail.com,13461950699,T-Shirt,Clothing,4,150.09,0.05,570.34,,,South,United States,CC,C. Patel,40,Male,5,Repeat customer
+ORD-1379,Susan Brown,Susan Brown,SUSAN.BROWN166@HOTMAIL.COM,(653) 936-2398,Textbook,Books,1,267.87,0,267.87,,,East,Brazil,CC,,37,female,,
+ORD-1666,Charles Brown,CHARLES BROWN,charles.brown32@yahoo.com,N/A,Dress,Clothing,10,392.49,0.05,3728.65,19/07/2024,06-22-2024,South,Brazil,PayPal,D. Smith,59,,6,  Customer complained about packaging  
+ORD-1860,Barbara Chen,Barbara Chen,,837-582-1591,Lego Set,Toys,5,464.55,0.2,1858.2,11/02/2024,13/02/2024,north,Australia,Cash,A. Johnson,48,,,Requested gift wrap
+ORD-1740,Liam Smith,Liam Smith,liam.smith127@yahoo.com,3548107489,Smartwatch,Electronics,2,453.67 USD,0.15,771.24,10-24-2023,12/11/2023,South,CANADA,PayPal,F. Chen,48,Other,,N/A
+ORD-1053,Olivia Williams,Olivia Williams,OLIVIA.WILLIAMS788@HOTMAIL.COM,4107125807,Curtains,Home,7,387.22,0.2,2168.43,11-21-2023,01/06/2023,East,india,CC,E. Garcia,44,,2,
+ord-1378,"Wilson, Wei","Wilson, Wei",wei.wilson154@gmail.com,unknown,Lamp,Home,five,465.7,0.25,,09/04/2024,15/07/2023,Central,France,Debit Card,A. Johnson,34,M,1,VIP client
+ORD-1738,Mohammed Martin,Mohammed Martin,mohammed.martin106@hotmail.com,unknown,Monitor,Electronics,9,$357.36,,3216.24,01/05/2024,07/09/2024,East,USA,Debit Card,D. Smith,46,,6,Loyalty member
+ORD-1787,  Liam Martin  ,  Liam Martin  ,liam.martin383@outlook.com,975-251-4613,Sneakers,Clothing,6,446.06,0,2676.36,08/12/2024,04-28-2023,East,India,,E. Garcia,,female,6,N/A
+ORD-1994,Karen White,KAREN WHITE,karen.white693@hotmail.com,(936) 680-6869,Smartphone,Electronics,10,492.64,0.25,3694.8,08/02/2024,05/05/2024,West,Japan,Bank Transfer,B. Lee,68,F,0,Requested gift wrap
+ORD-1247,Fatima Lee,FATIMA LEE,fatima.lee482@gmail.com,,T-Shirt,Clothing,9,204.15,0.15,1561.75,16/02/2023,30/12/2023,West,Brazil,Debit Card,F. Chen,67,,2,VIP client
+ORD-1974,"Dubois, William","Dubois, William",william.dubois570@gmail.com,unknown,Vacuum Cleaner,Home,7,75.61,0.25,396.95,10-31-2023,30/12/2023,north,United States,Bank Transfer,C. Patel,37,Other,5,VIP client
+ORD-1426,Mary Smith,Mary Smith,MARY.SMITH362@YAHOO.COM,14426855422,Puzzle,Toys,8,,0.15,,25/12/2023,14/06/2023,South,U.S.A.,Cash,E. Garcia,57,female,,
+ORD-1700,"Dubois, Elizabeth","Dubois, Elizabeth",elizabeth.dubois218@hotmail.com,4873785693,Curtains,Home,8,444.24,0,3553.92,01/02/2023,19/06/2023,Central,India,Bank Transfer,B. Lee,52,F,0,Delayed shipment
+ORD-1029,Susan Smith,Susan Smith,susan.smith80@outlook.com,(614) 221-6321,Socks,Clothing,8,423.02,0.1,3045.74,20/03/2023,27/06/2024,East,United Kingdom,PayPal,C. Patel,30,Female,3,Loyalty member
+ORD-1644,Olivia Martinez,Olivia Martinez,olivia.martinez25@hotmail.com,,Tablet,Electronics,8,241.76,0.1,1740.67,29/01/2023,26/10/2023,Central,United States,CC,F. Chen,35,Other,,
+ord-1672,  Charles Thomas  ,  Charles Thomas  ,,13889616865,Lamp,Home,8,-237.29,0,-1898.32,22-Nov-23,24/02/2023,Central,United Kingdom,paypal,E. Garcia,21,M,,Requested gift wrap
+ORD-1245,  David White  ,  David White  ,david.white344@hotmail.com,N/A,Headphones,Electronics,5,306.47,0.15,1302.5,03/11/2024,26/10/2024,South,india,credit card,E. Garcia,69,,0,Loyalty member
+ORD-1104,Jessica Lee,Jessica Lee,jessica.lee92@hotmail.com,,Puzzle,Toys,8,378.96,0,3031.68,23-Mar-24,23/10/2024,South,Germany,paypal,F. Chen,52,Female,3,VIP client
+ORD-1277,William Lee,William Lee,william.lee946@gmail.com,5540387502,Dress,Clothing,4,275.56,0,1102.24,12-29-2024,05/01/2024,South,Japan,Cash,F. Chen,63,Male,3,Requested gift wrap
+ORD-1394,William Wilson,WILLIAM WILSON,,532-936-9934,Puzzle,Toys,4,22.7,0,90.8,21/10/2023,03/11/2024,East,Aus.,paypal,A. Johnson,70,female,2,Loyalty member
+ORD-1111,  Patricia Dubois  ,  Patricia Dubois  ,patricia.dubois766@gmail.com,(512) 736-1674,Curtains,Home,6,367.13,0.05,2092.64,11/12/2023,20/02/2023,North,United Kingdom,Debit Card,B. Lee,49,,0,Delayed shipment
+ORD-1160,Thomas Williams,Thomas Williams,,16933227488,Hat,Clothing,4,$42.88,0,171.52,08/05/2024,22/08/2024,North,Canada,Debit Card,A. Johnson,23,female,6,Loyalty member
+ORD-1113,Jessica White,JESSICA WHITE,jessica.white145@outlook.com,(461) 374-1984,Vacuum Cleaner,Home,10,37.97,,379.7,25-Aug-23,27/12/2024,West,Canada,PayPal,D. Smith,,F,0,
+ORD-1473,John Thomas,JOHN THOMAS,john.thomas122@hotmail.com,291-529-1899,Keyboard,Electronics,,112.7,0.1,,20/12/2024,16/08/2023,Central,Germany,,A. Johnson,65,Female,1,
+ORD-1853,"Nguyen, Patricia","Nguyen, Patricia",patricia.nguyen680@gmail.com,8620411924,Action Figure,Toys,,354.35,,,17/04/2023,02/06/2024,North,UK,Bank Transfer,D. Smith,29,Female,2,Repeat customer
+ORD-1330,  Mary Chen  ,  Mary Chen  ,mary.chen747@yahoo.com,unknown,Biography,Books,4,25.74,0.2,82.37,08/04/2024,04/08/2023,South,Brazil,credit card,B. Lee,61,,,
+ORD-1263,Joseph Smith,JOSEPH SMITH,joseph.smith206@gmail.com,6682231158,Jeans,Clothing,-6,277.17,0.25,-1247.26,05/12/2023,17/05/2023,East,india,Bank Transfer,C. Patel,49,Male,4,VIP client
+ORD-1794,"Chen, Liam","Chen, Liam",liam.chen291@hotmail.com,N/A,Cookbook,Books,10,49.78,0.25,373.35,09-27-2024,23/11/2024,South,Canada,credit card,A. Johnson,67,Female,1,
+ORD-1678,Olivia Chen,Olivia Chen,olivia.chen712@gmail.com,,Jeans,Clothing,7,250.19 USD,0.15,1488.63,13-Jun-24,15/07/2024,South,France,CC,C. Patel,56,male,,Repeat customer
+ORD-1168,Noah Rodriguez,Noah Rodriguez,noah.rodriguez652@outlook.com,347-717-3082,Textbook,Books,9,239.31,0.2,1723.03,19/06/2024,11/09/2023,west,india,Credit Card,C. Patel,74,,1,Requested gift wrap
+ORD-1868,Karen Jones,Karen Jones,karen.jones132@outlook.com,3083423172,Biography,books,2,$97.42,0.1,,29-Dec-24,24/08/2023,Central,France,Debit Card,A. Johnson,66,,,N/A
+ORD-1155,"Taylor, Emma","Taylor, Emma",emma.taylor906AT gmail.com,,Doll,Toys,2,88.53,0.15,,22-Jun-24,09/04/2024,South,germany,paypal,D. Smith,26,F,5,Delayed shipment
+ORD-1983,  Susan Lee  ,  Susan Lee  ,susan.lee209@outlook.com,850-699-2691,Action Figure,Toys,4,$269.79,0,1079.16,22/02/2023,15/11/2023,West,United States,Debit Card,C. Patel,56,Other,5,N/A
+ORD-1025,  John Müller  ,  John Müller  ,john.Müller213@yahoo.com,,Action Figure,Toys,3,59.41,,178.23,07/03/2024,07/03/2023,East,Germany,Credit Card,,60,Male,1,Loyalty member
+ORD-1888,Linda Davis,Linda Davis,linda.davis802@yahoo.com,N/A,Textbook,Books,10,181.7,0.2,1453.6,05/11/2023,21/01/2024,North,Japan,PayPal,,18,Female,,  Customer complained about packaging  
+ORD-1444,Noah Davis,Noah Davis,NOAH.DAVIS948@GMAIL.COM,unknown,Cookware Set,Home,7,181.17,0,1268.19,24/03/2024,29/10/2023,North,United States,credit card,B. Lee,44,Male,2,Delayed shipment
+ORD-1151,Sarah O'Connor,SARAH O'CONNOR,sarah.o'connor788@gmail.com,446-354-5919,Textbook,Books,2,147.09,0,294.18,20-Apr-24,22/03/2024,North,United States,paypal,C. Patel,60,Male,6,Repeat customer
+ORD-1554,"Chen, William","Chen, William",william.chen835@outlook.com,5765931982,Blender,Home,8,114.2,0.2,730.88,02-25-2024,06/07/2024,South,France,Cash,A. Johnson,37,Male,,VIP client
+ORD-1095,Linda Müller,Linda Müller,linda.Müller147@yahoo.com,941-902-6614,Comic Book,Books,five,263.74,0,,28/06/2024,06/04/2023,,india,Bank Transfer,A. Johnson,62,,,
+ORD-1218,"Jones, James","Jones, James",james.jones298@gmail.com,unknown,Monitor,Electronics,9,367.23,0.15,2809.31,06-Aug-23,10/04/2024,West,USA,Bank Transfer,,41,F,1,Delayed shipment
+ORD-1382,"Martinez, Patricia","Martinez, Patricia",PATRICIA.MARTINEZ642@GMAIL.COM,unknown,Novel,Books,-1,274.22,0.1,-246.8,25/12/2024,26/06/2023,Central,France,CC,D. Smith,68,F,2,Delayed shipment
+ORD-1024,Elizabeth Jackson,Elizabeth Jackson,elizabeth.jackson241@outlook.com,unknown,Lego Set,Toys,3,309.75,0.25,696.94,12/03/2024,10-22-2024,East,Japan,credit card,F. Chen,,female,4,VIP client
+ord-1293,Thomas Smith,Thomas Smith,thomas.smith394@hotmail.com,851-835-9162,Dress,Clothing,6,190.21,0,1141.26,04/07/2024,11-16-2023,South,UK,CC,B. Lee,57,,,Loyalty member
+ORD-1174,Patricia Dubois,Patricia Dubois,PATRICIA.DUBOIS513@YAHOO.COM,,Headphones,Electronics,10,140.79 USD,0.1,,13/03/2024,27/11/2023,West,Japan,CC,,20,male,,N/A
+ORD-1101,  Susan Patel  ,  Susan Patel  ,susan.patel374@yahoo.com,unknown,Socks,Clothing,5,,0.2,,13/06/2024,05-13-2024,central,Canada,Credit Card,C. Patel,48,female,5,
+ORD-1026,Wei Brown,Wei Brown,wei.brown932@hotmail.com,,Curtains,Home,9,150.97,0.05,1290.79,09-Apr-24,04/08/2023,East,Brazil,credit card,A. Johnson,23,female,3,N/A
+ORD-1782,Sofia Nguyen,Sofia Nguyen,sofia.nguyen655@yahoo.com,822-628-4065,Monitor,Electronics,,86.74,0.2,,18/12/2023,03/11/2023,West,Aus.,,E. Garcia,53,F,1,
+ORD-1827,Susan Johnson,SUSAN JOHNSON,SUSAN.JOHNSON109@HOTMAIL.COM,N/A,Socks,Clothing,2,422.3,0.05,802.37,16/05/2024,04/03/2023,West,U.S.A.,Cash,D. Smith,25,Other,,Requested gift wrap
+ORD-1490,William Moore,William Moore,william.moore12@hotmail.com,628-772-1679,Cookware Set,Home,4,328.15 USD,0.15,1115.71,17-Nov-23,02/10/2023,East,United States,Credit Card,B. Lee,48,Other,1,
+ORD-1784,  Olivia Wilson  ,  Olivia Wilson  ,olivia.wilson929@outlook.com,,Cushion,Home,1,277.65,0.1,,14/10/2023,25/01/2023,Central,Brazil,Cash,E. Garcia,,female,2,
+ORD-1355,David Wilson,David Wilson,david.wilson95AT gmail.com,unknown,Vacuum Cleaner,Home,7,15.52,0,108.64,12/03/2024,17/07/2023,South,U.S.A.,Credit Card,F. Chen,47,F,2,VIP client
+ORD-1667,"Khan, Wei","Khan, Wei",wei.khan324@gmail.com,4507694884,Jeans,Clothing,,207.36,0,,22-May-23,12/06/2023,East,Japan,Debit Card,F. Chen,21,F,5,Loyalty member
+ORD-1243,  Mohammed Kim  ,  Mohammed Kim  ,mohammed.kim827@hotmail.com,8115324855,Doll,Toys,7,454.32,0.1,2862.22,01/06/2024,,East,germany,Debit Card,A. Johnson,-5,,0,Delayed shipment
+ORD-1169,Noah Johnson,Noah Johnson,noah.johnson587@hotmail.com,unknown,Puzzle,Toys,9,78.75,0.2,567,17-Nov-24,23/10/2024,North,France,credit card,A. Johnson,30,Male,0,Delayed shipment
+ORD-1074,  Jennifer Miller  ,  Jennifer Miller  ,,,Cookbook,Books,3,$457.52,0.2,1098.05,16-Jun-24,13/01/2023,West,UK,credit card,A. Johnson,68,female,,
+ORD-1560,Barbara Khan,Barbara Khan,barbara.khan603@yahoo.com,453-792-9342,Jacket,Clothing,7,351.70 USD,0.15,2092.62,15-Jul-24,02/08/2023,south,Australia,PayPal,,47,Other,0,Delayed shipment
+ORD-1999,Mary Nguyen,Mary Nguyen,MARY.NGUYEN957@HOTMAIL.COM,,Action Figure,Toys,7,177.65,0,1243.55,13/11/2023,09/02/2024,South,germany,Credit Card,B. Lee,67,Female,,Repeat customer
+ORD-1119,Elizabeth Wilson,Elizabeth Wilson,elizabeth.wilson389@gmail.com,,Lamp,Home,9,287.83,0.1,2331.42,11/08/2024,13/05/2023,Central,Canada,PayPal,B. Lee,18,Female,4,  Customer complained about packaging  
+ORD-1115,Mohammed Brown,Mohammed Brown,mohammed.brown860@hotmail.com,3302870199,Vacuum Cleaner,Home,,310.39,0,,29/05/2024,10-27-2024,West,CANADA,,,18,F,4,Delayed shipment
+ORD-1521,Susan Smith,Susan Smith,susan.smith632@gmail.com,18873943158,Jacket,Clothing,,$159.53,0,,20/10/2023,07/01/2024,North,india,paypal,F. Chen,51,,0,VIP client
+ORD-1006,"Taylor, Noah","Taylor, Noah",noah.taylor169@hotmail.com,18111770602,Lego Set,Toys,5,35.17,0,175.85,12/03/2023,29/08/2023,Central,U.S.A.,Bank Transfer,E. Garcia,51,female,4,
+ORD-1476,Noah Wilson,NOAH WILSON,noah.wilson688AT gmail.com,17409769725,Comic Book,Books,3,$153.63,0.2,368.71,22/01/2024,11/03/2023,South,India,CC,B. Lee,40,,,N/A
+ORD-1143,Charles Jackson,Charles Jackson,charles.jackson890@gmail.com,(465) 366-1958,Jacket,Clothing,3,319.94 USD,0.1,863.84,05/10/2024,05/09/2024,East,France,paypal,F. Chen,41,M,1,VIP client
+ORD-1857,"Johnson, William","Johnson, William",WILLIAM.JOHNSON162@GMAIL.COM,,Keyboard,Electronics,8,5.3,0.25,31.8,30/11/2023,30/10/2023,West,United States,paypal,E. Garcia,58,Other,6,  Customer complained about packaging  
+ORD-1070,John Johnson,John Johnson,,17160250220,Jacket,Clothing,6,75.12,0.2,360.58,11-Jun-23,05-13-2024,Central,Aus.,PayPal,,29,male,3,VIP client
+ORD-1015,Liam Rodriguez,Liam Rodriguez,liam.rodriguez902@gmail.com,937-616-9004,Puzzle,Toys,,205.18,0.15,,20-Dec-24,15/09/2023,South,Canada,PayPal,D. Smith,35,,5,Requested gift wrap
+ORD-1120,  Barbara Lee  ,  Barbara Lee  ,,17387682211,Smartwatch,Electronics,,-173.97,0,,05-May-24,23/10/2024,West,Australia,CC,D. Smith,65,female,0,N/A
+ORD-1640,William Thomas,William Thomas,william.thomas861@outlook.com,unknown,Board Game,Toys,7,-5.38,0,-37.66,05-27-2024,06/03/2024,North,india,Credit Card,E. Garcia,20,Female,1,Requested gift wrap
+ORD-1370,Thomas Martin,Thomas Martin,thomas.martin786@yahoo.com,3787063340,Curtains,Home,8,73.42,0.1,528.62,01/08/2024,09-20-2024,South,UK,credit card,D. Smith,-5,Male,3,
+ORD-1079,"Jones, Robert","Jones, Robert",robert.jones351@outlook.com,997-282-8988,Cookware Set,Home,,381.79,0,,15-Mar-24,08/02/2023,East,CANADA,Credit Card,F. Chen,64,female,5,VIP client
+ORD-1480,  Patricia Dubois  ,  Patricia Dubois  ,patricia.dubois164@outlook.com,(752) 427-1532,Biography,Books,3,493.39,0,1480.17,04/07/2023,13/06/2023,West,France,Bank Transfer,,45,female,3,Loyalty member
+ORD-1750,Joseph Perez,Joseph Perez,JOSEPH.PEREZ149@YAHOO.COM,4935198402,Comic Book,Books,6,$22.09,0,132.54,,15/08/2023,East,india,PayPal,A. Johnson,38,male,4,Loyalty member
+ORD-1055,Michael Jackson,Michael Jackson,michael.jackson988@outlook.com,13615145225,Biography,Books,10,$384.97,0.25,2887.28,10/12/2024,23/02/2024,East,india,Bank Transfer,E. Garcia,48,Other,0,Repeat customer
+ORD-1468,  Noah Rodriguez  ,  Noah Rodriguez  ,noah.rodriguez301@yahoo.com,12064616643,Novel,Books,5,77.06,0.1,346.77,14/07/2024,04/06/2023,West,Aus.,Debit Card,E. Garcia,68,male,5,Requested gift wrap
+ORD-1267,Susan Rodriguez,SUSAN RODRIGUEZ,susan.rodriguez797@gmail.com,unknown,Lamp,home,-4,137.19,0,-548.76,30/12/2024,25/08/2024,East,United States,Cash,C. Patel,70,,4,N/A
+ORD-1814,"Patel, Emma","Patel, Emma",emma.patel182@outlook.com,N/A,Cookbook,Books,4,185.08,0.1,666.29,28/03/2023,12-14-2023,East,Brazil,paypal,,23,male,3,
+ORD-1769,"Lee, Elizabeth","Lee, Elizabeth",elizabeth.lee733AT gmail.com,,Headphones,Electronics,-5,261.31,0.25,-979.91,03/07/2023,10/08/2024,North,United States,paypal,C. Patel,60,F,5,
+ORD-1515,Mohammed Müller,Mohammed Müller,mohammed.Müller485@gmail.com,(891) 863-8116,Biography,Books,7,-6.2,0,-43.4,11/09/2024,02-18-2024,North,Australia,CC,B. Lee,24,,0,
+ORD-1538,  James Jackson  ,  James Jackson  ,james.jackson486@yahoo.com,(480) 749-7940,Comic Book,Books,1,289.05,0.05,274.6,11/02/2024,12/10/2023,South,Aus.,Bank Transfer,,30,male,1,Delayed shipment
+ORD-1904,Fatima Davis,Fatima Davis,FATIMA.DAVIS444@HOTMAIL.COM,,Cookware Set,Home,2,499.71,0.2,799.54,01/12/2024,10/07/2024,North,Australia,CC,A. Johnson,25,F,1,
+ORD-1504,  Karen Williams  ,  Karen Williams  ,,N/A,Blender,Home,4,,0,,21/12/2023,04/08/2023,West,India,Cash,F. Chen,,,6,Repeat customer
+ORD-1716,Susan Müller,Susan Müller,susan.Müller555@outlook.com,N/A,Jacket,Clothing,6,$411.01,0.15,,15-May-23,12/02/2024,South,Aus.,Credit Card,B. Lee,56,M,1,
+ORD-1167,Olivia Anderson,Olivia Anderson,olivia.anderson520AT gmail.com,(659) 505-1085,Biography,Books,10,268.98,0,2689.8,02/12/2023,05/01/2024,West,USA,Bank Transfer,D. Smith,31,,,N/A
+ORD-1948,Jennifer Johnson,Jennifer Johnson,jennifer.johnson72@yahoo.com,unknown,Socks,Clothing,2,15.13,0.25,22.7,22/10/2023,29/05/2023,East,Brazil,paypal,A. Johnson,36,,3,
+ORD-1332,Jessica Chen,Jessica Chen,jessica.chen322@outlook.com,6202018300,Lamp,Home,4,201.19,0,804.76,26/03/2023,09/01/2023,West,United Kingdom,,B. Lee,20,female,,Requested gift wrap
+ORD-1970,"Smith, Mary","Smith, Mary",,975-531-2055,Sneakers,Clothing,five,111.59 USD,0,,04/04/2023,03-18-2023,West,India,Credit Card,D. Smith,27,male,,Repeat customer
+ORD-1248,Barbara Chen,BARBARA CHEN,barbara.chen389@hotmail.com,,Cushion,Home,10,464.38,0,4643.8,04-Aug-23,11/08/2024,East,germany,CC,B. Lee,36,Female,4,
+ORD-1374,"Patel, Barbara","Patel, Barbara",barbara.patel809@yahoo.com,13794761165,Textbook,Books,8,471.24,0.25,2827.44,02/04/2024,,Central,USA,Cash,E. Garcia,47,Female,4,Loyalty member
+ORD-1654,Fatima Kim,FATIMA KIM,FATIMA.KIM527@YAHOO.COM,N/A,Puzzle,Toys,4,416.94,0.2,1334.21,17/03/2023,26/09/2023,West,india,Cash,F. Chen,44,Female,0,N/A
+ORD-1473,John Thomas,JOHN THOMAS,john.thomas122@hotmail.com,291-529-1899,Keyboard,Electronics,,112.7,0.1,,20/12/2024,16/08/2023,Central,Germany,,A. Johnson,65,Female,1,
+ORD-1500,"O'Connor, Karen","O'Connor, Karen",karen.o'connor562@outlook.com,N/A,Textbook,Books,five,65.1,0.1,,24/07/2023,14/07/2023,,U.S.A.,paypal,F. Chen,60,M,2,
+ORD-1660,James Moore,James Moore,JAMES.MOORE247@YAHOO.COM,unknown,Cookware Set,Home,5,289.29,0,1446.45,10/02/2024,12/03/2024,Central,United States,PayPal,A. Johnson,34,Female,1,  Customer complained about packaging  
+ORD-1630,Priya Wilson,Priya Wilson,priya.wilson988@yahoo.com,N/A,Cookbook,Books,9,129.54,0,1165.86,04/11/2023,29/08/2023,,United States,Credit Card,F. Chen,20,female,2,VIP client
+ORD-1617,Richard Moore,Richard Moore,richard.moore662AT gmail.com,unknown,Puzzle,Toys,6,82.27,0.2,394.9,22-Jul-23,09/03/2023,East,USA,CC,B. Lee,26,Female,4,Delayed shipment
+ord-1564,Thomas Johnson,Thomas Johnson,thomas.johnson358@hotmail.com,N/A,Comic Book,Books,4,107.47,0.2,343.9,06/09/2023,10/10/2024,,CANADA,credit card,D. Smith,62,Other,,VIP client
+ORD-1833,John Davis,John Davis,john.davis87@outlook.com,,Jeans,Clothing,7,-138.1,0,-966.7,31/10/2023,09-20-2023,West,Germany,Bank Transfer,C. Patel,19,Male,2,
+ORD-1308,James Wilson,James Wilson,JAMES.WILSON98@HOTMAIL.COM,N/A,Blender,Home,4,$424.65,5%,1613.67,27-Sep-24,10/07/2023,East,CANADA,credit card,A. Johnson,65,,5,Delayed shipment
+ORD-1921,Thomas Lee,Thomas Lee,thomas.lee970@hotmail.com,unknown,Textbook,books,7,395.04,0,2765.28,20/10/2023,17/02/2023,Central,india,Cash,D. Smith,73,male,3,
+ORD-1911,Michael Rodriguez,Michael Rodriguez,michael.rodriguez104@gmail.com,N/A,Dress,Clothing,1,143.76,0.25,107.82,16-Jan-24,04-13-2023,South,United States,Bank Transfer,F. Chen,75,Other,4,Delayed shipment
+ORD-1567,James Dubois,James Dubois,JAMES.DUBOIS736@GMAIL.COM,N/A,Hat,Clothing,-4,105.39,0,-421.56,27-Aug-23,31/12/2023,North,Brazil,credit card,D. Smith,43,,0,Delayed shipment
+ORD-1502,"Perez, Sofia","Perez, Sofia",sofia.perez848@gmail.com,4293289689,Smartphone,Electronics,6,207.2,0,1243.2,25/10/2023,11/11/2023,South,CANADA,CC,C. Patel,,,6,Loyalty member
+ORD-1235,Priya Miller,Priya Miller,priya.miller576@yahoo.com,508-843-6093,Mouse,Electronics,,$64.91,5%,,05/02/2024,04/11/2023,South,germany,CC,E. Garcia,25,M,3,Delayed shipment
+ORD-1744,Liam Thomas,Liam Thomas,liam.thomas670@gmail.com,N/A,Keyboard,Electronics,10,262.08,0,2620.8,27/10/2024,27/07/2024,North,Brazil,paypal,D. Smith,61,Other,6,
+ORD-1431,"Nguyen, Noah","Nguyen, Noah",noah.nguyen164@yahoo.com,216-337-6409,Comic Book,Books,,102.65,0.2,,24-Mar-24,04/05/2024,East,Canada,paypal,B. Lee,21,F,0,
+ORD-1901,Sarah Dubois,Sarah Dubois,SARAH.DUBOIS489@GMAIL.COM,unknown,Blender,Home,9,211.15,0.25,1425.26,10/08/2024,16/02/2024,East,Brazil,Credit Card,A. Johnson,75,Female,6,  Customer complained about packaging  
+ORD-1192,  Joseph Perez  ,  Joseph Perez  ,joseph.perez191@yahoo.com,8187890167,Action Figure,Toys,3,$36.81,0.05,104.91,03/04/2023,08/01/2023,North,United States,Bank Transfer,,35,female,,
+ORD-1152,John Wilson,JOHN WILSON,,19179776873,Keyboard,Electronics,3,64.72,0.25,145.62,11-17-2023,04/02/2024,South,germany,CC,,55,Female,,N/A
+ORD-1436,David Nguyen,DAVID NGUYEN,david.nguyen596@outlook.com,unknown,Cookbook,Books,5,191.61,0.15,814.34,01/11/2024,11/02/2023,Central,Canada,credit card,A. Johnson,29,M,2,
+ORD-1257,"Williams, Michael","Williams, Michael",michael.williams630@gmail.com,(340) 723-8203,Textbook,Books,9,388.09,0,3492.81,10/10/2024,23/03/2024,East,india,Cash,,41,female,,Delayed shipment
+ord-1796,Mohammed White,Mohammed White,mohammed.white888@gmail.com,N/A,Lego Set,toys,5,47.59 USD,0.25,178.46,03/12/2023,13/05/2023,South,germany,CC,D. Smith,26,F,,
+ORD-1691,  Jennifer Smith  ,  Jennifer Smith  ,jennifer.smith255@hotmail.com,(462) 731-8778,Biography,Books,8,355.21,5%,2699.6,24/05/2024,06/04/2023,West,CANADA,Bank Transfer,B. Lee,21,Male,1,
+ORD-1881,Robert Kim,Robert Kim,,(531) 803-1201,Lamp,Home,2,145.77,0,291.54,25/04/2024,12/07/2023,North,Australia,PayPal,,30,,,N/A
+ORD-1542,"Nguyen, John","Nguyen, John",john.nguyen219@hotmail.com,7100369411,Tablet,Electronics,2,485.46,0,970.92,19/02/2023,03-26-2023,North,Canada,Bank Transfer,E. Garcia,34,female,3,Loyalty member
+ORD-1570,Priya Khan,Priya Khan,priya.khan971@outlook.com,(841) 438-1272,Dress,Clothing,2,11.53,0,23.06,20/10/2024,05/07/2023,South,UK,Credit Card,A. Johnson,18,F,1,VIP client
+ORD-1583,Barbara Garcia,Barbara Garcia,barbara.garcia233@outlook.com,14058138929,Cushion,Home,9,$244.10,0.2,1757.52,01-29-2023,13/05/2024,South,U.S.A.,Cash,B. Lee,65,Female,3,Loyalty member
+ORD-1384,"Lee, Sofia","Lee, Sofia",sofia.lee819@outlook.com,(655) 222-9806,Doll,Toys,9,275.58,0,2480.22,09/06/2024,26/03/2024,North,United States,paypal,D. Smith,48,M,4,  Customer complained about packaging  
+ORD-1146,Noah Patel,Noah Patel,noah.patel715@gmail.com,3821460610,Puzzle,Toys,6,-382.33,0.15,-1949.88,16-Nov-23,02-22-2024,West,Brazil,Cash,F. Chen,49,,2,Requested gift wrap
+ORD-1897,Joseph Chen,JOSEPH CHEN,joseph.chen988@gmail.com,unknown,Dress,Clothing,5,322.24,0.25,1208.4,10/08/2024,04/10/2023,West,Germany,CC,C. Patel,58,male,,N/A
+ORD-1917,John Chen,John Chen,john.chen190@gmail.com,4717490693,Cookware Set,Home,5,356.57,0,1782.85,26/06/2024,21/01/2023,East,germany,Bank Transfer,,55,,0,Loyalty member
+ORD-1534,Patricia Brown,Patricia Brown,,(305) 522-2235,Lamp,Home,10,215.09,0,2150.9,24/08/2024,30/06/2023,South,USA,credit card,B. Lee,34,Female,4,Delayed shipment
+ORD-1216,"Anderson, Mohammed","Anderson, Mohammed",mohammed.anderson720@gmail.com,(801) 591-8814,Action Figure,Toys,3,476.65,0,1429.95,15/09/2024,16/12/2023,East,india,Credit Card,,61,Female,3,Loyalty member
+ORD-1788,Karen Johnson,KAREN JOHNSON,,16609250639,Socks,Clothing,6,219.67,0.25,988.51,29-Jan-23,,East,germany,PayPal,D. Smith,20,Female,6,
+ORD-1934,Olivia Müller,Olivia Müller,olivia.Müller205@gmail.com,unknown,Keyboard,Electronics,9,481.34,0,4332.06,12-19-2024,29/02/2024,Central,Brazil,Credit Card,E. Garcia,73,female,1,
+ORD-1689,Sofia Rodriguez,Sofia Rodriguez,sofia.rodriguez820@yahoo.com,(766) 808-2424,Tablet,Electronics,4,38.99,0.25,116.97,09/02/2023,29/04/2023,South,CANADA,credit card,A. Johnson,23,,1,VIP client
+ORD-1197,"Perez, Liam","Perez, Liam",liam.perez56@outlook.com,4989106216,Vacuum Cleaner,Home,,289.96,0.2,,31-Dec-23,23/02/2023,East,India,,B. Lee,43,M,,Requested gift wrap
+ORD-1959,John Wilson,John Wilson,john.wilson834@gmail.com,593-663-3480,Smartphone,Electronics,7,142.13,0.2,795.93,02/05/2023,03/06/2024,East,CANADA,credit card,E. Garcia,44,,2,Delayed shipment
+ord-1496,Joseph Nguyen,Joseph Nguyen,,622-845-5888,Mouse,Electronics,4,322.11,0,1288.44,10-31-2023,01/12/2023,North,Australia,Debit Card,D. Smith,58,,1,  Customer complained about packaging  
+ORD-1592,Sarah Garcia,Sarah Garcia,SARAH.GARCIA636@HOTMAIL.COM,19821962207,Monitor,Electronics,9,494.4,0,4449.6,03/08/2024,27/11/2023,West,Japan,credit card,E. Garcia,150,,0,Loyalty member
+ORD-1018,"Davis, John","Davis, John",john.davis857@gmail.com,14474961963,Sneakers,Clothing,8,319.22,0,2553.76,23-Oct-23,17/07/2024,East,India,Credit Card,E. Garcia,47,female,6,Loyalty member
+ORD-1803,Susan Garcia,Susan Garcia,susan.garcia812@yahoo.com,535-658-3602,Cookbook,Books,5,410.92,0.1,1849.14,09/04/2023,16/03/2024,North,France,Bank Transfer,A. Johnson,42,,0,  Customer complained about packaging  
+ORD-1028,Richard Thomas,Richard Thomas,richard.thomas162@gmail.com,N/A,Smartphone,Electronics,7,378.7,0.25,1988.18,,05/11/2023,East,Brazil,Bank Transfer,D. Smith,52,female,2,  Customer complained about packaging  
+ORD-1278,Richard O'Connor,Richard O'Connor,RICHARD.O'CONNOR50@HOTMAIL.COM,(716) 534-9827,Biography,Books,2,391.39,0.25,587.09,01-Dec-24,21/04/2024,South,Australia,CC,F. Chen,65,Male,,
+ORD-1632,"Perez, James","Perez, James",james.perez520@yahoo.com,N/A,Keyboard,electronics,2,81,0.15,137.7,08/01/2023,20/04/2023,Central,United Kingdom,Credit Card,C. Patel,,,3,N/A
+ORD-1396,  Emma Miller  ,  Emma Miller  ,emma.miller665@yahoo.com,315-861-9191,Keyboard,Electronics,3,260.96 USD,0.05,743.74,16/01/2023,03/01/2023,Central,UK,Credit Card,E. Garcia,71,,6,  Customer complained about packaging  
+ORD-1229,Susan Garcia,SUSAN GARCIA,susan.garcia975@yahoo.com,,Tablet,electronics,,229.06,0,,03-27-2024,20/02/2023,West,Canada,paypal,D. Smith,51,F,2,Delayed shipment
+ORD-1321,Aisha Garcia,Aisha Garcia,aisha.garcia534@outlook.com,N/A,Headphones,Electronics,1,404.37,0.1,363.93,05/12/2024,29/11/2024,Central,Brazil,Cash,E. Garcia,58,male,5,N/A
+ORD-1148,  Fatima Jackson  ,  Fatima Jackson  ,fatima.jackson207@hotmail.com,N/A,Action Figure,Toys,1,-227.81,0,-227.81,24/12/2024,05-18-2023,West,Brazil,CC,,28,,,
+ORD-1850,Mary White,Mary White,mary.white260@yahoo.com,2536330521,Cookware Set,home,4,445.38,0.25,1336.14,05-Sep-24,06/01/2023,West,France,CC,B. Lee,18,F,,N/A
+ORD-1985,  Olivia O'Connor  ,  Olivia O'Connor  ,olivia.o'connor164@outlook.com,,Board Game,Toys,1,425.14,,425.14,05/12/2023,11/11/2023,South,india,credit card,B. Lee,69,,,Repeat customer
+ORD-1495,Olivia Lee,Olivia Lee,olivia.lee3@yahoo.com,N/A,Board Game,Toys,4,348.4,0.25,1045.2,01-21-2024,25/11/2024,Central,USA,credit card,,34,M,0,Requested gift wrap
+ORD-1599,John Williams,John Williams,john.williams700@outlook.com,2328568367,Cushion,Home,2,$246.00,0.25,369,28/01/2024,,East,Australia,,F. Chen,57,F,4,Repeat customer
+ORD-1450,Wei Martin,Wei Martin,wei.martin295@hotmail.com,N/A,Curtains,Home,10,282.71,0.15,2403.03,24/04/2023,27/05/2023,Central,U.S.A.,Debit Card,E. Garcia,30,,2,Loyalty member
+ORD-1739,Noah Garcia,Noah Garcia,noah.garcia901@outlook.com,N/A,Sneakers,Clothing,10,437.71,0.2,3501.68,19-Apr-23,22/07/2023,West,United Kingdom,Cash,B. Lee,39,,,Loyalty member
+ORD-1107,  Liam Khan  ,  Liam Khan  ,liam.khan825@gmail.com,456-240-8951,Comic Book,Books,8,367.54,0,2940.32,07/08/2024,15/10/2024,South,Aus.,PayPal,A. Johnson,60,F,0,Loyalty member
+ORD-1351,Mohammed Smith,Mohammed Smith,mohammed.smith751@yahoo.com,728-398-7194,Dress,Clothing,7,349.84,0.1,2203.99,05/03/2024,25/06/2024,East,Japan,Credit Card,C. Patel,58,female,5,Repeat customer
+ORD-1524,Michael Moore,Michael Moore,michael.moore362@gmail.com,N/A,Lego Set,Toys,9,208.46,0.2,1500.91,22/04/2023,,East,UK,Debit Card,F. Chen,68,Female,0,VIP client
+ORD-1651,Liam Anderson,Liam Anderson,liam.anderson607@yahoo.com,19145072806,Biography,Books,3,341.45,0,1024.35,04-Jul-23,23/12/2023,North,Japan,PayPal,D. Smith,31,Other,3,
+ORD-1390,Richard Taylor,RICHARD TAYLOR,richard.taylor281@outlook.com,15389493358,Vacuum Cleaner,home,5,224.33 USD,0.25,841.24,15/08/2023,15/09/2024,South,India,Bank Transfer,,58,male,1,Requested gift wrap
+ORD-1449,Patricia Anderson,Patricia Anderson,patricia.anderson490@outlook.com,5188183241,Dress,Clothing,10,407.75,0.2,3262,24/08/2024,30/01/2023,Central,Germany,Credit Card,B. Lee,71,M,2,Requested gift wrap
+ord-1094,Emma Jones,Emma Jones,,353-391-3578,Curtains,Home,2,61.1,,122.2,14/06/2023,10/02/2023,South,India,Credit Card,F. Chen,60,F,6,Loyalty member
+ORD-1260,Charles Müller,CHARLES Müller,charles.Müller580@gmail.com,,Curtains,Home,1,$190.39,0.05,180.87,15/07/2023,01-24-2024,South,CANADA,paypal,B. Lee,36,Female,6,
+ORD-1555,"Lee, Richard","Lee, Richard",richard.lee880@gmail.com,5761601269,Cookbook,Books,4,294.23,0,1176.92,11/03/2024,10/07/2023,East,United States,paypal,D. Smith,64,M,,Requested gift wrap
+ORD-1676,Barbara Jones,Barbara Jones,barbara.jones695@hotmail.com,12358116963,Blender,Home,4,341.57,0.05,1297.97,09/02/2024,04/12/2024,Central,India,Credit Card,C. Patel,39,,5,Repeat customer
+ORD-1920,Liam White,LIAM WHITE,liam.white900@hotmail.com,unknown,Sneakers,Clothing,5,367.62,0.2,1470.48,08/07/2023,08/12/2023,East,Japan,Debit Card,F. Chen,48,M,6,  Customer complained about packaging  
+ORD-1171,David Jones,David Jones,DAVID.JONES332@GMAIL.COM,N/A,Puzzle,Toys,9,235.09,0,2115.81,10/09/2023,05/09/2023,West,CANADA,Debit Card,B. Lee,68,,6,Repeat customer
+ORD-1255,John Taylor,John Taylor,john.taylor14@yahoo.com,(239) 634-9113,Hat,Clothing,8,9.58,0.1,68.98,27/10/2024,19/06/2024,East,Japan,PayPal,F. Chen,64,M,0,Loyalty member
+ORD-1603,Jessica Miller,Jessica Miller,jessica.miller90@yahoo.com,unknown,Lamp,Home,1,34.15 USD,0.25,25.61,18/02/2023,02-22-2024,East,Japan,Bank Transfer,F. Chen,45,female,5,Requested gift wrap
+ORD-1253,  Mohammed Patel  ,  Mohammed Patel  ,,N/A,Puzzle,Toys,10,-159.53,0.1,-1435.77,13-Aug-24,15/03/2024,West,Germany,,D. Smith,64,,2,Loyalty member
+ORD-1307,John Wilson,JOHN WILSON,john.wilson623@outlook.com,(515) 846-3598,Cookware Set,Home,10,144.54,0.25,1084.05,08/03/2023,17/11/2023,Central,CANADA,Debit Card,,58,F,4,Loyalty member
+ORD-1548,John Martinez,John Martinez,,unknown,Smartwatch,Electronics,7,201.9,0,,16/10/2023,05-25-2023,East,germany,credit card,B. Lee,37,F,,Requested gift wrap
+ORD-1913,William Jackson,William Jackson,william.jackson369@gmail.com,789-876-1394,Cookware Set,Home,7,$64.23,0.25,337.21,05/02/2023,,South,Australia,Credit Card,E. Garcia,24,Other,0,
+ORD-1988,David Dubois,David Dubois,david.dubois537@outlook.com,,Comic Book,Books,4,20.98,0,83.92,01/09/2024,05/11/2023,South,Brazil,Credit Card,D. Smith,21,female,6,Delayed shipment
+ORD-1429,Michael Wilson,Michael Wilson,michael.wilson644@gmail.com,(787) 824-4578,Smartwatch,Electronics,9,$197.00,0.05,1684.35,07-29-2023,15/07/2023,south,France,CC,C. Patel,44,male,4,Loyalty member
+ORD-1187,  Susan Martinez  ,  Susan Martinez  ,susan.martinez512@yahoo.com,,Cookware Set,Home,3,162.39,0.25,365.38,24/08/2024,23/09/2024,West,USA,Debit Card,C. Patel,30,Male,4,Loyalty member
+ORD-1270,"Dubois, Michael","Dubois, Michael",michael.dubois469@yahoo.com,530-335-5800,Laptop,Electronics,8,124.73,0.15,848.16,13/03/2023,29/11/2024,West,india,paypal,E. Garcia,25,,1,Loyalty member
+ORD-1631,Jennifer Kim,JENNIFER KIM,,3549848880,Lamp,Home,5,$349.61,0.1,1573.25,27/10/2024,31/12/2023,Central,USA,PayPal,D. Smith,21,female,5,N/A
+ORD-1163,Barbara Moore,Barbara Moore,barbara.moore225@outlook.com,unknown,Textbook,Books,6,312.81,0.05,1783.02,05-20-2024,24/07/2024,East,Canada,Debit Card,E. Garcia,20,Female,4,Requested gift wrap
+ORD-1414,Richard Anderson,Richard Anderson,richard.anderson311@hotmail.com,,Textbook,Books,5,$211.33,0.2,845.32,30/01/2024,01/05/2023,South,United Kingdom,Cash,E. Garcia,62,Female,0,N/A
+ORD-1922,"Perez, Elizabeth","Perez, Elizabeth",elizabeth.perez601@outlook.com,,Cookbook,Books,3,177.6,0.05,,06/03/2023,,South,Germany,Debit Card,D. Smith,54,male,5,Requested gift wrap
+ORD-1817,Fatima Rodriguez,Fatima Rodriguez,fatima.rodriguez359@yahoo.com,,T-Shirt,Clothing,1,491.51,0.05,466.93,21-Jul-24,28/09/2023,South,India,Bank Transfer,,58,male,3,Repeat customer
+ORD-1099,  Richard Khan  ,  Richard Khan  ,richard.khan226@hotmail.com,N/A,Smartwatch,Electronics,2,279.5,0,559,25/05/2024,09/05/2023,South,Aus.,Debit Card,A. Johnson,23,Male,0,Repeat customer
+ORD-1007,Aisha Martinez,Aisha Martinez,aisha.martinez952@outlook.com,(275) 750-4492,Board Game,Toys,6,83.08,0,498.48,17/04/2023,20/04/2023,East,CANADA,paypal,C. Patel,75,Other,5,Repeat customer
+ORD-1829,Linda Johnson,Linda Johnson,linda.johnson507@yahoo.com,384-980-6694,Action Figure,Toys,3,-144.38,0.25,-324.86,03/04/2023,11/03/2024,North,Aus.,PayPal,A. Johnson,44,Male,,Delayed shipment
+ORD-1687,"Smith, Barbara","Smith, Barbara",barbara.smith332@outlook.com,(653) 317-5921,Board Game,Toys,5,471.32,0,2356.6,15/11/2024,27/05/2024,North,U.S.A.,Debit Card,,41,female,3,Repeat customer
+ORD-1883,Priya Jones,PRIYA JONES,priya.jones161@gmail.com,,Comic Book,Books,3,227.08,0.1,613.12,04/05/2023,24/11/2023,West,Australia,credit card,E. Garcia,68,Male,0,N/A
+ORD-1612,  Sofia Kim  ,  Sofia Kim  ,SOFIA.KIM413@YAHOO.COM,604-913-5897,Doll,Toys,10,177.77,0.15,1511.05,01/01/2024,26/10/2024,North,Australia,Debit Card,B. Lee,42,female,,Loyalty member
+ORD-1230,Mary Perez,Mary Perez,mary.perez68@outlook.com,,Cushion,Home,4,$368.27,0.25,1104.81,06-24-2023,20/06/2023,,Brazil,Bank Transfer,B. Lee,34,Male,,Loyalty member
+ORD-1265,Mohammed Khan,Mohammed Khan,mohammed.khan827@hotmail.com,N/A,Blender,Home,7,79.44,0.25,,16-May-24,09/05/2024,East,United States,paypal,C. Patel,150,Male,2,
+ORD-1369,Olivia Anderson,Olivia Anderson,olivia.anderson315@gmail.com,(421) 946-3842,Curtains,Home,7,-122.88,0.1,-774.14,04-22-2023,31/03/2023,South,UK,CC,E. Garcia,64,Male,5,
+ORD-1908,Noah Chen,Noah Chen,noah.chen581@hotmail.com,unknown,Monitor,Electronics,9,305.4,0.15,2336.31,12-Apr-23,15/03/2023,North,U.S.A.,PayPal,A. Johnson,150,Male,3,
+ORD-2000,"Smith, Linda","Smith, Linda",linda.smith351@gmail.com,unknown,Jeans,Clothing,3,342.27,0.2,821.45,05-24-2024,20/12/2023,South,Germany,paypal,A. Johnson,55,,0,N/A
+ORD-1263,Joseph Smith,JOSEPH SMITH,joseph.smith206@gmail.com,6682231158,Jeans,Clothing,-6,277.17,0.25,-1247.26,05/12/2023,17/05/2023,East,india,Bank Transfer,C. Patel,49,Male,4,VIP client
+ORD-1930,Barbara Dubois,Barbara Dubois,barbara.dubois337@outlook.com,4189779728,Lego Set,toys,3,254.93,0.2,611.83,15-Feb-23,29/09/2023,Central,Germany,CC,F. Chen,24,Female,6,Requested gift wrap
+ORD-1404,William Lee,William Lee,william.lee764@yahoo.com,14161999877,Board Game,Toys,6,454.34,0.15,2317.13,11/10/2023,04/04/2024,North,CANADA,Debit Card,A. Johnson,150,female,2,Repeat customer
+ORD-1756,Michael Khan,Michael Khan,michael.khan784@gmail.com,727-955-8822,Vacuum Cleaner,Home,6,301.12,0,1806.72,11/11/2024,13/01/2024,Central,United Kingdom,PayPal,F. Chen,47,Male,4,
+ORD-1611,William Nguyen,William Nguyen,william.nguyen763@yahoo.com,(781) 843-9518,Cushion,Home,1,485.56,0,485.56,25/03/2024,23/06/2024,West,germany,paypal,A. Johnson,40,Other,1,  Customer complained about packaging  
+ORD-1190,"Taylor, Jessica","Taylor, Jessica",jessica.taylor963@outlook.com,N/A,Keyboard,Electronics,2,220.97,0.25,331.45,30-Jan-24,,East,United Kingdom,paypal,F. Chen,27,M,1,Requested gift wrap
+ORD-1333,Elizabeth Wilson,Elizabeth Wilson,elizabeth.wilson597AT gmail.com,,Socks,Clothing,7,149.26,0.25,783.62,17/12/2024,13/09/2024,North,Canada,CC,C. Patel,50,Other,,Delayed shipment
+ORD-1304,Priya Jones,Priya Jones,PRIYA.JONES764@GMAIL.COM,415-251-2301,Biography,Books,4,304.7,0,1218.8,07-22-2023,09/07/2024,North,Canada,Cash,B. Lee,28,male,,N/A
+ORD-1261,Fatima Khan,Fatima Khan,fatima.khan850@gmail.com,750-782-4451,Biography,Books,5,415.78,0.25,1559.17,08/10/2024,23/04/2024,Central,USA,Cash,F. Chen,,Other,6,
+ORD-1145,Fatima Thomas,Fatima Thomas,,N/A,Mouse,Electronics,five,52.77,,,12/10/2023,14/06/2023,Central,UK,Credit Card,F. Chen,30,,1,Requested gift wrap
+ORD-1628,"Khan, Emma","Khan, Emma",EMMA.KHAN295@YAHOO.COM,,Doll,Toys,,$355.64,0.2,,27/11/2024,19/12/2023,West,United Kingdom,paypal,E. Garcia,39,Male,1,  Customer complained about packaging  
+ORD-1699,Patricia Chen,Patricia Chen,patricia.chen941@outlook.com,unknown,Novel,Books,6,492.38,0.1,,13/08/2024,02/03/2024,West,U.S.A.,credit card,,50,,,
+ORD-1284,Fatima Martin,Fatima Martin,FATIMA.MARTIN801@YAHOO.COM,(323) 763-5844,Socks,Clothing,8,434.15,0.05,3299.54,07-23-2023,05/06/2023,central,Germany,Debit Card,A. Johnson,61,F,3,N/A
+ord-1884,David Patel,David Patel,david.patel206@hotmail.com,N/A,Cookbook,Books,4,229.45 USD,0,917.8,01-Mar-24,12/05/2023,West,United States,Debit Card,E. Garcia,39,,3,Requested gift wrap
+ORD-1012,Robert Davis,Robert Davis,robert.davis157@outlook.com,(411) 630-7381,Action Figure,Toys,,377.97,0.05,,02/03/2024,19/02/2024,South,India,Credit Card,D. Smith,26,male,,
+ORD-1843,"Dubois, James","Dubois, James",james.dubois876@hotmail.com,,Board Game,Toys,6,162.56,0,975.36,29/01/2023,12/06/2023,West,United States,paypal,E. Garcia,70,female,6,Requested gift wrap
+ORD-1595,"Johnson, David","Johnson, David",david.johnson699@outlook.com,7587127537,Keyboard,Electronics,4,375.58,0.15,1276.97,23/03/2023,14/08/2024,North,CANADA,Credit Card,F. Chen,50,,6,
+ORD-1694,Linda Thomas,Linda Thomas,linda.thomas373@hotmail.com,unknown,Blender,Home,8,57.3,0,458.4,09/06/2024,10/03/2023,East,France,PayPal,A. Johnson,22,Female,5,  Customer complained about packaging  
+ORD-1532,William Taylor,WILLIAM TAYLOR,william.taylor713@hotmail.com,12398551461,Cookware Set,Home,8,110.76,0.1,797.47,08/04/2023,16/12/2024,Central,Brazil,PayPal,B. Lee,55,Female,5,Delayed shipment
+ORD-1470,Thomas Thomas,Thomas Thomas,THOMAS.THOMAS969@OUTLOOK.COM,,T-Shirt,Clothing,4,313.33 USD,0,,01-Nov-23,04/09/2023,West,Japan,Bank Transfer,F. Chen,24,M,,Repeat customer
+ORD-1128,"Williams, Thomas","Williams, Thomas",thomas.williams285@hotmail.com,,Headphones,Electronics,3,,0,,22-May-24,01/09/2023,South,Aus.,Credit Card,,70,Other,6,
+ORD-1873,Emma Kim,Emma Kim,emma.kim123@yahoo.com,unknown,Socks,Clothing,1,465.47,0.15,395.65,16/05/2024,11/01/2023,North,Canada,PayPal,C. Patel,69,Other,2,VIP client
+ORD-1058,Patricia Rodriguez,PATRICIA RODRIGUEZ,patricia.rodriguez502@outlook.com,17806731022,Comic Book,Books,5,160.03,0.2,640.12,10-Jul-23,11/12/2024,West,Japan,Credit Card,A. Johnson,49,,0,Loyalty member
+ORD-1034,"Lee, Robert","Lee, Robert",robert.lee624@hotmail.com,,Sneakers,Clothing,10,$300.39,0.05,,28/12/2023,11/07/2023,East,United States,Bank Transfer,A. Johnson,58,Male,,Requested gift wrap
+ORD-1238,James Garcia,James Garcia,james.garcia716@yahoo.com,unknown,Vacuum Cleaner,Home,3,$47.58,0,142.74,04-Jan-24,03-15-2023,Central,Brazil,Cash,E. Garcia,72,Other,,Requested gift wrap
+ORD-1955,Fatima Nguyen,FATIMA NGUYEN,FATIMA.NGUYEN181@HOTMAIL.COM,unknown,Socks,Clothing,2,334.55,0,669.1,02/05/2023,02/04/2023,South,UK,paypal,F. Chen,41,Female,,  Customer complained about packaging  
+ORD-1283,"Perez, Thomas","Perez, Thomas",thomas.perez274@outlook.com,,Keyboard,Electronics,,-418.51,0.25,,14-Aug-24,08/08/2023,Central,Australia,Cash,B. Lee,34,,6,Requested gift wrap
+ORD-1587,Mohammed Miller,MOHAMMED MILLER,mohammed.miller158@hotmail.com,(814) 917-4018,Curtains,Home,2,416.58,0,833.16,20/02/2024,09/07/2024,Central,CANADA,paypal,A. Johnson,38,F,1,Loyalty member
+ORD-1363,Robert Moore,ROBERT MOORE,ROBERT.MOORE512@YAHOO.COM,unknown,Mouse,Electronics,10,134.24,0.25,1006.8,12/03/2024,06/07/2024,Central,Australia,,B. Lee,54,Male,6,N/A
+ORD-1244,"Rodriguez, John","Rodriguez, John",john.rodriguez565@yahoo.com,15732564404,Jeans,Clothing,3,329.03,0.05,937.74,21/09/2023,28/12/2023,Central,Japan,credit card,B. Lee,31,Other,2,  Customer complained about packaging  
+ORD-1604,Jennifer White,Jennifer White,jennifer.white145@hotmail.com,,Cookware Set,Home,10,485.99,,4859.9,20/12/2024,06-13-2023,North,United Kingdom,Debit Card,F. Chen,69,Other,3,  Customer complained about packaging  
+ORD-1093,Charles Perez,CHARLES PEREZ,CHARLES.PEREZ991@HOTMAIL.COM,264-470-7052,T-Shirt,Clothing,9,$230.05,0.15,1759.88,10/08/2023,06/08/2024,West,U.S.A.,paypal,B. Lee,51,female,6,Loyalty member
+ORD-1211,David Dubois,DAVID DUBOIS,david.dubois208@outlook.com,2663629664,Smartwatch,Electronics,-2,-55.77,,111.54,11/02/2024,01/12/2024,North,Germany,credit card,C. Patel,40,female,2,Repeat customer
+ORD-1338,Liam Williams,Liam Williams,liam.williams398@hotmail.com,N/A,Smartphone,Electronics,6,-241.95,0.2,-1161.36,17/02/2024,27/09/2024,North,Brazil,CC,F. Chen,,,4,Repeat customer
+ORD-1811,  Jennifer O'Connor  ,  Jennifer O'Connor  ,,N/A,Smartwatch,Electronics,9,330.53,0.1,2677.29,12-Dec-24,02/03/2024,East,United States,credit card,E. Garcia,27,male,,Requested gift wrap
+ORD-1669,Aisha Patel,AISHA PATEL,aisha.patel374@hotmail.com,,Lamp,Home,6,110.06 USD,0.25,495.27,16/11/2023,21/05/2023,South,germany,,E. Garcia,29,Other,,VIP client
+ORD-1302,"Anderson, Charles","Anderson, Charles",charles.anderson88@yahoo.com,313-884-4229,Lamp,Home,2,312.82,0.1,,23/11/2023,09/02/2023,West,Japan,credit card,A. Johnson,26,Male,1,
+ORD-1086,Karen Wilson,Karen Wilson,karen.wilson394@yahoo.com,18239924771,Jeans,Clothing,9,357.38,0.1,2894.78,28/12/2024,12/11/2024,East,india,paypal,D. Smith,,M,1,Repeat customer
+ORD-1191,Priya Taylor,Priya Taylor,priya.taylor601@yahoo.com,7381040982,Curtains,Home,7,462.54,0,3237.78,,,North,india,paypal,B. Lee,29,F,6,VIP client
+ORD-1040,Patricia Johnson,Patricia Johnson,patricia.johnson394@yahoo.com,unknown,Vacuum Cleaner,Home,8,$251.20,0.2,1607.68,28/12/2023,21/05/2024,,UK,Bank Transfer,C. Patel,64,Male,,Repeat customer
+ORD-1501,Linda Dubois,Linda Dubois,linda.dubois292@yahoo.com,,Doll,Toys,3,21.42,0.1,57.83,05-19-2023,04/12/2023,South,Australia,,D. Smith,45,Female,5,N/A
+ORD-1624,"Johnson, Elizabeth","Johnson, Elizabeth",elizabeth.johnson784@yahoo.com,18499261414,Lego Set,Toys,1,$303.43,0.25,,02/03/2023,07/04/2024,East,India,Credit Card,D. Smith,34,,,Delayed shipment
+ORD-1508,Fatima Perez,Fatima Perez,fatima.perez3@yahoo.com,,Board Game,toys,6,111.96,0.2,537.41,,27/06/2024,,UK,Credit Card,E. Garcia,20,Male,4,Repeat customer
+ORD-1635,Mary Perez,Mary Perez,,2979486709,Cookbook,Books,3,,0.2,,03-28-2023,06/10/2024,East,UK,CC,B. Lee,43,,,  Customer complained about packaging  
+ORD-1517,"Patel, Thomas","Patel, Thomas",thomas.patel962@yahoo.com,unknown,Lego Set,Toys,9,68.74,0.1,556.79,20/03/2023,19/09/2023,West,germany,,F. Chen,38,male,,Delayed shipment
+ORD-1724,Patricia Martinez,PATRICIA MARTINEZ,patricia.martinez900@yahoo.com,13974962084,Biography,books,1,491.10 USD,0.25,368.33,16/07/2024,05/07/2023,Central,india,Debit Card,,34,male,4,Delayed shipment
+ORD-1105,Joseph White,Joseph White,joseph.white718@gmail.com,(390) 304-5622,Vacuum Cleaner,Home,1,174.25,0,174.25,02-27-2023,15/03/2023,South,India,Credit Card,,63,,4,Repeat customer
+ORD-1834,Richard Kim,Richard Kim,richard.kim193@hotmail.com,592-215-2917,Board Game,Toys,8,166.95 USD,0.25,1001.7,,17/08/2023,Central,United States,Bank Transfer,D. Smith,45,Male,4,Loyalty member
+ORD-1234,Olivia Thomas,Olivia Thomas,olivia.thomas540@hotmail.com,6129383083,Novel,Books,1,309.53,0.1,278.58,17/11/2024,14/06/2024,North,UK,Cash,,36,Male,2,N/A
+ORD-1677,Elizabeth White,ELIZABETH WHITE,elizabeth.white529@gmail.com,14161724704,Jacket,Clothing,6,310.52,0.15,1583.65,10/04/2023,28/02/2023,North,india,Cash,,28,Other,2,N/A
+ORD-1106,Fatima Brown,Fatima Brown,fatima.brown214@hotmail.com,unknown,Smartphone,Electronics,5,112.81,0.1,507.64,13/02/2023,01/05/2024,North,Australia,Credit Card,F. Chen,27,M,6,Delayed shipment
+ORD-1342,"Smith, Jessica","Smith, Jessica",jessica.smith416@yahoo.com,N/A,Tablet,Electronics,1,40.74,0,40.74,15-Jan-23,31/07/2023,North,india,Bank Transfer,F. Chen,35,M,4,  Customer complained about packaging  
+ORD-1754,Mary Williams,Mary Williams,mary.williams603@yahoo.com,,Board Game,Toys,10,247.97,0,2479.7,29/12/2023,13/01/2024,Central,France,Debit Card,A. Johnson,49,male,0,  Customer complained about packaging  
+ORD-1960,Olivia White,Olivia White,olivia.white109@yahoo.com,(226) 482-8210,Action Figure,Toys,5,342.77,0.1,1542.46,06/04/2023,03/12/2024,,india,Credit Card,,51,male,5,Requested gift wrap
+ORD-1254,  James Taylor  ,  James Taylor  ,james.taylor458@hotmail.com,(297) 774-3773,Socks,Clothing,10,239.39,0.1,2154.51,02/07/2023,05/09/2024,East,Brazil,CC,F. Chen,33,,0,Requested gift wrap
+ORD-1409,Barbara Davis,Barbara Davis,barbara.davis783@outlook.com,319-290-7291,Textbook,Books,,170.58,0.25,,25/06/2023,03/09/2024,North,india,Debit Card,F. Chen,27,M,2,
+ORD-1423,Liam Martinez,LIAM MARTINEZ,liam.martinez235@hotmail.com,15396263258,Monitor,Electronics,10,$38.31,0.1,344.79,12-17-2023,18/01/2023,North,CANADA,Cash,D. Smith,40,Male,3,Repeat customer
+ORD-1209,"Davis, Aisha","Davis, Aisha",aisha.davis216AT gmail.com,N/A,Lamp,Home,9,-150.97,0.15,-1154.92,17/01/2023,20/08/2024,West,CANADA,CC,C. Patel,31,Other,3,Loyalty member
+ORD-1134,"Garcia, James","Garcia, James",james.garcia724@outlook.com,4973656415,Jeans,Clothing,9,347.38,10%,2813.78,01/05/2023,09-25-2024,Central,CANADA,paypal,A. Johnson,68,,6,VIP client
+ORD-1797,Patricia Martinez,Patricia Martinez,patricia.martinez100@outlook.com,794-422-3089,Board Game,Toys,1,$467.20,0.1,420.48,21-Feb-23,25/09/2024,East,Japan,CC,F. Chen,74,M,1,Delayed shipment
+ORD-1083,Joseph Garcia,JOSEPH GARCIA,joseph.garcia798AT gmail.com,unknown,Sneakers,Clothing,2,$329.21,0.05,625.5,19/06/2024,08/11/2024,West,USA,Credit Card,B. Lee,50,M,2,Loyalty member
+ord-1498,"Jones, John","Jones, John",john.jones470AT gmail.com,14447599692,Novel,Books,7,378.34,,2648.38,03/11/2024,23/03/2023,East,United States,PayPal,,62,,0,VIP client
+ORD-1953,"Williams, Michael","Williams, Michael",michael.williams457@gmail.com,15510201609,Cushion,Home,10,192.83,0,1928.3,17/09/2024,18/06/2024,North,Australia,PayPal,F. Chen,21,F,2,Repeat customer
+ORD-1584,Karen Davis,Karen Davis,karen.davis45AT gmail.com,unknown,Dress,Clothing,9,242.51 USD,0,2182.59,15/02/2024,05/06/2024,Central,germany,CC,E. Garcia,57,female,3,VIP client
+ORD-1807,Mary Johnson,MARY JOHNSON,mary.johnson673@gmail.com,unknown,Jacket,Clothing,10,61.06 USD,0.15,519.01,29/09/2023,05-23-2023,West,USA,Debit Card,A. Johnson,24,male,3,N/A
+ORD-1088,Richard Johnson,Richard Johnson,RICHARD.JOHNSON570@HOTMAIL.COM,240-357-6285,Action Figure,Toys,10,$277.33,0.15,2357.3,01/06/2024,03/07/2024,South,Australia,Cash,,57,Male,2,
+ORD-1065,Jessica Dubois,Jessica Dubois,jessica.dubois377@gmail.com,(212) 450-1753,Biography,Books,3,402.54,0.15,1026.48,29/05/2024,12/06/2024,North,France,Cash,D. Smith,18,male,4,Loyalty member
+ORD-1271,  Mary Martinez  ,  Mary Martinez  ,mary.martinez849@hotmail.com,unknown,Textbook,Books,2,378.02,0.05,718.24,19/10/2024,27/12/2024,East,Australia,CC,E. Garcia,35,M,0,
+ORD-1606,Mary Martinez,Mary Martinez,MARY.MARTINEZ178@HOTMAIL.COM,15807097162,Cushion,Home,7,$360.42,0,2522.94,05-Dec-23,12/05/2024,North,Aus.,Bank Transfer,B. Lee,50,,6,  Customer complained about packaging  
+ORD-1275,Jennifer Jackson,Jennifer Jackson,jennifer.jackson915@yahoo.com,unknown,Blender,Home,8,100.83,0.25,604.98,07/08/2024,16/07/2023,South,Brazil,Bank Transfer,C. Patel,32,male,,VIP client
+ORD-1703,Mohammed Taylor,Mohammed Taylor,mohammed.taylor89@yahoo.com,3580960206,Jacket,Clothing,4,17.24,0.2,55.17,20/03/2024,22/09/2023,East,Germany,CC,,71,M,3,
+ORD-1902,Richard Brown,Richard Brown,,,Sneakers,Clothing,4,$414.98,,1659.92,24-Aug-24,,North,Australia,paypal,,43,,0,VIP client
+ORD-1820,William Anderson,William Anderson,william.anderson63@yahoo.com,16971328308,Cookware Set,Home,8,412.36,0.15,2804.05,16/09/2023,28/12/2023,South,France,Bank Transfer,E. Garcia,72,,,VIP client
+ORD-1927,  Karen Jackson  ,  Karen Jackson  ,,(300) 876-5741,Puzzle,Toys,2,83.24,0,166.48,04/10/2023,17/02/2024,East,germany,PayPal,F. Chen,20,Female,2,N/A
+ORD-1154,Sofia Müller,Sofia Müller,sofia.Müller433@yahoo.com,18102592470,Board Game,Toys,1,224.49 USD,0.05,213.27,11/06/2023,26/10/2024,West,Brazil,Debit Card,F. Chen,55,F,2,  Customer complained about packaging  
+ORD-1614,Karen Rodriguez,KAREN RODRIGUEZ,karen.rodriguez726@yahoo.com,4822835959,Monitor,Electronics,five,293.22,0.05,,30-Aug-24,22/02/2023,East,Germany,paypal,C. Patel,33,male,0,Loyalty member
+ORD-1944,Wei Dubois,Wei Dubois,wei.dubois270@outlook.com,N/A,Action Figure,Toys,3,139.30 USD,0.15,355.22,17-Jun-23,27/08/2023,Central,United Kingdom,PayPal,F. Chen,66,M,,
+ORD-1411,Mary Patel,Mary Patel,MARY.PATEL792@YAHOO.COM,N/A,Dress,Clothing,8,480.92,0,,01/07/2023,29/10/2023,South,USA,paypal,C. Patel,49,M,0,Requested gift wrap
+ORD-1836,Charles O'Connor,Charles O'Connor,charles.o'connor860@hotmail.com,(902) 233-6370,Action Figure,Toys,2,-306.16,0,-612.32,05-Feb-23,06/02/2024,West,France,CC,,43,Male,0,
+ORD-1518,James Dubois,JAMES DUBOIS,JAMES.DUBOIS941@GMAIL.COM,N/A,Sneakers,Clothing,7,450.93,0.25,2367.38,12/02/2023,27/12/2023,South,United States,Credit Card,E. Garcia,46,Other,0,VIP client
+ORD-1045,Patricia Wilson,Patricia Wilson,patricia.wilson470@gmail.com,N/A,Jeans,Clothing,7,336.28,0.1,2118.56,12/04/2023,09/08/2024,East,UK,CC,D. Smith,61,male,2,
+ORD-1626,"Smith, Richard","Smith, Richard",richard.smith866@outlook.com,19806654731,Cushion,Home,2,290.18,0.15,493.31,11/04/2024,30/11/2024,Central,United States,PayPal,E. Garcia,50,,,  Customer complained about packaging  
+ORD-1391,Karen White,Karen White,,unknown,Cookbook,Books,2,400.1,0.2,640.16,29/01/2023,15/10/2023,Central,India,,E. Garcia,18,Other,6,Loyalty member
+ORD-1221,Wei Patel,WEI PATEL,wei.patel650@gmail.com,(291) 865-1269,Lego Set,Toys,10,$292.71,0.1,2634.39,18-Jul-24,25/04/2024,West,India,Credit Card,,32,male,5,  Customer complained about packaging  
+ORD-1141,Mary Jones,MARY JONES,mary.jones120@yahoo.com,,Tablet,Electronics,4,46.38,0.2,148.42,02-27-2023,03-13-2024,North,Japan,credit card,D. Smith,65,male,3,  Customer complained about packaging  
+ORD-1350,Linda Taylor,Linda Taylor,linda.taylor350@hotmail.com,N/A,Tablet,Electronics,5,29.25,0,146.25,25/02/2024,25/07/2024,North,Canada,Debit Card,C. Patel,-5,male,0,Requested gift wrap
+ORD-1358,Richard Perez,Richard Perez,,(771) 684-3539,Novel,Books,7,375.89,0.05,2499.67,27/10/2024,16/06/2024,Central,France,Credit Card,D. Smith,74,Other,,Repeat customer
+ORD-1723,Jessica Anderson,JESSICA ANDERSON,jessica.anderson556@outlook.com,N/A,Action Figure,Toys,8,465.54,0.1,3351.89,11/06/2024,23/10/2023,South,Canada,PayPal,C. Patel,34,,1,
+ORD-1134,"Garcia, James","Garcia, James",james.garcia724@outlook.com,4973656415,Jeans,Clothing,9,347.38,10%,2813.78,01/05/2023,09-25-2024,Central,CANADA,paypal,A. Johnson,68,,6,VIP client
+ORD-1262,"Garcia, Patricia","Garcia, Patricia",patricia.garcia314@gmail.com,N/A,Lego Set,Toys,8,172.25,0,1378,,08/06/2024,Central,CANADA,Debit Card,C. Patel,68,male,3,
+ORD-1279,Richard Smith,Richard Smith,richard.smith331@yahoo.com,N/A,Cookbook,Books,10,290.54,0,2905.4,12/02/2023,04/11/2024,South,CANADA,,D. Smith,25,,4,  Customer complained about packaging  
+ORD-1080,Charles Martinez,Charles Martinez,,9420981538,Doll,Toys,3,98.27,0%,294.81,05/07/2023,08/02/2023,East,USA,credit card,A. Johnson,21,Other,2,N/A
+ORD-1447,  Jennifer Chen  ,  Jennifer Chen  ,jennifer.chen144@outlook.com,7876560620,Mouse,Electronics,6,184.82,0.05,1053.47,05-25-2023,06-25-2024,West,Japan,PayPal,,,F,6,N/A
+ORD-1116,Joseph Dubois,JOSEPH DUBOIS,joseph.dubois705@yahoo.com,N/A,Biography,Books,10,,0.05,,25-Jul-24,07/10/2024,West,France,CC,C. Patel,57,M,6,Loyalty member
+ORD-1845,Linda Miller,LINDA MILLER,linda.miller415AT gmail.com,19657451989,Biography,Books,2,-327.74,0,-655.48,26/02/2024,17/03/2024,South,Australia,paypal,,18,Other,3,VIP client
+ORD-1866,Jessica Wilson,Jessica Wilson,jessica.wilson261@hotmail.com,9881383758,Headphones,Electronics,,251.08 USD,0,,17-May-23,08/08/2024,South,germany,credit card,,59,Female,1,Delayed shipment
+ORD-1719,"Kim, Sofia","Kim, Sofia",sofia.kim339@gmail.com,2071546726,Doll,Toys,3,66.17,0.1,178.66,11/10/2023,01/02/2023,West,CANADA,CC,D. Smith,55,male,1,VIP client
+ORD-1381,Linda Wilson,Linda Wilson,linda.wilson49@hotmail.com,2751536075,T-Shirt,clothing,7,,0,,25/07/2023,03-26-2024,West,Aus.,credit card,,26,Male,1,
+ORD-1968,Susan Martin,Susan Martin,susan.martin666@hotmail.com,699-337-2850,Jeans,Clothing,8,281.74,0,2253.92,,28/08/2024,West,germany,Debit Card,A. Johnson,,,6,
+ORD-1185,Noah Miller,Noah Miller,noah.miller11@yahoo.com,3981513233,Tablet,Electronics,8,$89.44,0,715.52,22/06/2023,01/12/2023,East,CANADA,CC,,58,Female,,
+ORD-1818,Elizabeth Williams,Elizabeth Williams,elizabeth.williams277@outlook.com,922-746-7932,Monitor,Electronics,3,301.49,0.2,723.58,15/09/2024,24/08/2023,West,CANADA,Bank Transfer,A. Johnson,48,Male,,Delayed shipment
+ORD-1359,Liam Jones,Liam Jones,liam.jones782@outlook.com,,Lego Set,Toys,6,12.39,0,74.34,11/12/2023,07-16-2023,South,France,paypal,A. Johnson,0,F,1,Repeat customer
+ORD-1037,Fatima Williams,Fatima Williams,fatima.williams543@hotmail.com,,Sneakers,Clothing,9,111.21,0,1000.89,31/03/2024,11-24-2023,Central,Canada,Debit Card,E. Garcia,32,M,4,Loyalty member
+ORD-1340,"Williams, Priya","Williams, Priya",priya.williams954@gmail.com,,Lamp,Home,2,119.6,0,239.2,08/12/2024,07-19-2024,West,india,credit card,C. Patel,65,Male,2,Loyalty member
+ORD-1867,Mohammed Patel,Mohammed Patel,mohammed.patel542@outlook.com,unknown,Keyboard,Electronics,8,319.2,0,2553.6,10-Sep-23,,North,Brazil,Cash,B. Lee,73,M,3,
+ORD-1755,Barbara Lee,Barbara Lee,barbara.lee134@outlook.com,14143730260,Puzzle,Toys,10,329.03,0.25,2467.72,06/02/2023,05/03/2023,West,India,CC,A. Johnson,54,F,4,
+ORD-1421,Noah Miller,Noah Miller,,,Novel,Books,9,317.9,0.2,2288.88,22-Sep-23,29/11/2023,South,CANADA,Debit Card,B. Lee,63,male,5,VIP client
+ORD-1150,Wei Wilson,Wei Wilson,wei.wilson307@outlook.com,(748) 419-5708,Blender,Home,10,50.52,0.25,378.9,06/11/2023,19/03/2024,West,Japan,Debit Card,F. Chen,63,,4,Loyalty member
+ORD-1010,Sofia Wilson,SOFIA WILSON,sofia.wilson680@hotmail.com,18023263798,Curtains,Home,7,91.14,0.05,606.08,21-Apr-24,07/08/2023,South,Australia,credit card,,33,F,3,Repeat customer
+ORD-1969,"Patel, John","Patel, John",john.patel913@outlook.com,13664937884,T-Shirt,Clothing,4,226.65,0.25,679.95,23/03/2023,20/06/2023,North,Aus.,Debit Card,B. Lee,74,Female,1,
+ORD-1046,Linda Jones,Linda Jones,linda.jones466@outlook.com,N/A,Socks,Clothing,10,$353.36,0,3533.6,09/08/2024,02/12/2023,South,Japan,Credit Card,E. Garcia,44,,5,Repeat customer
+ORD-1096,  Sofia Nguyen  ,  Sofia Nguyen  ,sofia.nguyen590@outlook.com,(490) 812-9908,Biography,Books,five,329,0.1,,09-18-2024,11/02/2024,Central,Brazil,paypal,E. Garcia,40,M,2,Delayed shipment
+ORD-1936,Jennifer Smith,Jennifer Smith,jennifer.smith144@hotmail.com,(393) 537-3572,Cushion,Home,8,$388.46,0.15,2641.53,09/12/2024,10/12/2024,North,France,credit card,F. Chen,150,Male,5,
+ORD-1535,Jennifer Martin,Jennifer Martin,jennifer.martin997@yahoo.com,4917463545,Vacuum Cleaner,Home,3,306.66 USD,0.1,827.98,28/06/2023,08-20-2024,West,Germany,paypal,E. Garcia,58,,4,
+ORD-1549,David Moore,David Moore,david.moore980AT gmail.com,8713461610,Novel,Books,3,110.38,0.15,281.47,17/10/2024,23/05/2023,North,United Kingdom,Bank Transfer,F. Chen,57,Female,6,
+ORD-1561,  Aisha Anderson  ,  Aisha Anderson  ,,N/A,Lamp,Home,-4,$470.98,0.25,,12/04/2024,20/06/2023,West,UK,credit card,E. Garcia,36,,0,  Customer complained about packaging  
+ORD-1299,"Anderson, William","Anderson, William",william.anderson652@yahoo.com,347-493-3856,Biography,Books,6,26.06,0,156.36,07-Mar-24,08/04/2024,West,India,Debit Card,B. Lee,33,F,,Loyalty member
+ORD-1291,Joseph White,Joseph White,JOSEPH.WHITE606@YAHOO.COM,unknown,Monitor,Electronics,3,-141.66,0.25,-318.74,10/02/2024,14/11/2023,East,india,Debit Card,F. Chen,,Male,,Requested gift wrap
+ORD-1416,Richard Perez,RICHARD PEREZ,richard.perez738@hotmail.com,647-579-8736,Cushion,Home,10,218.3,0,2183,09-25-2024,16/12/2023,Central,Aus.,Bank Transfer,,46,F,1,Loyalty member
+ORD-1314,Mary Chen,Mary Chen,mary.chen789@outlook.com,unknown,Vacuum Cleaner,Home,8,283.79,0,2270.32,28/04/2024,11/05/2024,Central,Aus.,Bank Transfer,D. Smith,41,male,3,Loyalty member
+ORD-1422,Wei Dubois,WEI DUBOIS,wei.dubois158@yahoo.com,2245499936,Socks,Clothing,6,124.91,0,749.46,11-Feb-24,30/08/2023,East,France,credit card,C. Patel,-5,Other,3,  Customer complained about packaging  
+ORD-1658,John Jackson,JOHN JACKSON,john.jackson401@yahoo.com,17982652640,Textbook,Books,3,84.38,,253.14,14/08/2024,14/10/2024,West,Canada,,D. Smith,61,Female,3,Loyalty member
+ORD-1123,Priya O'Connor,Priya O'Connor,priya.o'connor251@hotmail.com,,Mouse,Electronics,1,93.6,0.15,79.56,17/11/2024,21/04/2024,West,Japan,CC,B. Lee,27,female,,VIP client
+ORD-1871,Charles Wilson,Charles Wilson,charles.wilson888@gmail.com,(847) 914-1229,Action Figure,toys,5,450.6,0.1,2027.7,08-Feb-24,06/11/2024,Central,Aus.,credit card,E. Garcia,47,M,4,
+ORD-1846,Fatima Müller,Fatima Müller,FATIMA.Müller2@GMAIL.COM,5210303860,Headphones,Electronics,1,223.89,0,223.89,05-18-2023,25/01/2023,West,Brazil,PayPal,B. Lee,22,M,5,VIP client
+ORD-1362,John Moore,John Moore,JOHN.MOORE870@GMAIL.COM,2483699333,Cookbook,Books,6,175.76,0.1,949.1,22/06/2023,25/05/2023,North,germany,paypal,B. Lee,46,Female,,Loyalty member
+ORD-1337,Jennifer Lee,JENNIFER LEE,jennifer.lee15@yahoo.com,,Hat,Clothing,3,453.45,0.1,1224.32,20/03/2023,04/01/2023,East,Japan,Cash,,71,Female,6,
+ORD-1136,Priya Perez,Priya Perez,priya.perez140@outlook.com,14592596823,Puzzle,Toys,9,247.16,0.2,1779.55,16/08/2024,28/08/2024,North,Brazil,Credit Card,D. Smith,48,Female,6,Loyalty member
+ORD-1880,Thomas Kim,Thomas Kim,thomas.kim697@hotmail.com,unknown,Doll,Toys,5,198.2,0.25,743.25,25/03/2024,16/08/2023,West,U.S.A.,credit card,,54,female,6,N/A
+ORD-1828,"Perez, Sarah","Perez, Sarah",sarah.perez45@yahoo.com,(549) 782-7070,Blender,Home,2,170.44,0,340.88,10/03/2023,29/05/2023,West,India,CC,E. Garcia,48,Other,4,Requested gift wrap
+ORD-1710,Joseph Rodriguez,Joseph Rodriguez,joseph.rodriguez271@outlook.com,N/A,Keyboard,Electronics,6,287.47,0,1724.82,08-26-2023,20/02/2024,North,Aus.,,B. Lee,,,1,Delayed shipment
+ORD-1770,Susan Anderson,Susan Anderson,SUSAN.ANDERSON47@OUTLOOK.COM,,Blender,Home,4,287.76,0,1151.04,10-Dec-24,29/03/2023,North,Brazil,CC,D. Smith,65,Female,4,N/A
+ORD-1652,"Jones, Mohammed","Jones, Mohammed",mohammed.jones201@hotmail.com,17341227031,Puzzle,Toys,7,43.73,0.25,229.58,16/03/2024,26/07/2024,South,United Kingdom,credit card,A. Johnson,,,4,
+ORD-1368,Priya Davis,Priya Davis,priya.davis623@yahoo.com,(773) 927-7409,Lamp,home,8,$281.55,0.15,1914.54,,10/11/2023,Central,UK,CC,B. Lee,21,female,4,
+ORD-1996,James Martinez,JAMES MARTINEZ,JAMES.MARTINEZ409@GMAIL.COM,,Jeans,Clothing,6,446.71,0.1,2412.23,03/03/2024,28/06/2023,Central,Germany,PayPal,C. Patel,45,M,1,Requested gift wrap
+ORD-1938,Susan Anderson,SUSAN ANDERSON,susan.anderson200@hotmail.com,17896271159,Comic Book,Books,6,58.89,0,353.34,25/02/2024,20/11/2024,North,CANADA,PayPal,F. Chen,51,Female,,Repeat customer
+ORD-1620,"Martinez, William","Martinez, William",WILLIAM.MARTINEZ113@HOTMAIL.COM,7100618289,Monitor,Electronics,4,346.56,0,1386.24,03-24-2023,,North,CANADA,PayPal,A. Johnson,75,M,0,Delayed shipment
+ORD-1009,"Müller, Michael","Müller, Michael",michael.Müller359@yahoo.com,3409874348,Smartwatch,Electronics,9,469.92,,4229.28,18-Nov-23,07/06/2024,Central,india,Credit Card,,52,F,,  Customer complained about packaging  
+ORD-1098,Richard Perez,Richard Perez,richard.perez16@gmail.com,N/A,Board Game,Toys,5,$204.96,0,1024.8,10-29-2023,06/09/2024,Central,India,CC,,39,,1,Loyalty member
+ORD-1930,Barbara Dubois,Barbara Dubois,barbara.dubois337@outlook.com,4189779728,Lego Set,toys,3,254.93,0.2,611.83,15-Feb-23,29/09/2023,Central,Germany,CC,F. Chen,24,Female,6,Requested gift wrap
+ORD-1349,Mohammed O'Connor,MOHAMMED O'CONNOR,mohammed.o'connor84@gmail.com,unknown,Blender,Home,-10,192.63,0.1,-1733.67,15/11/2024,22/10/2023,North,France,Credit Card,D. Smith,20,Male,1,Repeat customer
+ORD-1510,Aisha Anderson,Aisha Anderson,aisha.anderson291@hotmail.com,811-902-7078,T-Shirt,Clothing,8,121.19,0%,969.52,17/10/2024,20/02/2024,East,Aus.,Credit Card,B. Lee,999,Female,,Loyalty member
+ORD-1991,John Chen,John Chen,john.chen811@hotmail.com,N/A,Action Figure,Toys,8,427.04,0.05,3245.5,22-Jul-23,10-24-2024,North,Brazil,CC,D. Smith,49,F,3,VIP client
+ORD-1704,Patricia Johnson,Patricia Johnson,PATRICIA.JOHNSON235@GMAIL.COM,16907321937,Jacket,Clothing,1,99.59,0.05,94.61,26/03/2023,13/05/2024,North,UK,Cash,F. Chen,61,Other,0,Repeat customer
+ORD-1747,Patricia Smith,Patricia Smith,patricia.smith943@gmail.com,(572) 354-3079,Action Figure,Toys,6,459.56,0.15,2343.76,26/12/2023,08/04/2023,South,CANADA,Credit Card,,18,female,2,Delayed shipment
+ORD-1022,"Taylor, Michael","Taylor, Michael",michael.taylor110@hotmail.com,unknown,Biography,books,1,451.95,0.05,429.35,06/11/2024,04/10/2024,west,United Kingdom,credit card,C. Patel,65,,,N/A
+ORD-1483,  Mary Moore  ,  Mary Moore  ,mary.moore770@yahoo.com,,Sneakers,Clothing,2,84.23,0,168.46,11/04/2023,10/02/2024,South,India,Debit Card,,35,,,
+ORD-1508,Fatima Perez,Fatima Perez,fatima.perez3@yahoo.com,,Board Game,toys,6,111.96,0.2,537.41,,27/06/2024,,UK,Credit Card,E. Garcia,20,Male,4,Repeat customer
+ORD-1406,"Kim, Noah","Kim, Noah",noah.kim929@hotmail.com,12137398658,Blender,Home,8,68.92 USD,0.15,468.66,29/01/2023,,West,CANADA,paypal,A. Johnson,31,Male,5,
+ORD-1785,"Müller, Karen","Müller, Karen",karen.Müller181@hotmail.com,,Dress,Clothing,6,$346.45,0.05,1974.76,02-17-2023,30/05/2023,West,France,PayPal,C. Patel,24,Other,6,
+ORD-1951,Jessica Lee,Jessica Lee,JESSICA.LEE223@OUTLOOK.COM,,Mouse,electronics,6,466.66,0.1,2519.96,27/07/2023,,West,Brazil,Credit Card,E. Garcia,68,,0,Loyalty member
+ORD-1599,John Williams,John Williams,john.williams700@outlook.com,2328568367,Cushion,Home,2,$246.00,0.25,369,28/01/2024,,East,Australia,,F. Chen,57,F,4,Repeat customer
+ORD-1878,Sarah Brown,SARAH BROWN,sarah.brown328@outlook.com,13089370002,Novel,Books,8,216.25,0.15,1470.5,30-Mar-24,10/08/2024,South,United Kingdom,Debit Card,F. Chen,45,Female,2,
+ORD-1479,Charles Smith,Charles Smith,charles.smith878@yahoo.com,N/A,Action Figure,Toys,5,43.33 USD,0,216.65,10/08/2023,18/07/2023,North,USA,paypal,B. Lee,29,male,5,  Customer complained about packaging  
+ORD-1591,Charles Rodriguez,Charles Rodriguez,charles.rodriguez67@yahoo.com,,Puzzle,Toys,5,150.56,0.2,602.24,05/07/2024,09/01/2023,East,India,Bank Transfer,C. Patel,999,female,5,VIP client
+ORD-1492,  Barbara Thomas  ,  Barbara Thomas  ,,922-453-8277,Cushion,Home,4,$334.61,0.2,1070.75,15/07/2024,07/07/2023,West,U.S.A.,Credit Card,D. Smith,50,F,0,
+ORD-1842,Michael Lee,Michael Lee,michael.lee844@hotmail.com,675-290-7185,Keyboard,Electronics,9,479.5,5%,4099.72,12-19-2023,30/03/2024,North,UK,Debit Card,E. Garcia,35,M,4,VIP client
+ORD-1047,James Kim,James Kim,,(754) 261-2130,Novel,Books,3,324.71,0.2,779.3,06/07/2024,23/12/2023,Central,Germany,Credit Card,C. Patel,47,,,Delayed shipment
+ORD-1365,Linda Thomas,LINDA THOMAS,linda.thomas555@gmail.com,,Monitor,Electronics,10,219.41,0,2194.1,16/09/2024,09/03/2023,West,USA,CC,B. Lee,33,Other,6,Delayed shipment
+ORD-1297,Charles Rodriguez,Charles Rodriguez,charles.rodriguez123@yahoo.com,2862378631,Action Figure,Toys,2,46.39,0,92.78,30/05/2024,22/11/2023,South,Canada,Cash,F. Chen,21,male,0,Requested gift wrap
+ORD-1050,Fatima Martinez,Fatima Martinez,fatima.martinez547@hotmail.com,(939) 680-6246,Jacket,Clothing,1,134.08,0.15,113.97,07-17-2024,15/05/2024,East,Brazil,Debit Card,E. Garcia,59,Female,1,Repeat customer
+ORD-1488,Wei Kim,Wei Kim,,600-488-4578,Board Game,toys,10,214.71,0,2147.1,,09-24-2024,North,CANADA,credit card,C. Patel,75,F,6,VIP client
+ORD-1225,  Mohammed Rodriguez  ,  Mohammed Rodriguez  ,mohammed.rodriguez638@yahoo.com,unknown,Mouse,Electronics,1,303.92,0,303.92,02/01/2024,11/03/2024,East,United States,Cash,E. Garcia,68,Female,,
+ORD-1751,  James Perez  ,  James Perez  ,james.perez922@hotmail.com,(855) 862-3403,Mouse,electronics,5,353.36,0.05,1678.46,01-Aug-24,19/10/2024,Central,Japan,,E. Garcia,24,F,1,Requested gift wrap
+ORD-1220,Jessica Dubois,Jessica Dubois,jessica.dubois812@gmail.com,849-660-2596,Tablet,Electronics,4,191.89,0,767.56,11/11/2023,08/05/2023,West,india,Cash,B. Lee,47,M,0,  Customer complained about packaging  
+ORD-1979,"Brown, Charles","Brown, Charles",charles.brown254@outlook.com,319-990-6200,Cushion,Home,10,283.78,0,2837.8,13/02/2023,11/10/2024,North,Australia,credit card,C. Patel,22,Male,6,  Customer complained about packaging  
+ORD-1851,Aisha Jones,Aisha Jones,AISHA.JONES879@HOTMAIL.COM,992-573-2916,Novel,Books,10,189.87,0,1898.7,14-Feb-24,04-15-2024,Central,Brazil,Bank Transfer,B. Lee,57,F,4,Repeat customer
+ORD-1762,Charles Brown,Charles Brown,charles.brown173@gmail.com,(310) 661-5947,Headphones,Electronics,9,489.95,0,4409.55,06/09/2024,30/01/2024,East,india,paypal,F. Chen,58,female,4,VIP client
+ORD-1503,"Jackson, John","Jackson, John",,N/A,T-Shirt,Clothing,6,362.51,0.05,2066.31,11-14-2023,21/10/2023,,india,Debit Card,C. Patel,22,,,
+ORD-1648,David Williams,DAVID WILLIAMS,david.williams238@outlook.com,13339252970,Monitor,Electronics,10,451.85,0.05,4292.57,29-Dec-23,30/04/2024,South,Brazil,paypal,D. Smith,64,,5,
+ORD-1202,"Martin, Susan","Martin, Susan",susan.martin903@gmail.com,15630302254,Smartphone,Electronics,2,279.31,0,558.62,29/06/2024,23/09/2024,North,Aus.,PayPal,F. Chen,70,Male,6,VIP client
+ord-1563,Priya Anderson,Priya Anderson,priya.anderson959@yahoo.com,unknown,Vacuum Cleaner,Home,10,$48.68,0.1,,01-22-2023,04/05/2024,North,UK,credit card,C. Patel,20,Female,,VIP client
+ORD-1623,Emma Taylor,EMMA TAYLOR,emma.taylor800@outlook.com,,Keyboard,Electronics,1,$141.79,0.05,134.7,05-30-2024,,East,Australia,credit card,C. Patel,34,female,2,Repeat customer
+ORD-1076,Emma Perez,Emma Perez,emma.perez198@gmail.com,15026379752,Lamp,Home,9,124.76,0.15,954.41,06/12/2024,31/01/2024,Central,Germany,PayPal,C. Patel,,Male,6,VIP client
+ORD-1064,Aisha Lee,Aisha Lee,aisha.lee157@yahoo.com,17973146318,Smartwatch,Electronics,4,229.42,,,05-23-2024,23/09/2023,East,United States,Cash,C. Patel,51,Female,6,Loyalty member
+ORD-1805,"Garcia, Jennifer","Garcia, Jennifer",,N/A,Vacuum Cleaner,home,3,41.23,0.05,,20/07/2024,11/05/2024,North,Brazil,,A. Johnson,29,F,2,Loyalty member
+ORD-1605,"Taylor, Fatima","Taylor, Fatima",fatima.taylor32@outlook.com,(963) 203-1182,Curtains,Home,6,-230.65,0.25,-1037.93,20/05/2024,15/07/2023,North,France,Cash,F. Chen,-5,M,0,  Customer complained about packaging  
+ORD-1246,Olivia Perez,Olivia Perez,olivia.perez250@hotmail.com,(909) 446-8291,Biography,Books,9,304.58,0,2741.22,21/11/2024,09/12/2024,East,india,Debit Card,F. Chen,74,,1,VIP client
+ORD-1443,Liam Lee,Liam Lee,liam.lee390@gmail.com,N/A,Hat,Clothing,7,418.67,0.2,2344.55,19/01/2023,07/01/2024,,CANADA,Credit Card,C. Patel,60,,5,Requested gift wrap
+ORD-1907,Richard Jackson,Richard Jackson,,731-552-8027,Keyboard,Electronics,8,98.79,0.05,750.8,18/09/2023,04-14-2023,North,Japan,PayPal,C. Patel,25,Female,5,VIP client
+ORD-1575,John Rodriguez,JOHN RODRIGUEZ,john.rodriguez442@gmail.com,(688) 881-5987,Lamp,Home,4,211.85,0.05,805.03,24/05/2023,05/02/2024,South,UK,Debit Card,A. Johnson,50,,,VIP client
+ORD-1001,James Kim,James Kim,james.kim229@gmail.com,,Tablet,Electronics,-10,,0,,11/12/2023,04/10/2023,Central,Japan,credit card,D. Smith,23,female,4,Requested gift wrap
+ORD-1540,  Elizabeth Johnson  ,  Elizabeth Johnson  ,elizabeth.johnson559@gmail.com,4579108235,Smartphone,Electronics,9,,0.1,,09/02/2023,03/03/2024,West,U.S.A.,Credit Card,B. Lee,25,male,0,
+ORD-1768,Sarah Brown,Sarah Brown,sarah.brown83@yahoo.com,unknown,Biography,Books,2,474.26,0,948.52,02/09/2023,01/07/2024,South,Australia,paypal,A. Johnson,19,Female,0,Repeat customer
+ORD-1763,"Smith, Aisha","Smith, Aisha",aisha.smith101@yahoo.com,N/A,Jeans,Clothing,five,67.07,0.2,,11/06/2023,17/11/2023,East,Japan,Credit Card,D. Smith,0,F,0,Loyalty member
+ORD-1869,Thomas O'Connor,Thomas O'Connor,thomas.o'connor458@outlook.com,898-803-3910,Board Game,Toys,1,206.61,0.1,185.95,21/06/2024,06/08/2024,South,U.S.A.,PayPal,C. Patel,57,female,3,Requested gift wrap
+ORD-1690,Karen Johnson,Karen Johnson,karen.johnson661@outlook.com,12677674059,Smartphone,Electronics,10,100.14,0.25,751.05,03-Oct-24,04/11/2023,north,U.S.A.,credit card,,,Male,2,Delayed shipment
+ORD-1188,Robert Rodriguez,Robert Rodriguez,robert.rodriguez806@outlook.com,(434) 950-6427,Vacuum Cleaner,Home,1,345.24,0.25,258.93,17/07/2023,25/05/2023,South,CANADA,PayPal,D. Smith,64,F,4,  Customer complained about packaging  
+ORD-1407,Emma Miller,Emma Miller,EMMA.MILLER519@HOTMAIL.COM,unknown,Action Figure,Toys,6,274.99,0.15,1402.45,02-Mar-23,,North,USA,credit card,F. Chen,,F,6,N/A
+ORD-1149,David Johnson,David Johnson,david.johnson47@gmail.com,2418115287,Lamp,Home,1,298.3,0,298.3,08/03/2024,,West,India,Bank Transfer,A. Johnson,69,F,,Loyalty member
+ORD-1752,"Anderson, Mohammed","Anderson, Mohammed",mohammed.anderson604@yahoo.com,4529125902,Biography,Books,1,153.49,0.15,130.47,07-27-2023,10/11/2024,,germany,Bank Transfer,A. Johnson,48,Other,3,VIP client
+ORD-1601,Barbara Williams,Barbara Williams,barbara.williams766@outlook.com,4057572744,Tablet,Electronics,4,9.29,0.2,29.73,04/08/2023,07/04/2024,North,Australia,Credit Card,E. Garcia,37,Female,3,N/A
+ORD-1977,Mary Kim,MARY KIM,mary.kim665@hotmail.com,N/A,Doll,Toys,8,89.46 USD,0.15,608.33,02/09/2023,06/06/2023,south,india,Cash,A. Johnson,52,,1,
+ORD-1027,Sarah Lee,Sarah Lee,sarah.lee126@outlook.com,14578741716,Blender,Home,4,178.31,0.2,570.59,,,East,Australia,,,27,M,1,Requested gift wrap
+ORD-1462,  Aisha Jones  ,  Aisha Jones  ,aisha.jones805@hotmail.com,(716) 361-2921,Dress,Clothing,7,428.56,0,2999.92,,22/01/2023,West,India,CC,A. Johnson,-5,Female,,Repeat customer
+,,,,,,,,,,,,,,,,,,,,
+ORD-1656,Charles Rodriguez,CHARLES RODRIGUEZ,charles.rodriguez640@yahoo.com,N/A,Biography,Books,9,374.76,0,3372.84,17-Feb-23,,Central,Australia,Cash,E. Garcia,61,Other,3,Loyalty member
+ORD-1786,Emma Chen,Emma Chen,emma.chen899@hotmail.com,N/A,Smartphone,Electronics,7,475.06,0.15,2826.61,06-13-2023,23/04/2023,East,United Kingdom,paypal,D. Smith,,Male,6,Delayed shipment
+ORD-1060,Michael Müller,Michael Müller,michael.Müller61@yahoo.com,14459880594,Action Figure,Toys,7,67.81,0.2,379.74,29-Feb-24,10/10/2024,East,Japan,CC,A. Johnson,73,,,Requested gift wrap
+ORD-1715,  Mohammed Martin  ,  Mohammed Martin  ,mohammed.martin595@outlook.com,19799635338,Curtains,Home,9,423.68,0.2,3050.5,02/01/2023,08/03/2023,,UK,Bank Transfer,,24,Male,5,
+ORD-1327,  Joseph Lee  ,  Joseph Lee  ,joseph.lee741@yahoo.com,,Socks,Clothing,1,87.67,0.15,74.52,29/06/2023,15/06/2023,North,France,CC,D. Smith,61,Other,0,Loyalty member
+ORD-1425,Aisha Nguyen,Aisha Nguyen,aisha.nguyen317@hotmail.com,,Headphones,Electronics,,404.74,0.1,,06/03/2024,11/10/2023,West,Japan,CC,A. Johnson,44,female,,Repeat customer
+ORD-1721,Thomas Chen,Thomas Chen,thomas.chen192@yahoo.com,N/A,Puzzle,Toys,8,-239.04,0,-1912.32,24/12/2024,12/11/2024,West,CANADA,Bank Transfer,E. Garcia,30,M,,VIP client
+ORD-1478,Jessica Patel,Jessica Patel,jessica.patel261@gmail.com,16927025748,Sneakers,Clothing,7,94.23,0,659.61,28-Oct-24,04/05/2023,South,Aus.,credit card,,53,Male,,VIP client
+ORD-1044,David Patel,David Patel,david.patel698AT gmail.com,616-868-8793,Cookbook,Books,5,49.28,0,246.4,07-Feb-23,07/10/2023,North,Australia,paypal,F. Chen,52,M,0,Loyalty member
+ORD-1662,Elizabeth Davis,Elizabeth Davis,elizabeth.davis278@hotmail.com,19499665839,Dress,Clothing,2,409.45,0,818.9,10/10/2023,01/09/2023,East,United States,CC,E. Garcia,45,male,3,VIP client
+,,,,,,,,,,,,,,,,,,,,
+ORD-1824,Michael Perez,Michael Perez,michael.perez211AT gmail.com,396-907-5087,Hat,Clothing,2,,0,,08/03/2024,16/10/2023,North,Brazil,Bank Transfer,D. Smith,36,male,3,Loyalty member
+ord-1529,"Garcia, James","Garcia, James",james.garcia79@gmail.com,(433) 981-5912,Cookware Set,Home,1,348.53,0,348.53,05/09/2023,30/01/2023,East,India,Debit Card,B. Lee,44,Other,,  Customer complained about packaging  
+ORD-1737,Elizabeth Patel,Elizabeth Patel,elizabeth.patel938@outlook.com,N/A,Puzzle,Toys,6,56.96,0.05,324.67,09/10/2023,11/04/2023,East,india,credit card,C. Patel,-5,Female,,
+ORD-1484,Emma Jones,EMMA JONES,EMMA.JONES912@YAHOO.COM,875-959-9733,Lamp,Home,5,-180.15,0,-900.75,18/08/2024,13/11/2024,West,United Kingdom,paypal,B. Lee,41,M,3,Requested gift wrap
+ORD-1219,Fatima Chen,Fatima Chen,fatima.chen259@gmail.com,,Textbook,Books,5,217.12,0.25,814.2,14-Dec-24,10/12/2024,North,CANADA,credit card,E. Garcia,57,female,1,VIP client
+ORD-1742,Michael Garcia,Michael Garcia,michael.garcia416AT gmail.com,unknown,Hat,Clothing,10,455.28,0,4552.8,29/06/2024,11/01/2023,West,india,CC,B. Lee,65,M,1,N/A
+ORD-1821,  Jessica Perez  ,  Jessica Perez  ,jessica.perez930@outlook.com,N/A,Textbook,Books,10,34.81,0,348.1,26/03/2023,29/02/2024,West,Australia,credit card,B. Lee,61,Other,4,
+ORD-1648,David Williams,DAVID WILLIAMS,david.williams238@outlook.com,13339252970,Monitor,Electronics,10,451.85,0.05,4292.57,29-Dec-23,30/04/2024,South,Brazil,paypal,D. Smith,64,,5,
+ORD-1965,Michael Dubois,Michael Dubois,michael.dubois964AT gmail.com,15294143420,Cushion,Home,6,349.81,,2098.86,07/12/2023,06/07/2024,North,Germany,Bank Transfer,C. Patel,46,F,6,  Customer complained about packaging  
+ORD-1856,William Perez,WILLIAM PEREZ,william.perez590@hotmail.com,N/A,Cookbook,Books,7,225.45,0.05,1499.24,03/03/2023,24/08/2024,Central,Brazil,CC,C. Patel,,Female,6,
+ORD-1956,Richard O'Connor,Richard O'Connor,richard.o'connor95@hotmail.com,(201) 389-7425,Lamp,Home,5,386.03,0,1930.15,27/03/2023,19/03/2024,North,United Kingdom,PayPal,E. Garcia,68,M,2,
+ORD-1915,"Rodriguez, Liam","Rodriguez, Liam",LIAM.RODRIGUEZ368@GMAIL.COM,(223) 499-7755,Lamp,Home,8,,0,,30-Mar-24,,West,U.S.A.,credit card,A. Johnson,68,female,1,N/A
+ORD-1610,Sofia Garcia,Sofia Garcia,sofia.garcia331@gmail.com,3104544860,Jacket,Clothing,6,322.46,0.2,1547.81,21/02/2023,26/12/2023,North,CANADA,Credit Card,F. Chen,38,M,3,
+ORD-1486,James Kim,James Kim,james.kim408@yahoo.com,unknown,Cookware Set,Home,10,$435.44,0,4354.4,12-Oct-24,04/11/2023,West,Canada,Credit Card,B. Lee,68,Female,5,VIP client
+ORD-1126,Aisha Wilson,AISHA WILSON,aisha.wilson416@yahoo.com,9917032058,Cushion,Home,five,362.06,0.2,,11/03/2024,05/06/2024,West,india,Credit Card,,64,Other,0,
+ORD-1937,"White, Charles","White, Charles",charles.white218@outlook.com,8707688381,Board Game,Toys,9,,0,,25/03/2024,07/05/2023,Central,United Kingdom,Cash,,22,Other,5,Delayed shipment
+ORD-1062,Robert Perez,Robert Perez,robert.perez697AT gmail.com,(632) 910-3165,Novel,Books,2,441.09,0,882.18,18-Jun-23,07/08/2023,Central,U.S.A.,credit card,A. Johnson,55,Other,,VIP client
+ORD-1082,Joseph Martinez,Joseph Martinez,joseph.martinez52@gmail.com,unknown,Cushion,Home,five,73.51,0.1,,07/07/2023,04/12/2024,West,Canada,credit card,F. Chen,21,Female,,Loyalty member
+ORD-1681,Michael Müller,Michael Müller,MICHAEL.Müller692@OUTLOOK.COM,unknown,Jacket,Clothing,6,57.04,0,342.24,18-Feb-23,11-23-2023,Central,Germany,Cash,F. Chen,71,Male,3,N/A
+ORD-1325,Richard Smith,Richard Smith,richard.smith279@outlook.com,12088973719,Doll,Toys,8,302.47,0.15,2056.8,25-Aug-23,25/04/2024,Central,Japan,Credit Card,C. Patel,41,,,Requested gift wrap
+ORD-1386,Karen Thomas,KAREN THOMAS,karen.thomas290@yahoo.com,2110041525,Comic Book,Books,2,196.04,0.2,,10/08/2024,14/02/2024,South,United Kingdom,paypal,B. Lee,66,Female,,Repeat customer
+ORD-1109,Patricia Brown,PATRICIA BROWN,patricia.brown545@yahoo.com,N/A,Lego Set,Toys,10,442,0,4420,19/11/2023,11-29-2023,West,Germany,PayPal,E. Garcia,65,,,Repeat customer
+ORD-1057,Michael Martin,Michael Martin,michael.martin488@outlook.com,unknown,Laptop,Electronics,2,125.74,0.05,238.91,04-Nov-24,20/09/2024,West,CANADA,paypal,,68,,3,
+ORD-1020,Barbara Wilson,Barbara Wilson,barbara.wilson557@yahoo.com,7298110341,Novel,Books,8,,0.15,,,28/05/2023,South,germany,Cash,D. Smith,59,,,
+ORD-1993,Charles Johnson,CHARLES JOHNSON,charles.johnson921@hotmail.com,12799970608,Mouse,Electronics,5,$208.92,0.15,887.91,05/01/2024,04/12/2024,Central,germany,Bank Transfer,B. Lee,46,Male,4,
+ORD-1087,"Garcia, Liam","Garcia, Liam",liam.garcia700@hotmail.com,15496215976,Tablet,Electronics,9,349.58 USD,0.2,2516.98,17/11/2023,15/09/2023,West,Aus.,PayPal,B. Lee,36,Female,3,VIP client
+ORD-1839,John Müller,John Müller,,8038688323,Textbook,Books,3,281.55,0,844.65,,30/05/2024,South,CANADA,,D. Smith,49,M,5,Loyalty member
+ORD-1759,Elizabeth O'Connor,Elizabeth O'Connor,,,Novel,Books,5,435.97,0.2,1743.88,11-28-2023,16/06/2023,North,germany,Bank Transfer,F. Chen,28,male,1,Loyalty member
+ORD-1650,Thomas Taylor,Thomas Taylor,thomas.taylor308@hotmail.com,6347009600,Sneakers,Clothing,1,236.92,0.05,225.07,01/09/2024,07/02/2023,North,UK,Bank Transfer,A. Johnson,35,Female,5,
+ORD-1317,Barbara Smith,Barbara Smith,barbara.smith485@gmail.com,14941400508,Keyboard,electronics,8,50.56,0.2,323.58,02/05/2023,21/12/2024,West,United States,CC,B. Lee,47,,1,
+ORD-1035,Wei Khan,Wei Khan,wei.khan596@gmail.com,unknown,Socks,Clothing,8,-71.75,,-574,14/11/2023,10/07/2024,South,USA,Cash,,41,,,
+ORD-1809,Mary Chen,Mary Chen,mary.chen459@hotmail.com,18068189357,Textbook,Books,8,$29.51,0.05,224.28,11/06/2024,14/12/2023,,Brazil,Debit Card,D. Smith,59,M,0,VIP client
+ORD-1139,Priya Jones,Priya Jones,priya.jones896@gmail.com,N/A,Sneakers,Clothing,,15.91,0.15,,12/11/2024,31/03/2024,South,germany,PayPal,C. Patel,67,male,6,VIP client
+ORD-1767,David Brown,David Brown,david.brown867@hotmail.com,(795) 623-4410,Blender,Home,-2,58.09,15%,-98.75,02/01/2023,01/09/2023,South,india,CC,,69,Male,4,VIP client
+ORD-1589,Jennifer Khan,Jennifer Khan,jennifer.khan872@yahoo.com,,Jeans,Clothing,7,274.42,0.1,,12/10/2024,12/01/2024,East,U.S.A.,credit card,E. Garcia,45,Other,5,Repeat customer
+ORD-1905,"Khan, David","Khan, David",david.khan285@outlook.com,580-870-8680,Sneakers,Clothing,8,183.32,0.25,1099.92,05/01/2023,19/01/2023,North,Japan,paypal,F. Chen,57,female,,Repeat customer
+ORD-1499,Priya Perez,Priya Perez,priya.perez511@outlook.com,436-638-1629,Textbook,Books,10,294.73,0,2947.3,11/09/2024,19/06/2023,south,U.S.A.,CC,E. Garcia,55,female,,VIP client
+ORD-1539,  William Martin  ,  William Martin  ,william.martin82@outlook.com,14435920606,Keyboard,Electronics,1,167.68 USD,0.2,134.14,29/01/2023,10/09/2023,central,CANADA,PayPal,C. Patel,31,,4,
+ORD-1801,James Perez,James Perez,james.perez995@hotmail.com,N/A,Cookware Set,Home,3,39.69,,119.07,08/06/2023,,South,France,PayPal,B. Lee,,male,,VIP client
+ORD-1556,Priya Khan,Priya Khan,PRIYA.KHAN25@YAHOO.COM,unknown,Socks,Clothing,8,463.6,0.25,,21-Jul-23,18/11/2024,,U.S.A.,Debit Card,,-5,,5,N/A
+ORD-1097,Jennifer Brown,Jennifer Brown,jennifer.brown411@gmail.com,(293) 348-8727,Lego Set,Toys,5,195.24,0,976.2,25/03/2024,03/11/2024,North,Germany,Debit Card,C. Patel,33,Female,5,  Customer complained about packaging  
+ORD-1084,William Johnson,William Johnson,WILLIAM.JOHNSON564@YAHOO.COM,N/A,Novel,Books,8,13.80 USD,0,110.4,10-14-2024,29/07/2024,West,USA,PayPal,C. Patel,53,female,6,Requested gift wrap
+ORD-1447,  Jennifer Chen  ,  Jennifer Chen  ,jennifer.chen144@outlook.com,7876560620,Mouse,Electronics,6,184.82,0.05,1053.47,05-25-2023,06-25-2024,West,Japan,PayPal,,,F,6,N/A
+ORD-1475,Noah Khan,Noah Khan,noah.khan688@yahoo.com,,Lamp,Home,6,-74.97,0.05,-427.33,01-29-2024,07/05/2024,South,CANADA,credit card,C. Patel,32,,5,Requested gift wrap
+ORD-1765,Mohammed Nguyen,MOHAMMED NGUYEN,mohammed.nguyen240@yahoo.com,N/A,Socks,Clothing,10,336.96,0,3369.6,08/10/2023,08-26-2023,West,Aus.,PayPal,A. Johnson,64,M,2,Delayed shipment
+ORD-1367,Mary Smith,MARY SMITH,mary.smith172@hotmail.com,736-602-8547,Lego Set,Toys,6,127.08,0.2,609.98,13/07/2024,15/12/2023,North,Canada,Cash,D. Smith,29,M,3,  Customer complained about packaging  
+ORD-1874,William White,WILLIAM WHITE,william.white808@yahoo.com,651-541-7462,Lamp,Home,1,171.76,0.2,137.41,02-25-2023,02/03/2024,Central,USA,paypal,E. Garcia,24,female,4,Loyalty member
+ORD-1698,Susan Patel,Susan Patel,susan.patel234@outlook.com,unknown,Laptop,Electronics,1,343.13,0,343.13,08/02/2024,04/03/2023,South,United Kingdom,PayPal,D. Smith,28,female,,Loyalty member
+ORD-1586,Patricia Nguyen,Patricia Nguyen,,,Biography,Books,3,101.26,0.15,258.21,14/11/2023,06/09/2023,Central,Australia,PayPal,D. Smith,75,,2,VIP client
+ORD-1886,"Anderson, Robert","Anderson, Robert",,unknown,Doll,Toys,9,403.93,0.15,3090.06,22/01/2023,27/04/2023,North,France,PayPal,D. Smith,18,Female,2,
+ORD-1972,Charles Johnson,Charles Johnson,charles.johnson394@hotmail.com,N/A,Monitor,Electronics,,55.48,0.1,,,19/01/2023,East,France,Bank Transfer,C. Patel,59,Female,1,VIP client
+ORD-1761,Wei Miller,Wei Miller,wei.miller369AT gmail.com,N/A,Monitor,Electronics,6,335.16,0,2010.96,29/03/2023,20/10/2024,South,germany,credit card,C. Patel,18,,,  Customer complained about packaging  
+ORD-1919,  Charles Jackson  ,  Charles Jackson  ,,9524889173,Biography,Books,1,394.19,0.2,315.35,01-Apr-24,,West,USA,Debit Card,F. Chen,19,male,5,
+ORD-1402,James White,James White,james.white475@gmail.com,unknown,Monitor,Electronics,8,$21.25,0.2,,05/10/2024,31/10/2024,Central,Australia,paypal,F. Chen,27,Other,0,Delayed shipment
+ORD-1760,Fatima Moore,Fatima Moore,fatima.moore303@gmail.com,19873534957,Cushion,Home,1,287.49,0.15,244.37,23/09/2023,01/01/2023,North,India,Credit Card,C. Patel,45,,,
+ORD-1393,Susan Rodriguez,Susan Rodriguez,susan.rodriguez377@yahoo.com,(314) 343-4171,Hat,Clothing,5,488.69,0.25,1832.59,11/11/2024,25/11/2024,North,India,Debit Card,D. Smith,40,Male,2,  Customer complained about packaging  
+ORD-1984,David Patel,David Patel,david.patel602@gmail.com,654-824-4627,Doll,Toys,10,280.3,0,2803,21/11/2023,07/03/2024,South,Canada,Credit Card,F. Chen,37,Female,,  Customer complained about packaging  
+ORD-1746,Jennifer Johnson,Jennifer Johnson,jennifer.johnson155@outlook.com,(577) 340-1830,Jacket,Clothing,10,$472.31,0.15,4014.64,21/11/2023,10/07/2024,South,Brazil,Bank Transfer,B. Lee,29,Male,5,VIP client
+ORD-1272,Barbara Perez,Barbara Perez,barbara.perez299@hotmail.com,16958287561,Jeans,Clothing,7,293.70 USD,0.15,1747.52,20-Feb-24,06-24-2023,Central,Aus.,Bank Transfer,D. Smith,59,M,6,  Customer complained about packaging  
+ORD-1507,Liam Taylor,Liam Taylor,LIAM.TAYLOR674@OUTLOOK.COM,unknown,Jeans,clothing,five,241.32,0,,21/05/2023,03/07/2023,North,Germany,paypal,,49,M,,VIP client
+ORD-1590,Elizabeth Brown,Elizabeth Brown,elizabeth.brown360@gmail.com,17630899990,Jacket,Clothing,2,413.2,0,826.4,01/10/2023,,South,India,Bank Transfer,D. Smith,56,female,4,Delayed shipment
+ORD-1435,Fatima Martin,FATIMA MARTIN,fatima.martin74@yahoo.com,18974657720,Sneakers,Clothing,4,209.99,0,839.96,04/03/2024,24/12/2023,Central,Canada,Debit Card,A. Johnson,22,Other,4,Repeat customer
+ORD-1649,Karen Martin,Karen Martin,karen.martin619@gmail.com,N/A,Blender,Home,7,13.38,0,93.66,11/02/2024,,Central,France,Bank Transfer,B. Lee,,male,1,Repeat customer
+ORD-1943,Robert Rodriguez,Robert Rodriguez,robert.rodriguez617@yahoo.com,,Puzzle,Toys,1,$220.18,0.1,198.16,08-Oct-23,14/01/2023,West,United Kingdom,credit card,F. Chen,49,Other,,VIP client
+ORD-1808,Emma Taylor,Emma Taylor,emma.taylor28@outlook.com,,Textbook,Books,9,$93.86,0.05,802.5,18-Mar-24,17/01/2023,Central,Australia,PayPal,A. Johnson,,F,2,N/A
+ord-1562,Karen Johnson,Karen Johnson,karen.johnson930@yahoo.com,502-891-5755,Cookbook,Books,1,347.41,0.2,277.93,01/05/2024,27/12/2024,West,France,Credit Card,F. Chen,61,F,5,
+ORD-1208,Karen Rodriguez,KAREN RODRIGUEZ,karen.rodriguez133@gmail.com,unknown,Textbook,Books,9,195.15,0,,09-Jun-24,06-21-2024,South,UK,Debit Card,E. Garcia,33,male,3,
+ORD-1320,  Noah Jackson  ,  Noah Jackson  ,NOAH.JACKSON194@YAHOO.COM,unknown,Action Figure,Toys,3,241.46,0.2,579.5,26-Sep-23,18/03/2024,west,Aus.,Bank Transfer,,73,,0,  Customer complained about packaging  
+ORD-1105,Joseph White,Joseph White,joseph.white718@gmail.com,(390) 304-5622,Vacuum Cleaner,Home,1,174.25,0,174.25,02-27-2023,15/03/2023,South,India,Credit Card,,63,,4,Repeat customer
+ORD-1133,Robert Smith,Robert Smith,robert.smith52@gmail.com,N/A,Smartphone,Electronics,10,215.97,0,2159.7,16/02/2023,06/03/2023,West,Canada,CC,E. Garcia,20,Other,3,Repeat customer
+ORD-1051,Aisha Davis,Aisha Davis,,16554598567,Lego Set,Toys,five,-267.06,0.2,,09/04/2023,16/07/2023,East,Aus.,Bank Transfer,B. Lee,62,Female,1,Requested gift wrap
+ORD-1973,"Taylor, Patricia","Taylor, Patricia",patricia.taylor108@gmail.com,,Action Figure,Toys,6,491.65,0.15,2507.41,05/02/2024,20/11/2024,East,india,Cash,F. Chen,73,,3,Repeat customer
+ORD-1239,Liam Martin,Liam Martin,LIAM.MARTIN121@HOTMAIL.COM,13079676830,Blender,Home,3,427.33,0,1281.99,,03/07/2024,North,Australia,Credit Card,A. Johnson,69,Male,,Requested gift wrap
+ORD-1565,Elizabeth Taylor,Elizabeth Taylor,elizabeth.taylor271@yahoo.com,497-202-1645,Headphones,electronics,7,$191.61,0,1341.27,02/08/2023,28/04/2023,South,CANADA,PayPal,D. Smith,72,F,1,Requested gift wrap
+ORD-1593,Elizabeth Kim,ELIZABETH KIM,elizabeth.kim661@outlook.com,N/A,Board Game,Toys,7,323.03,0.1,2035.09,09/08/2023,03/04/2024,West,Australia,Credit Card,A. Johnson,52,Male,2,  Customer complained about packaging  
+ORD-1451,Fatima Perez,Fatima Perez,fatima.perez938@gmail.com,635-708-3619,Lego Set,Toys,2,108.91,0,217.82,05/07/2024,,North,Canada,credit card,E. Garcia,21,Other,,Delayed shipment
+ORD-1032,Linda Jones,Linda Jones,linda.jones303@gmail.com,N/A,Dress,Clothing,3,451.81 USD,0.15,1152.12,19-Oct-23,09/02/2023,West,Japan,CC,,42,M,4,VIP client
+ORD-1122,"Müller, Patricia","Müller, Patricia",patricia.Müller529@gmail.com,N/A,Laptop,Electronics,1,$236.10,,236.1,08/03/2023,10-21-2023,West,Canada,paypal,E. Garcia,53,female,0,
+ORD-1212,Susan Martin,Susan Martin,susan.martin186@hotmail.com,(477) 711-7047,Cookware Set,Home,1,77.56,0,77.56,29/05/2023,11/05/2023,East,india,Cash,F. Chen,33,,0,Loyalty member
+ORD-1352,Linda Kim,LINDA KIM,linda.kim349@yahoo.com,(884) 286-8697,Biography,Books,5,267.53 USD,0.05,1270.77,27/05/2024,10/10/2023,South,USA,,F. Chen,58,F,4,Delayed shipment
+ORD-1455,Patricia Rodriguez,PATRICIA RODRIGUEZ,patricia.rodriguez693@yahoo.com,(789) 621-1735,Textbook,Books,five,90.98,0.25,,26/12/2023,08-31-2023,West,Japan,paypal,A. Johnson,59,,2,Requested gift wrap
+ORD-1303,Jessica Taylor,Jessica Taylor,jessica.taylor712@hotmail.com,8043856660,Vacuum Cleaner,Home,5,457.11,,2285.55,06/09/2023,08/03/2023,South,United States,Credit Card,C. Patel,73,,,Requested gift wrap
+ORD-1709,Elizabeth Nguyen,ELIZABETH NGUYEN,ELIZABETH.NGUYEN678@GMAIL.COM,5498721833,Cushion,Home,10,110.64,0,1106.4,30/11/2023,09/08/2024,West,U.S.A.,PayPal,,75,Female,0,N/A
+ORD-1089,"White, Aisha","White, Aisha",aisha.white250@hotmail.com,(595) 462-9851,Blender,Home,6,151.73,0,910.38,07-Aug-23,30/07/2023,West,United Kingdom,Credit Card,C. Patel,20,male,0,Requested gift wrap
+ORD-1326,Linda Rodriguez,Linda Rodriguez,linda.rodriguez267@yahoo.com,16501033495,T-Shirt,Clothing,3,44.23,0.1,119.42,20/06/2023,05/04/2023,South,india,Debit Card,,30,Female,5,VIP client
+ORD-1324,Karen White,Karen White,karen.white274@yahoo.com,15274273579,Socks,Clothing,7,50.13,0,350.91,16/09/2024,08-14-2023,South,India,CC,A. Johnson,72,,3,  Customer complained about packaging  
+ORD-1256,Jennifer Jones,Jennifer Jones,jennifer.jones6@gmail.com,(839) 679-3563,Monitor,Electronics,,145.67,0.2,,27/07/2023,16/04/2023,East,India,Cash,,55,,4,VIP client
+ORD-1893,Liam Williams,Liam Williams,liam.williams501@yahoo.com,8051048458,Cookware Set,Home,1,,0,,31/07/2023,03/09/2024,east,Germany,PayPal,F. Chen,38,Female,0,Repeat customer
+ORD-1571,Jennifer Taylor,JENNIFER TAYLOR,jennifer.taylor434@outlook.com,unknown,Blender,Home,6,322.79,0.2,1549.39,25/01/2024,08/02/2023,East,Australia,credit card,F. Chen,45,Other,,N/A
+ord-1546,"Smith, John","Smith, John",john.smith105@hotmail.com,,Vacuum Cleaner,Home,9,147.52,0,1327.68,21/11/2024,17/08/2023,East,United States,PayPal,E. Garcia,67,F,6,
+ORD-1453,  Sofia Patel  ,  Sofia Patel  ,sofia.patel544@outlook.com,906-557-9350,Lego Set,Toys,4,8.52,0.2,27.26,12/11/2024,09/12/2023,South,Aus.,Cash,A. Johnson,24,Male,3,N/A
+ORD-1551,Priya Perez,PRIYA PEREZ,priya.perez441@hotmail.com,15006536696,Monitor,Electronics,10,312.72,0.05,2970.84,28-Oct-24,01/07/2024,West,Germany,,F. Chen,25,female,4,Requested gift wrap
+ORD-1360,Susan White,Susan White,susan.white907@gmail.com,N/A,T-Shirt,Clothing,4,$427.95,0,1711.8,03-24-2023,03-16-2023,West,CANADA,CC,F. Chen,27,male,5,Repeat customer
+ORD-1052,Sarah Jackson,Sarah Jackson,sarah.jackson10@outlook.com,(740) 243-4764,Socks,Clothing,10,-463.16,,-4631.6,30-Dec-24,03/11/2023,Central,Australia,Bank Transfer,B. Lee,68,,,Repeat customer
+ORD-1876,  Michael Jackson  ,  Michael Jackson  ,,,Comic Book,Books,5,72.03,0.15,306.13,29-Mar-23,01/09/2024,South,Aus.,Debit Card,C. Patel,,Other,4,Repeat customer
+ORD-1939,James White,JAMES WHITE,james.white675AT gmail.com,,Vacuum Cleaner,Home,9,$155.09,0.25,1046.86,04-20-2024,02/06/2024,West,Aus.,PayPal,D. Smith,30,,3,Delayed shipment
+ORD-1773,Charles Garcia,CHARLES GARCIA,charles.garcia920@gmail.com,,Mouse,Electronics,,158.63,0.2,,04/07/2024,14/10/2023,North,india,Bank Transfer,E. Garcia,44,Other,3,
+ORD-1103,James Jones,JAMES JONES,james.jones678@gmail.com,(265) 684-9985,Laptop,Electronics,9,81.86,0.1,663.07,,01/01/2024,West,germany,CC,F. Chen,52,Other,0,N/A
+ORD-1196,  Noah O'Connor  ,  Noah O'Connor  ,noah.o'connor36@gmail.com,N/A,Cookbook,Books,7,359.8,0,2518.6,06/11/2024,15/07/2024,West,India,credit card,C. Patel,36,,,Requested gift wrap
+ORD-1680,Karen Thomas,Karen Thomas,karen.thomas465@yahoo.com,N/A,Action Figure,Toys,5,241.87,0,1209.35,20/05/2023,03/09/2023,west,germany,Credit Card,B. Lee,24,M,6,
+ORD-1806,Richard Perez,RICHARD PEREZ,,,Smartphone,Electronics,7,411.31,0.05,2735.21,04-27-2023,11-17-2023,East,Japan,Credit Card,F. Chen,53,M,0,VIP client
+ORD-1629,"Martin, William","Martin, William",william.martin570@hotmail.com,,Doll,Toys,5,75.87,0.1,341.42,06/05/2024,10/03/2024,,Canada,Credit Card,E. Garcia,26,Female,6,Repeat customer
+ORD-1125,Olivia Moore,Olivia Moore,olivia.moore979@outlook.com,(292) 422-3276,Action Figure,Toys,3,226.34,0.1,611.12,19/12/2023,18/09/2024,South,USA,Credit Card,,40,Male,4,  Customer complained about packaging  
+ORD-1405,Elizabeth Kim,Elizabeth Kim,elizabeth.kim615@gmail.com,N/A,Novel,Books,1,225.37,0.2,180.3,02/10/2023,01/01/2023,South,Aus.,,,44,Male,2,
+ORD-1731,Thomas Smith,Thomas Smith,thomas.smith545@hotmail.com,938-821-2980,Sneakers,Clothing,5,141.96,10%,638.82,12/08/2023,12-24-2024,East,United Kingdom,Bank Transfer,B. Lee,73,Other,4,Delayed shipment
+ORD-1288,David Brown,David Brown,david.brown423@hotmail.com,13068163030,Novel,Books,5,432.42,0,2162.1,23/09/2024,08-22-2023,North,India,Cash,F. Chen,29,,,
+ORD-1832,Priya Miller,PRIYA MILLER,priya.miller111@hotmail.com,,Biography,Books,2,415.02,0,830.04,02/12/2024,09-29-2024,Central,Germany,Debit Card,F. Chen,22,,6,Loyalty member
+ORD-1048,Robert Rodriguez,Robert Rodriguez,robert.rodriguez897@outlook.com,(446) 411-2102,Laptop,Electronics,1,272.18,0.05,258.57,09/04/2024,27/05/2023,East,Canada,Bank Transfer,A. Johnson,40,,,  Customer complained about packaging  
+ORD-1726,Patricia Williams,PATRICIA WILLIAMS,patricia.williams745@hotmail.com,unknown,Curtains,Home,3,102.68,0.2,246.43,17-Apr-24,02/05/2024,South,U.S.A.,PayPal,C. Patel,23,Female,,Delayed shipment
+ORD-1588,Wei Kim,Wei Kim,wei.kim981@outlook.com,N/A,Lego Set,Toys,5,307.58,0.05,1461,04-Mar-24,10/03/2023,Central,Japan,Credit Card,B. Lee,25,male,1,VIP client
+ORD-1608,Charles Kim,Charles Kim,charles.kim371@yahoo.com,unknown,Textbook,Books,1,330.47 USD,0.1,297.42,03/10/2024,02-28-2024,South,Canada,Debit Card,B. Lee,,Female,0,Delayed shipment
+ORD-1434,Karen White,Karen White,karen.white364@gmail.com,704-597-5170,Jeans,Clothing,3,76.45,0.2,183.48,02/01/2023,07-27-2023,West,France,CC,E. Garcia,,M,1,
+ORD-1675,Charles Smith,Charles Smith,,,Board Game,toys,-3,148.08,0%,-444.24,26-Sep-24,01/10/2024,West,Australia,PayPal,D. Smith,38,,5,
+ORD-1361,Karen Martinez,Karen Martinez,karen.martinez60@yahoo.com,4883612800,Puzzle,Toys,9,-314.57,0,-2831.13,27/09/2023,20/06/2024,South,U.S.A.,Debit Card,C. Patel,40,female,,Requested gift wrap
+ORD-1467,  Elizabeth Taylor  ,  Elizabeth Taylor  ,ELIZABETH.TAYLOR26@YAHOO.COM,unknown,Hat,Clothing,3,46.12,0,138.36,07-Jul-23,04/01/2023,West,Aus.,Bank Transfer,,26,,,N/A
+ORD-1300,Liam Thomas,Liam Thomas,liam.thomas315@gmail.com,N/A,Novel,Books,6,261.16,0,1566.96,09-Jun-23,22/07/2023,West,Brazil,Cash,,57,Male,2,Requested gift wrap
+ORD-1494,Charles Perez,Charles Perez,charles.perez858@yahoo.com,5016904972,Socks,Clothing,8,269.28,0.1,1938.82,02/07/2024,31/03/2023,East,United States,credit card,,54,Male,,VIP client
+ORD-1528,Sarah Nguyen,SARAH NGUYEN,,(539) 772-7034,Cookware Set,Home,4,496.37,0.05,,22/04/2024,29/01/2024,West,Aus.,paypal,F. Chen,49,Female,,Requested gift wrap
